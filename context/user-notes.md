@@ -29,3 +29,4 @@
 - White Sox / Divvy: focus on 2026 postseason; compare with 2021 postseason and all home games (game day vs non-game day)
   - Purpose: show biking to Bridgeport for games, supporting the team staying in the neighborhood, growth in bike use, economic spillover
 - Repo: push to a GitHub repo the user creates
+- Chicago bike-to-Sox group initiative: research the group/initiative (public org info, events, ride counts), its growth over the years, and how it ties to Divvy game-day ridership trends
