@@ -5,10 +5,26 @@ CLI:
   python soda.py search "traffic crashes"
   python soda.py meta 85ca-t3if
   python soda.py pending research/   # run every ```soda block found in findings files
-Set SODA_APP_TOKEN to raise rate limits (optional).
+Credentials (optional, raise rate limits) are read from the environment or from the repo's .env file:
+  SODA_KEY_ID + SODA_KEY_SECRET   (portal API key, sent as HTTP Basic auth), and/or
+  SODA_APP_TOKEN                  (portal app token, sent as X-App-Token)
 """
-import json, os, re, sys, urllib.parse, urllib.request
+import base64, json, os, re, sys, urllib.parse, urllib.request
 from pathlib import Path
+
+def _load_dotenv():
+    """Load KEY=VALUE lines from the repo-root .env without overriding existing env vars."""
+    env = Path(__file__).resolve().parents[2] / ".env"
+    if not env.exists():
+        return
+    for line in env.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        os.environ.setdefault(k.strip(), v.strip().strip("'\""))
+
+_load_dotenv()
 
 DOMAIN = "data.cityofchicago.org"
 KNOWN = {
@@ -21,6 +37,9 @@ def _get(url):
     tok = os.environ.get("SODA_APP_TOKEN")
     if tok:
         req.add_header("X-App-Token", tok)
+    kid, sec = os.environ.get("SODA_KEY_ID"), os.environ.get("SODA_KEY_SECRET")
+    if kid and sec:
+        req.add_header("Authorization", "Basic " + base64.b64encode(f"{kid}:{sec}".encode()).decode())
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.load(r)
 
