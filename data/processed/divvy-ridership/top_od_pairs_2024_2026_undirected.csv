@@ -1,0 +1,101 @@
+a,b,round_trip,trips
+Shields Ave & 31st St,Wentworth Ave & 33rd St,False,2791
+Emerald Ave & 31st St,Shields Ave & 31st St,False,2615
+"[no station ~41.85,-87.63]","[no station ~41.85,-87.63]",True,2091
+Halsted St & 35th St,Wentworth Ave & 35th St,False,1831
+Shields Ave & 31st St,State St & 33rd St,False,1709
+Wallace St & 35th St,Wentworth Ave & 35th St,False,1669
+McCormick Place,Wentworth Ave & Cermak Rd*,False,1417
+Wells St & 19th St,Wells St & 19th St,True,1299
+"[no station ~41.86,-87.63]","[no station ~41.86,-87.63]",True,1293
+Halsted St & Archer Ave,Morgan St & 31st St,False,1210
+Clinton St & 18th St,Wentworth Ave & Cermak Rd*,False,1175
+Emerald Ave & 31st St,Halsted St & Archer Ave,False,1169
+Halsted St & Archer Ave,Shields Ave & 31st St,False,1064
+Wentworth Ave & Cermak Rd*,Wentworth Ave & Cermak Rd*,True,969
+Calumet Ave & 33rd St,Wentworth Ave & 33rd St,False,936
+Emerald Ave & 31st St,Wentworth Ave & 33rd St,False,924
+Emerald Ave & 28th St,Emerald Ave & 31st St,False,892
+"[no station ~41.86,-87.63]","[no station ~41.87,-87.63]",False,861
+Emerald Ave & 31st St,State St & 33rd St,False,854
+Wabash Ave & Roosevelt Rd,Wentworth Ave & Cermak Rd*,False,842
+Halsted St & 18th St,Michigan Ave & 18th St,False,796
+Calumet Ave & 18th St,Wentworth Ave & Cermak Rd*,False,789
+Calumet Ave & 33rd St,"[no station ~41.83,-87.63]",False,788
+"[no station ~41.83,-87.63]","[no station ~41.83,-87.63]",True,779
+Michigan Ave & 18th St,Wentworth Ave & Cermak Rd*,False,766
+"[no station ~41.84,-87.65]","[no station ~41.84,-87.65]",True,756
+Emerald Ave & 31st St,Halsted St & 37th St,False,732
+Western Ave & 21st St,"[no station ~41.86,-87.64]",False,722
+Shields Ave & 28th Pl,Shields Ave & 31st St,False,716
+Emerald Ave & 28th St,Halsted St & Archer Ave,False,714
+Emerald Ave & 31st St,Morgan St & 31st St,False,694
+"[no station ~41.85,-87.62]","[no station ~41.85,-87.63]",False,686
+MLK Jr Dr & 29th St,Wentworth Ave & Cermak Rd*,False,686
+Clinton St & Madison St,Wentworth Ave & Cermak Rd*,False,675
+Racine Ave & 35th St,Wentworth Ave & 35th St,False,671
+State St & 33rd St,Wentworth Ave & 33rd St,False,670
+Emerald Ave & 31st St,Halsted St & 35th St,False,651
+Halsted St & 21st St,Halsted St & Archer Ave,False,643
+"[no station ~41.86,-87.63]","[no station ~41.88,-87.63]",False,642
+Shields Ave & 28th Pl,State St & 33rd St,False,639
+Halsted St & 18th St,Halsted St & Polk St,False,629
+State St & 35th St,Wallace St & 35th St,False,612
+Emerald Ave & 31st St,Shields Ave & 28th Pl,False,598
+Halsted St & 35th St,State St & 33rd St,False,590
+Halsted St & 18th St,Wentworth Ave & Cermak Rd*,False,585
+Federal St & Polk St,"[no station ~41.86,-87.63]",False,584
+"[no station ~41.86,-87.62]","[no station ~41.86,-87.63]",False,577
+Wells St & 19th St,Wentworth Ave & Cermak Rd*,False,570
+"[no station ~41.85,-87.63]","[no station ~41.87,-87.63]",False,569
+Morgan St & 31st St,State St & 33rd St,False,567
+Wentworth Ave & Cermak Rd*,"[no station ~41.85,-87.63]",False,559
+MLK Jr Dr & 29th St,"[no station ~41.84,-87.63]",False,558
+Wabash Ave & 16th St,"[no station ~41.86,-87.63]",False,549
+Calumet Ave & 33rd St,Shields Ave & 31st St,False,547
+McCormick Place,Wentworth Ave & Cermak Rd,False,546
+Halsted St & 35th St,State St & 35th St,False,541
+Morgan St & 31st St,"[no station ~41.84,-87.66]",False,537
+Clinton St & 18th St,Federal St & Polk St,False,529
+"[no station ~41.84,-87.63]","[no station ~41.84,-87.63]",True,528
+Wentworth Ave & 35th St,"[no station ~41.83,-87.65]",False,526
+Halsted St & Archer Ave,May St & Cullerton St,False,524
+Morgan St & 31st St,Morgan St & 31st St,True,519
+Archer Ave & Wentworth Ave,Calumet Ave & 18th St,False,513
+Morgan St & 31st St,Shields Ave & 31st St,False,511
+Loomis St & Archer Ave,Paulina St & 18th St,False,504
+MLK Jr Dr & 29th St,"[no station ~41.83,-87.63]",False,501
+Shields Ave & 31st St,Shields Ave & 31st St,True,501
+State St & 33rd St,"[no station ~41.83,-87.63]",False,499
+Calumet Ave & 21st St,Wentworth Ave & Cermak Rd*,False,496
+Morgan St & 31st St,Wentworth Ave & 33rd St,False,494
+Halsted St & 35th St,Halsted St & 35th St,True,493
+"[no station ~41.85,-87.63]","[no station ~41.86,-87.63]",False,491
+Shields Ave & 28th Pl,Wentworth Ave & Cermak Rd*,False,489
+Emerald Ave & 28th St,Shields Ave & 28th Pl,False,487
+Archer Ave & Wentworth Ave,Calumet Ave & 21st St,False,486
+Blue Island Ave & 18th St,Halsted St & 18th St,False,486
+Halsted St & Archer Ave,"[no station ~41.84,-87.65]",False,482
+Emerald Ave & 31st St,Emerald Ave & 31st St,True,479
+Shields Ave & 28th Pl,Wentworth Ave & 33rd St,False,478
+Emerald Ave & 31st St,MLK Jr Dr & 29th St,False,475
+Calumet Ave & 33rd St,Emerald Ave & 31st St,False,475
+Indiana Ave & Roosevelt Rd,Wentworth Ave & Cermak Rd*,False,471
+Clinton St & 18th St,Michigan Ave & 18th St,False,470
+McCormick Place,"[no station ~41.85,-87.63]",False,465
+Emerald Ave & 31st St,Wallace St & 35th St,False,465
+"[no station ~41.83,-87.65]","[no station ~41.83,-87.65]",True,464
+Halsted St & 18th St,Halsted St & Maxwell St,False,464
+Halsted St & 18th St,Racine Ave & 18th St,False,457
+Clinton St & 18th St,Clinton St & 18th St,True,457
+Normal Ave & Archer Ave,Wabash Ave & Roosevelt Rd,False,449
+State St & 33rd St,Wallace St & 35th St,False,448
+Millennium Park,Wentworth Ave & Cermak Rd*,False,445
+Emerald Ave & 31st St,Indiana Ave & 31st St,False,442
+"[no station ~41.85,-87.64]","[no station ~41.85,-87.64]",True,439
+Wentworth Ave & 24th St,Wentworth Ave & 24th St,True,438
+Wabash Ave & Roosevelt Rd,"[no station ~41.86,-87.63]",False,433
+Halsted St & 18th St,Paulina St & 18th St,False,425
+Indiana Ave & 31st St,Shields Ave & 31st St,False,424
+Clinton St & 18th St,Wabash Ave & Roosevelt Rd,False,424
+Morgan St & 18th St,Wentworth Ave & Cermak Rd*,False,422
