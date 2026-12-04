@@ -10,14 +10,14 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
 | Area | Years | Crashes | KSI | Deaths | Under 18 KSI | 65+ KSI |
 |---|---|---|---|---|---|---|
 | Bridgeport (community area 60) | 2021–2025 | 3,747 | 68 | 5 | 4 | 6 |
-| 11th Ward (2023 map) | 2021–2025 | 8,035 | 150 | 14 | 5 | 17 |
+| 11th Ward (2023 map) | 2021–2025 | 8,918 | 160 | 14 | 5 | 19 |
 | Halsted, 26th to Pershing | 2018 to Dec 3, 2026 | 1,317 | 27 | 1 | — | — |
 | 35th, Halsted to Ashland | 2018 to Dec 3, 2026 | 353 | 6 | 0 | — | — |
 
 - **Bike crashes on Halsted (26th–Pershing):**
   - 2018–2022: 7, 6, 3, 2, 2 a year.
   - 2023–2026: **12, 8, 8, 12** a year.
-  - This rise tracks the growth in riding: Divvy trips in the area rose 117% from 2019 to 2024.
+  - This rise tracks the growth in riding: Divvy trips in the area rose 126% from 2019 to 2024.
 - **June 5, 2026, 3234 S Halsted:** CDOT planner Riley O'Neil was killed. The city's own Vision Zero record reads: *"Unit 1 opened door into bike lane. Pedalcyclist swerved to avoid collision and was struck by unit 3."*
   - This is the specific failure a curb-protected lane with a door buffer is designed to prevent.
 - **Bike Grid Now's figures for Bridgeport (2021–25) mostly hold up:**
@@ -90,7 +90,7 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
   - A winter day averages 100–145 trips, about ¼ of a summer day.
   - The "4 months a year" claim is false.
 - **Growth:**
-  - Area trips grew 117% from 2019 to 2024, against 53% citywide.
+  - Area trips grew 126% from 2019 to 2024, against 53% citywide.
   - 2025 dipped 17.5%. The cause is unexplained; it was concentrated at Bridgeport stations.
   - Jan–Oct 2026 is up 11% on Jan–Oct 2025.
 - **Sox game days:**

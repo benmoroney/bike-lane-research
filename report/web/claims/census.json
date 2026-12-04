@@ -1,0 +1,1540 @@
+[
+ {
+  "id": "census-nocar-bridgeport",
+  "claim": "20.3% of Bridgeport households have no car (2,861 of 14,124).",
+  "value": "20.3% ±3.6",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-wbt-bridgeport",
+  "claim": "4,002 Bridgeport workers (22.1%) commute by transit, walking or bike: transit 16.6%, walk 3.6%, bike 1.9%.",
+  "value": "22.1% ±2.5 (4,002 ±514 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-modes-bridgeport",
+  "claim": "Bridgeport commute mode share: drive alone 46.4%, carpool 13.1%, transit 16.6%, walk 3.6%, bike 1.9%, work from home 16.0%.",
+  "value": {
+   "drive_alone": [
+    46.4,
+    3.7
+   ],
+   "carpool": [
+    13.1,
+    2.5
+   ],
+   "transit": [
+    16.6,
+    2.2
+   ],
+   "bike": [
+    1.9,
+    1.0
+   ],
+   "walk": [
+    3.6,
+    1.1
+   ],
+   "taxi_moto_other": [
+    2.4,
+    2.2
+   ],
+   "wfh": [
+    16.0,
+    2.3
+   ],
+   "walk_bike_transit": [
+    22.1,
+    2.5
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-bike-bridgeport",
+  "claim": "About 343 Bridgeport workers (1.9%) bike to work.",
+  "value": "343 ±176 (1.9% ±1.0)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-pop-bridgeport",
+  "claim": "Bridgeport has about 33,675 residents.",
+  "value": "33,675 ±1,718",
+  "definition": "Total population (B01003_001).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-65-bridgeport",
+  "claim": "15.6% of Bridgeport residents are 65 or older (5,256).",
+  "value": "15.6% ±1.7",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-u18-bridgeport",
+  "claim": "17.3% of Bridgeport residents are under 18 (5,837).",
+  "value": "17.3% ±1.9",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lep-bridgeport",
+  "claim": "28.7% of Bridgeport residents 5+ speak English less than 'very well' (9,211 people).",
+  "value": "28.7% ±2.9",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lephh-bridgeport",
+  "claim": "16.9% of Bridgeport households are limited-English households (2,391); Asian/Pacific-language 13.3%, Spanish 2.6%.",
+  "value": "16.9% ±2.8",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-chinese-bridgeport",
+  "claim": "31.5% of Bridgeport residents 5+ speak Chinese at home; 22.2% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    31.5,
+    3.4,
+    10127
+   ],
+   "chinese_lep": [
+    22.2,
+    2.6,
+    7145
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-spanish-bridgeport",
+  "claim": "14.1% of Bridgeport residents 5+ speak Spanish at home; 4.3% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    14.1,
+    2.6,
+    4537
+   ],
+   "spanish_lep": [
+    4.3,
+    1.3,
+    1380
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-income-bridgeport",
+  "claim": "Bridgeport median household income is about $74,635.",
+  "value": 74635,
+  "definition": "Median household income (2024 dollars) interpolated from B19001 income bins summed over tracts; no MOE.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19001&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Interpolated median (tract medians cannot be averaged). Method check: Bridgeport 74,635 vs CMAP 74,610; Armour Square 45,212 vs CMAP 45,340."
+ },
+ {
+  "id": "census-travel-bridgeport",
+  "claim": "Bridgeport commuters average 30.7 minutes to work.",
+  "value": 30.7,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-asian-bridgeport",
+  "claim": "37.7% of Bridgeport residents are Asian (non-Hispanic); 24.2% are Hispanic/Latino.",
+  "value": "37.7% ±3.2",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-armoursquare",
+  "claim": "35.3% of Armour Square households have no car (2,042 of 5,783).",
+  "value": "35.3% ±6.1",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-wbt-armoursquare",
+  "claim": "1,486 Armour Square workers (24.9%) commute by transit, walking or bike: transit 10.8%, walk 12.4%, bike 1.7%.",
+  "value": "24.9% ±6.8 (1,486 ±440 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-modes-armoursquare",
+  "claim": "Armour Square commute mode share: drive alone 43.1%, carpool 20.2%, transit 10.8%, walk 12.4%, bike 1.7%, work from home 10.4%.",
+  "value": {
+   "drive_alone": [
+    43.1,
+    5.4
+   ],
+   "carpool": [
+    20.2,
+    5.2
+   ],
+   "transit": [
+    10.8,
+    4.1
+   ],
+   "bike": [
+    1.7,
+    1.6
+   ],
+   "walk": [
+    12.4,
+    5.6
+   ],
+   "taxi_moto_other": [
+    1.4,
+    1.1
+   ],
+   "wfh": [
+    10.4,
+    3.4
+   ],
+   "walk_bike_transit": [
+    24.9,
+    6.8
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-bike-armoursquare",
+  "claim": "About 104 Armour Square workers (1.7%) bike to work.",
+  "value": "104 ±95 (1.7% ±1.6)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-pop-armoursquare",
+  "claim": "Armour Square has about 13,848 residents.",
+  "value": "13,848 ±1,180",
+  "definition": "Total population (B01003_001).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-65-armoursquare",
+  "claim": "22.5% of Armour Square residents are 65 or older (3,113).",
+  "value": "22.5% ±3.3",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-u18-armoursquare",
+  "claim": "16.6% of Armour Square residents are under 18 (2,304).",
+  "value": "16.6% ±3.0",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lep-armoursquare",
+  "claim": "50.5% of Armour Square residents 5+ speak English less than 'very well' (6,706 people).",
+  "value": "50.5% ±5.5",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lephh-armoursquare",
+  "claim": "37.6% of Armour Square households are limited-English households (2,177); Asian/Pacific-language 37.6%, Spanish 0.0%.",
+  "value": "37.6% ±5.6",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-chinese-armoursquare",
+  "claim": "58.4% of Armour Square residents 5+ speak Chinese at home; 49.3% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    58.4,
+    6.2,
+    7751
+   ],
+   "chinese_lep": [
+    49.3,
+    5.5,
+    6541
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-spanish-armoursquare",
+  "claim": "2.4% of Armour Square residents 5+ speak Spanish at home; 0.2% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    2.4,
+    1.4,
+    317
+   ],
+   "spanish_lep": [
+    0.2,
+    0.3,
+    33
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-income-armoursquare",
+  "claim": "Armour Square median household income is about $45,212.",
+  "value": 45212,
+  "definition": "Median household income (2024 dollars) interpolated from B19001 income bins summed over tracts; no MOE.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Interpolated median (tract medians cannot be averaged). Method check: Bridgeport 74,635 vs CMAP 74,610; Armour Square 45,212 vs CMAP 45,340."
+ },
+ {
+  "id": "census-travel-armoursquare",
+  "claim": "Armour Square commuters average 27.2 minutes to work.",
+  "value": 27.2,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-asian-armoursquare",
+  "claim": "66.5% of Armour Square residents are Asian (non-Hispanic); 4.6% are Hispanic/Latino.",
+  "value": "66.5% ±5.7",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-chinatown",
+  "claim": "32.6% of Chinatown households have no car (1,401 of 4,298).",
+  "value": "32.6% ±8.1",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-wbt-chinatown",
+  "claim": "1,286 Chinatown workers (26.5%) commute by transit, walking or bike: transit 11.0%, walk 13.7%, bike 1.8%.",
+  "value": "26.5% ±8.1 (1,286 ±430 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-modes-chinatown",
+  "claim": "Chinatown commute mode share: drive alone 40.0%, carpool 21.7%, transit 11.0%, walk 13.7%, bike 1.8%, work from home 10.6%.",
+  "value": {
+   "drive_alone": [
+    40.0,
+    6.4
+   ],
+   "carpool": [
+    21.7,
+    6.1
+   ],
+   "transit": [
+    11.0,
+    4.8
+   ],
+   "bike": [
+    1.8,
+    1.9
+   ],
+   "walk": [
+    13.7,
+    6.8
+   ],
+   "taxi_moto_other": [
+    1.2,
+    1.1
+   ],
+   "wfh": [
+    10.6,
+    4.0
+   ],
+   "walk_bike_transit": [
+    26.5,
+    8.1
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-bike-chinatown",
+  "claim": "About 88 Chinatown workers (1.8%) bike to work.",
+  "value": "88 ±91 (1.8% ±1.9)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-pop-chinatown",
+  "claim": "Chinatown has about 10,746 residents.",
+  "value": "10,746 ±1,063",
+  "definition": "Total population (B01003_001).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-65-chinatown",
+  "claim": "21.7% of Chinatown residents are 65 or older (2,335).",
+  "value": "21.7% ±4.1",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-u18-chinatown",
+  "claim": "15.0% of Chinatown residents are under 18 (1,613).",
+  "value": "15.0% ±3.6",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lep-chinatown",
+  "claim": "58.4% of Chinatown residents 5+ speak English less than 'very well' (6,037 people).",
+  "value": "58.4% ±6.7",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lephh-chinatown",
+  "claim": "43.8% of Chinatown households are limited-English households (1,883); Asian/Pacific-language 43.8%, Spanish 0.0%.",
+  "value": "43.8% ±7.3",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-chinese-chinatown",
+  "claim": "68.2% of Chinatown residents 5+ speak Chinese at home; 56.9% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    68.2,
+    7.5,
+    7059
+   ],
+   "chinese_lep": [
+    56.9,
+    6.7,
+    5885
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-spanish-chinatown",
+  "claim": "2.7% of Chinatown residents 5+ speak Spanish at home; 0.2% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    2.7,
+    1.8,
+    278
+   ],
+   "spanish_lep": [
+    0.2,
+    0.4,
+    20
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-income-chinatown",
+  "claim": "Chinatown median household income is about $44,222.",
+  "value": 44222,
+  "definition": "Median household income (2024 dollars) interpolated from B19001 income bins summed over tracts; no MOE.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Interpolated median (tract medians cannot be averaged). Method check: Bridgeport 74,635 vs CMAP 74,610; Armour Square 45,212 vs CMAP 45,340."
+ },
+ {
+  "id": "census-travel-chinatown",
+  "claim": "Chinatown commuters average 27.0 minutes to work.",
+  "value": 27.0,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-asian-chinatown",
+  "claim": "77.2% of Chinatown residents are Asian (non-Hispanic); 5.5% are Hispanic/Latino.",
+  "value": "77.2% ±6.7",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-mckinleypark",
+  "claim": "13.6% of McKinley Park households have no car (775 of 5,686).",
+  "value": "13.6% ±3.5",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-wbt-mckinleypark",
+  "claim": "1,401 McKinley Park workers (18.5%) commute by transit, walking or bike: transit 15.9%, walk 1.8%, bike 0.9%.",
+  "value": "18.5% ±4.2 (1,401 ±353 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-modes-mckinleypark",
+  "claim": "McKinley Park commute mode share: drive alone 54.4%, carpool 12.5%, transit 15.9%, walk 1.8%, bike 0.9%, work from home 13.9%.",
+  "value": {
+   "drive_alone": [
+    54.4,
+    3.8
+   ],
+   "carpool": [
+    12.5,
+    5.9
+   ],
+   "transit": [
+    15.9,
+    4.1
+   ],
+   "bike": [
+    0.9,
+    0.9
+   ],
+   "walk": [
+    1.8,
+    1.0
+   ],
+   "taxi_moto_other": [
+    0.7,
+    0.9
+   ],
+   "wfh": [
+    13.9,
+    3.5
+   ],
+   "walk_bike_transit": [
+    18.5,
+    4.2
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-bike-mckinleypark",
+  "claim": "About 65 McKinley Park workers (0.9%) bike to work.",
+  "value": "65 ±68 (0.9% ±0.9)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula. Margin of error exceeds half the estimate; treat as approximate."
+ },
+ {
+  "id": "census-pop-mckinleypark",
+  "claim": "McKinley Park has about 14,854 residents.",
+  "value": "14,854 ±1,191",
+  "definition": "Total population (B01003_001).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-65-mckinleypark",
+  "claim": "15.9% of McKinley Park residents are 65 or older (2,360).",
+  "value": "15.9% ±1.8",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-u18-mckinleypark",
+  "claim": "18.7% of McKinley Park residents are under 18 (2,771).",
+  "value": "18.7% ±2.4",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lep-mckinleypark",
+  "claim": "28.7% of McKinley Park residents 5+ speak English less than 'very well' (4,099 people).",
+  "value": "28.7% ±3.4",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lephh-mckinleypark",
+  "claim": "11.4% of McKinley Park households are limited-English households (648); Asian/Pacific-language 7.4%, Spanish 4.0%.",
+  "value": "11.4% ±3.1",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-chinese-mckinleypark",
+  "claim": "18.6% of McKinley Park residents 5+ speak Chinese at home; 11.7% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    18.6,
+    2.9,
+    2660
+   ],
+   "chinese_lep": [
+    11.7,
+    2.0,
+    1663
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-spanish-mckinleypark",
+  "claim": "47.9% of McKinley Park residents 5+ speak Spanish at home; 16.5% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    47.9,
+    6.8,
+    6831
+   ],
+   "spanish_lep": [
+    16.5,
+    3.1,
+    2354
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-income-mckinleypark",
+  "claim": "McKinley Park median household income is about $79,960.",
+  "value": 79960,
+  "definition": "Median household income (2024 dollars) interpolated from B19001 income bins summed over tracts; no MOE.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19001&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Interpolated median (tract medians cannot be averaged). Method check: Bridgeport 74,635 vs CMAP 74,610; Armour Square 45,212 vs CMAP 45,340."
+ },
+ {
+  "id": "census-travel-mckinleypark",
+  "claim": "McKinley Park commuters average 31.2 minutes to work.",
+  "value": 31.2,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-asian-mckinleypark",
+  "claim": "23.8% of McKinley Park residents are Asian (non-Hispanic); 57.0% are Hispanic/Latino.",
+  "value": "23.8% ±3.2",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "McKinley Park (community area 59)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=14000US17031590500,14000US17031590600,14000US17031590700,14000US17031840300,14000US17031840400",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-ward11",
+  "claim": "22.9% of 11th Ward households have no car (5,395 of 23,603).",
+  "value": "22.9% ±2.7",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-wbt-ward11",
+  "claim": "6,295 11th Ward workers (21.5%) commute by transit, walking or bike: transit 14.4%, walk 5.3%, bike 1.8%.",
+  "value": "21.5% ±2.3 (6,295 ±742 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-modes-ward11",
+  "claim": "11th Ward commute mode share: drive alone 47.7%, carpool 14.4%, transit 14.4%, walk 5.3%, bike 1.8%, work from home 14.4%.",
+  "value": {
+   "drive_alone": [
+    47.7,
+    2.6
+   ],
+   "carpool": [
+    14.4,
+    2.4
+   ],
+   "transit": [
+    14.4,
+    1.8
+   ],
+   "bike": [
+    1.8,
+    0.7
+   ],
+   "walk": [
+    5.3,
+    1.4
+   ],
+   "taxi_moto_other": [
+    2.0,
+    1.4
+   ],
+   "wfh": [
+    14.4,
+    2.0
+   ],
+   "walk_bike_transit": [
+    21.5,
+    2.3
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-bike-ward11",
+  "claim": "About 515 11th Ward workers (1.8%) bike to work.",
+  "value": "515 ±211 (1.8% ±0.7)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-pop-ward11",
+  "claim": "11th Ward has about 57,716 residents.",
+  "value": "57,716 ±2,352",
+  "definition": "Total population (B01003_001).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-65-ward11",
+  "claim": "17.1% of 11th Ward residents are 65 or older (9,853).",
+  "value": "17.1% ±1.3",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-u18-ward11",
+  "claim": "17.5% of 11th Ward residents are under 18 (10,101).",
+  "value": "17.5% ±1.4",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lep-ward11",
+  "claim": "33.5% of 11th Ward residents 5+ speak English less than 'very well' (18,518 people).",
+  "value": "33.5% ±2.3",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-lephh-ward11",
+  "claim": "21.0% of 11th Ward households are limited-English households (4,959); Asian/Pacific-language 18.2%, Spanish 2.0%.",
+  "value": "21.0% ±2.2",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-chinese-ward11",
+  "claim": "35.6% of 11th Ward residents 5+ speak Chinese at home; 26.9% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    35.6,
+    2.6,
+    19653
+   ],
+   "chinese_lep": [
+    26.9,
+    2.1,
+    14878
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-spanish-ward11",
+  "claim": "16.3% of 11th Ward residents 5+ speak Spanish at home; 4.6% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    16.3,
+    2.4,
+    9010
+   ],
+   "spanish_lep": [
+    4.6,
+    1.0,
+    2550
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-income-ward11",
+  "claim": "11th Ward median household income is about $71,644.",
+  "value": 71644,
+  "definition": "Median household income (2024 dollars) interpolated from B19001 income bins summed over tracts; no MOE.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "PARTIAL",
+  "note": "Interpolated median (tract medians cannot be averaged). Method check: Bridgeport 74,635 vs CMAP 74,610; Armour Square 45,212 vs CMAP 45,340."
+ },
+ {
+  "id": "census-travel-ward11",
+  "claim": "11th Ward commuters average 30.2 minutes to work.",
+  "value": 30.2,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-asian-ward11",
+  "claim": "42.0% of 11th Ward residents are Asian (non-Hispanic); 23.8% are Hispanic/Latino.",
+  "value": "42.0% ±2.4",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-chicago",
+  "claim": "26.6% of Chicago households have no car (308,497 of 1,160,205).",
+  "value": "26.6% ±0.4",
+  "definition": "Households with no vehicle available / all households (B08201_002 / B08201_001); 90% MOE.",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-wbt-chicago",
+  "claim": "340,067 Chicago workers (24.9%) commute by transit, walking or bike: transit 17.7%, walk 5.8%, bike 1.4%.",
+  "value": "24.9% ±0.4 (340,067 ±6,103 workers)",
+  "definition": "Workers 16+ whose usual means to work is public transportation (excl. taxi), walked, or bicycle (B08301_010+018+019) / all workers 16+ (B08301_001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-modes-chicago",
+  "claim": "Chicago commute mode share: drive alone 44.7%, carpool 7.3%, transit 17.7%, walk 5.8%, bike 1.4%, work from home 21.0%.",
+  "value": {
+   "drive_alone": [
+    44.7,
+    0.5
+   ],
+   "carpool": [
+    7.3,
+    0.2
+   ],
+   "transit": [
+    17.7,
+    0.4
+   ],
+   "bike": [
+    1.4,
+    0.1
+   ],
+   "walk": [
+    5.8,
+    0.2
+   ],
+   "taxi_moto_other": [
+    2.0,
+    0.1
+   ],
+   "wfh": [
+    21.0,
+    0.4
+   ],
+   "walk_bike_transit": [
+    24.9,
+    0.4
+   ]
+  },
+  "definition": "Share of workers 16+ by usual means of transportation to work (B08301); [pct, 90% MOE].",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-bike-chicago",
+  "claim": "About 19,311 Chicago workers (1.4%) bike to work.",
+  "value": "19,311 ±1,337 (1.4% ±0.1)",
+  "definition": "Workers 16+ whose usual means to work is bicycle (B08301_018). Usual mode only; misses part-time, winter and non-work trips.",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-pop-chicago",
+  "claim": "Chicago has about 2,711,226 residents.",
+  "value": "2,711,226 ±63",
+  "definition": "Total population (B01003_001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01003 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-65-chicago",
+  "claim": "13.8% of Chicago residents are 65 or older (374,665).",
+  "value": "13.8% ±0.2",
+  "definition": "Population 65+ / total population (B01001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-u18-chicago",
+  "claim": "19.4% of Chicago residents are under 18 (525,626).",
+  "value": "19.4% ±0.2",
+  "definition": "Population under 18 / total population (B01001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-lep-chicago",
+  "claim": "14.6% of Chicago residents 5+ speak English less than 'very well' (374,404 people).",
+  "value": "14.6% ±0.2",
+  "definition": "Persons 5+ who speak a language other than English at home and speak English less than very well / persons 5+ (C16001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-lephh-chicago",
+  "claim": "7.4% of Chicago households are limited-English households (86,090); Asian/Pacific-language 1.3%, Spanish 4.3%.",
+  "value": "7.4% ±0.3",
+  "definition": "Limited English speaking households (no member 14+ speaks only English or speaks English very well) / all households (C16002). C16002 does not separate Chinese from other Asian languages.",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-chinese-chicago",
+  "claim": "2.0% of Chicago residents 5+ speak Chinese at home; 1.1% speak Chinese and English less than 'very well'.",
+  "value": {
+   "chinese": [
+    2.0,
+    0.1,
+    52032
+   ],
+   "chinese_lep": [
+    1.1,
+    0.1,
+    28312
+   ]
+  },
+  "definition": "Persons 5+ speaking Chinese (incl. Mandarin, Cantonese) at home, and of those speaking English less than very well, / persons 5+ (C16001_021, _023).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-spanish-chicago",
+  "claim": "23.7% of Chicago residents 5+ speak Spanish at home; 10.2% speak Spanish and English less than 'very well'.",
+  "value": {
+   "spanish": [
+    23.7,
+    0.2,
+    607865
+   ],
+   "spanish_lep": [
+    10.2,
+    0.2,
+    260609
+   ]
+  },
+  "definition": "Persons 5+ speaking Spanish at home, and of those speaking English less than very well, / persons 5+ (C16001_003, _005).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-income-chicago",
+  "claim": "Chicago median household income is $77,902.",
+  "value": "$77,902 ±907",
+  "definition": "Median household income in 2024 inflation-adjusted dollars (B19013_001).",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B19013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B19013&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-travel-chicago",
+  "claim": "Chicago commuters average 33.1 minutes to work.",
+  "value": 33.1,
+  "definition": "Aggregate travel time (B08013_001) / workers 16+ not working from home (B08303_001). Point estimate; MOE not computed.",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08013 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08013&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-asian-chicago",
+  "claim": "7.2% of Chicago residents are Asian (non-Hispanic); 29.7% are Hispanic/Latino.",
+  "value": "7.2% ±0.2",
+  "definition": "Non-Hispanic Asian alone (B03002_006) and Hispanic or Latino (B03002_012) / total population.",
+  "geography": "City of Chicago",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B03002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B03002&geo_ids=16000US1714000",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": ""
+ },
+ {
+  "id": "census-carowners-ward11",
+  "claim": "Most 11th Ward households do own a car: 77.1% have at least one vehicle.",
+  "value": "77.1% ±2.7",
+  "definition": "1 - households with no vehicle share (B08201).",
+  "geography": "11th Ward approx. (18 tracts with centroid in 2023 ward boundary)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031590700,14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200,14000US17031840400,14000US17031841100,14000US17031842600",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Counterevidence to framing the area as car-free. Zero-car share (22.9%) is below the city's 26.6%."
+ },
+ {
+  "id": "census-bike-vs-city",
+  "claim": "Bridgeport's bike-to-work share (1.9% ±1.0) is not statistically different from Chicago's (1.4%).",
+  "value": [
+   1.9,
+   1.4
+  ],
+  "definition": "B08301_018 / B08301_001, 90% MOE.",
+  "geography": "Bridgeport (community area 60)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031600400,14000US17031600600,14000US17031600700,14000US17031600900,14000US17031839700,14000US17031839800,14000US17031839900,14000US17031840000,14000US17031840100,14000US17031840200",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Counterevidence: commute-mode data does not show unusually high cycling here; ACS counts only the usual mode to work."
+ },
+ {
+  "id": "census-walk-chinatown-vs-city",
+  "claim": "Chinatown workers walk to work far more often than the city average (13.7% ±6.8 vs 5.8%).",
+  "value": [
+   13.7,
+   5.8
+  ],
+  "definition": "B08301_019 / B08301_001.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Difference is significant (lower bound ~6.9% > 5.8%), but the exact ratio is uncertain; avoid 'twice'."
+ },
+ {
+  "id": "census-65-armoursq-vs-city",
+  "claim": "Armour Square's 65+ share (22.5%) is well above the city's (13.8%).",
+  "value": [
+   22.5,
+   13.8
+  ],
+  "definition": "B01001 65+ / total.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B01001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01001&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Tract aggregate; MOE by root-sum-of-squares and Census proportion formula."
+ },
+ {
+  "id": "census-nocar-armoursq-resolves",
+  "claim": "Armour Square zero-car households: 35.3% (±6.1), not the 4.0% in a CMAP search excerpt.",
+  "value": "35.3% ±6.1",
+  "definition": "B08201_002 / B08201_001.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08201 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08201&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Resolves the CONTRADICTED row in data/processed/community/neighborhood-profile.csv; the 4.0%/7.4% excerpt pair matches no B08201 row; 7.4% equals the city's limited-English household share, suggesting a misread row."
+ },
+ {
+  "id": "census-lephh-armoursq-62",
+  "claim": "The '62% of Armour Square households are limited-English' figure is not supported by ACS 2020-24, which gives 37.6% ±5.6.",
+  "value": 37.6,
+  "definition": "C16002 limited English speaking households / all households.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16002 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16002&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "CONTRADICTED",
+  "note": "The 62% figure is a secondhand citation of Chicago Health Atlas 2020-21; may use a different measure. Person-level: 50.5% of residents 5+ speak English less than very well."
+ },
+ {
+  "id": "census-carpool-city",
+  "claim": "Chicago's carpool commute share is 7.3%; Armour Square's is 20.2%.",
+  "value": [
+   20.2,
+   7.3
+  ],
+  "definition": "B08301_004 / B08301_001.",
+  "geography": "Armour Square (community area 34)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table B08301 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B08301&geo_ids=14000US17031340300,14000US17031340400,14000US17031340500,14000US17031340600,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Confirms the CMAP excerpt's 7.3% is the city comparison value, not an error."
+ },
+ {
+  "id": "census-chinatown-def",
+  "claim": "No Near South Side tract qualifies as Chinatown: all five are under 7% Chinese-speaking, so Chinatown here is three Armour Square tracts (68% Chinese-speaking).",
+  "value": 68.2,
+  "definition": "C16001_021 / C16001_001 by 2020 tract; Near South Side tracts 330101-330103, 330200, 841000 range 1.1-6.5%.",
+  "geography": "Chinatown (3 tracts: 841100, 340300, 340400; ~18th St to 31st St; part of Armour Square)",
+  "window": "ACS 2020-2024 5-year estimates (survey period Jan 2020-Dec 2024)",
+  "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year, table C16001 (read via Census Reporter API; tract aggregation by tools/web/census.py)",
+  "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=C16001&geo_ids=14000US17031340300,14000US17031340400,14000US17031841100",
+  "accessed": "2026-12-04",
+  "label": "VERIFIED",
+  "note": "Definitional choice by this analysis; Chinatown is a subset of Armour Square, so the two must not be added."
+ }
+]

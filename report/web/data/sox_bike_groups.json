@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "slug": "sox_bike_groups",
+  "accessed": "2026-12-04",
+  "searched": "8 web searches/fetches 2026-12-04; chicagobikesox.com, WBBM/Audacy, whitesox A-Z guide, DNAinfo, Active Trans (403, snippet only), statsapi.mlb.com for game dates"
+ },
+ "groups": [
+  {
+   "name": "Chicago Bike Sox",
+   "kind": "volunteer social ride + tailgate",
+   "url": "https://chicagobikesox.com",
+   "what": "Rides to White Sox home games (mainly Tuesday nights) and tailgates at the ballpark bike racks between Gates 2 and 3.",
+   "years_active": "Since before 2024: founder told WBBM (May 28, 2024) he started it \"a few years ago\"; exact start year NOT FOUND. Active 2024, 2025, 2026.",
+   "route": "Weekday rides meet at Queen's Landing (downtown lakefront) 5:15 pm, roll 5:30 pm, under 6 miles via the Lakefront Trail to 31st St.",
+   "rides_2026": [
+    {
+     "date": "2026-04-28",
+     "opp": "Los Angeles Angels",
+     "fp": "18:40",
+     "att": 11857
+    },
+    {
+     "date": "2026-05-26",
+     "opp": "Minnesota Twins",
+     "fp": "18:40",
+     "att": 15432
+    },
+    {
+     "date": "2026-06-09",
+     "opp": "Atlanta Braves",
+     "fp": "18:40",
+     "att": 20494
+    },
+    {
+     "date": "2026-06-23",
+     "opp": "Cleveland Guardians",
+     "fp": "18:41",
+     "att": 28883
+    },
+    {
+     "date": "2026-07-07",
+     "opp": "Boston Red Sox",
+     "fp": "18:41",
+     "att": 25392
+    },
+    {
+     "date": "2026-08-25",
+     "opp": "Texas Rangers",
+     "fp": "18:41",
+     "att": 19892
+    },
+    {
+     "date": "2026-09-05",
+     "opp": "Minnesota Twins",
+     "fp": "18:10",
+     "att": 27749
+    },
+    {
+     "date": "2026-09-27",
+     "opp": "Colorado Rockies",
+     "fp": "14:11",
+     "att": 29767
+    }
+   ],
+   "partners_2026": [
+    "Bridgeport Kidical Mass (family ride, Sep 27, 3 mi from McGuane Playground)",
+    "All Bodies on Bikes (Jul 7)",
+    "Femmes + Thems (Sep 5)",
+    "Marz (Aug 25)",
+    "White Sox group-ticket link (section 534)"
+   ],
+   "counts": "\"Dozens\" at the racks (WBBM, May 2024). No published rider counts: NOT FOUND.",
+   "growth": "NOT FOUND (no published counts by year).",
+   "label": "VERIFIED (existence, 2026 schedule); counts UNVERIFIED",
+   "sources": [
+    "https://chicagobikesox.com",
+    "https://www.audacy.com/wxrt/news/local/chicago-bike-sox-find-winning-combination-on-south-side"
+   ]
+  },
+  {
+   "name": "Chicago Family Bike Sox Ride",
+   "kind": "family ride",
+   "url": "https://beakid.com/il/chicago/events/chicago-family-bike-sox-ride-chicago-il-20250921113000-20250921235900",
+   "what": "Family ride to the Sep 21, 2025 home game (vs San Diego) listed as a joint ride with Bridgeport Kidical Mass and Chicago Family Biking.",
+   "years_active": "2025 listing; repeated Sep 27, 2026 per chicagobikesox.com",
+   "counts": "NOT FOUND",
+   "growth": "NOT FOUND",
+   "label": "PARTIAL (event-listing snippet; game date checked on statsapi.mlb.com)",
+   "sources": [
+    "https://beakid.com/il/chicago/events/chicago-family-bike-sox-ride-chicago-il-20250921113000-20250921235900",
+    "https://chicagobikesox.com"
+   ]
+  },
+  {
+   "name": "Active Transportation Alliance \"Bike to the Sox\"",
+   "kind": "one-off advocacy-group ride",
+   "url": "https://activetrans.org/blog/bike-to-the-sox-on-july-30",
+   "what": "North Side to Bridgeport ride for a Sunday July 30 game vs Cleveland at Guaranteed Rate Field; meet Lincoln Park Conservatory 11:30 am, ~9 miles on the Lakefront Trail (search snippet; page returned 403).",
+   "years_active": "Year not printed in snippet; the only Sunday Jul 30 CLE-at-CWS game at \"Guaranteed Rate Field\" is 2017-07-30 (statsapi). No evidence of a recurring Active Trans Sox ride: NOT FOUND.",
+   "counts": "NOT FOUND",
+   "growth": "NOT FOUND",
+   "label": "PARTIAL",
+   "sources": [
+    "https://activetrans.org/blog/bike-to-the-sox-on-july-30"
+   ]
+  }
+ ],
+ "valet": {
+  "current": "No bike valet at Rate Field found. The White Sox A-Z guide lists only \"a limited number of bike racks\" (Gates 2-3 and 35th St near Gate 5) and a Divvy station outside Gate 6.",
+  "history": "2016: Divvy ran its valet (guaranteed dock) at Wentworth Ave & 35th St for the two Crosstown Classic games at then-U.S. Cellular Field, when the 35th & Wentworth Divvy station opened (DNAinfo, Jul 25, 2016). No later valet found.",
+  "label": "VERIFIED (guide text, 2016 article); absence = NOT FOUND, not proof",
+  "sources": [
+   "https://www.mlb.com/whitesox/ballpark/information/guide",
+   "https://www.dnainfo.com/chicago/20160725/armour-square/divvy-bike-station-installed-at-us-cellular-field"
+  ]
+ },
+ "racks": {
+  "team_count": "NOT FOUND (team publishes no rack count)",
+  "city_800m": {
+   "records": 31,
+   "racks": 89,
+   "frontage_racks": 23,
+   "frontage_records": [
+    "325-333 W. 35th",
+    "Guaranteed Rate Field, S. Wentworth & W.35th",
+    "333 W 35th St",
+    "333 W 35th St"
+   ]
+  },
+  "note": "City Bike Racks dataset (installed 2015-2026) within 800 m of Rate Field, de-duplicated on location+quantity. \"quantity\" is the dataset's rack count per record (one corral record counts corrals). Racks on ballpark property may be missing.",
+  "label": "PARTIAL",
+  "sources": [
+   "https://data.cityofchicago.org/d/hgdw-64h3",
+   "https://www.mlb.com/whitesox/ballpark/information/guide"
+  ]
+ },
+ "divvy_on_bikesox_nights": {
+  "dates": [
+   "2026-04-28",
+   "2026-05-26",
+   "2026-06-09",
+   "2026-06-23",
+   "2026-07-07",
+   "2026-08-25",
+   "2026-09-05",
+   "2026-09-27"
+  ],
+  "n_home": 8,
+  "pre_bs": 25.6,
+  "pre_x_bs": 19.3,
+  "pre_x_other_tue_night": 13.1,
+  "n_other_tue_night": 5,
+  "pre_x_all_reg": 14.6,
+  "note": "Divvy only: Bike Sox members mostly ride their own bikes, which Divvy does not count."
+ },
+ "not_found": [
+  "A \"Bike to the Ballpark\" program for the White Sox",
+  "Any White Sox or Active Trans bike valet after 2016",
+  "Published Bike Sox rider counts or growth by year",
+  "Official count of ballpark bike racks/spaces",
+  "Bike Sox founding year"
+ ]
+}

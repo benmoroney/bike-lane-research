@@ -42,7 +42,7 @@ Accessed 2026-12-04, by the coordinator. The data comes from running queries aga
 ## 2. Claims addressed
 | # | Verdict | Evidence |
 |---|---|---|
-| 10 | **MOSTLY SUPPORTED** | Bridgeport community area (60), 2021-2025, CPD crash data:<br>• **3,747 crashes** (claim: 3,000+) ✔<br>• **68 people killed or seriously injured** (claim: 73)<br>• **4 under 18** (claim: 4) ✔<br>• **6 aged 65+** (claim: 9)<br>• **5 deaths** (claim: 7)<br>The differences are likely in method: CDOT may geocode differently, and age is missing in some records. The whole 11th Ward over the same years: 8,035 crashes, 150 KSI, 14 deaths. |
+| 10 | **MOSTLY SUPPORTED** | Bridgeport community area (60), 2021-2025, CPD crash data:<br>• **3,747 crashes** (claim: 3,000+) ✔<br>• **68 people killed or seriously injured** (claim: 73)<br>• **4 under 18** (claim: 4) ✔<br>• **6 aged 65+** (claim: 9)<br>• **5 deaths** (claim: 7)<br>The differences are likely in method: CDOT may geocode differently, and age is missing in some records. The whole 11th Ward over the same years: 8,918 crashes, 160 KSI, 14 deaths (corrected 2026-12-04; 8,035/150 came from a clipped box). |
 | 8/9 | VERIFIED (official) | The Vision Zero fatality list records the 2026-06-05 cyclist death at 3234 S Halsted as a dooring in the bike lane. |
 
 ## 3. Corridor data (proposal streets)

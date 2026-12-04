@@ -22,7 +22,7 @@
    - From winter 2022 on, at most one winter day per season had fewer than 10 area trips.
    - What is true in the claim: July/August is about 6x January.
 2. **Growth.** Area trips went from 59,572 (2019) to 99,848 (2021), 127,086 (2023) and a peak of 129,422 (2024). They fell to 107,483 (2025), and Jan–Oct 2026 is 108,803.
-   - 2019 to 2024: area +117%, citywide +53% (3.82M to 5.86M).
+   - 2019 to 2024: area +126% (corrected 2026-12-04 from +117%: the Halsted & 21st edge station was counted only in 2019), citywide +53% (3.82M to 5.86M).
    - The area's share of citywide trips went from 1.56% (2019) to 2.22% (2023), then 1.88% (2026).
    - Jan–Oct 2026 vs Jan–Oct 2025: area +11.4%, city +14.7%.
 3. **The 2025 dip is unexplained.** Jan–Oct area trips fell 17.5% from 2024 to 2025, while the city fell 5.4%.

@@ -2,11 +2,20 @@
 
 Status as of 2026-12-04. Repo: benmoroney/bike-lane-research.
 
+## UPDATE 2026-12-04 (late): interactive web report in progress
+Goal: a scrollytelling claude.ai artifact for the Lee meeting (Mon Dec 7). The decisions are in agents/WEB-BRIEF.md.
+- Team of 20 agents. Shared brief: agents/WEB-BRIEF.md.
+- Outputs: report/web/data/*.json|geojson (page data), report/web/claims/*.json (sourced claims), tools/web/*.py (scripts).
+- Wave 1-2 (agents 1-8): basemap, network timeline, crashes, victims, divvy, sox, corridors, census.
+- Waves 3-4 (agents 9-20): traffic counts, parking/curb + businesses, economics, news/process verification + Kerr article, history/VZ-plan timeline, winter/emergency/cost, concerns -> design asks for Lee, copy drafts, SVG cross-sections, then fact-check, design-rule lint, render QA.
+- Page: report/web/index.html, published with publish_files (data as sibling files). D3 vector map, no tiles: the artifact CSP blocks remote images, geolocation and downloads, so "find my block" is an intersection picker and exports are Copy CSV.
+- Official extents (CDOT projects page, read 2026-12-04): 35th Ashland-Halsted 1.0 mi; 26th Canal-Federal 0.25 mi; Halsted 26th-Pershing 1.5 mi; Emerald Pershing-26th 1.5 mi; Union Pershing-26th 1.5 mi. Survey and RSVP are Microsoft Forms linked from chicago.gov/bridgeport2027.
+
 ## UPDATE 2026-12-04 (evening, local session on Ben's machine)
 Deadlines: **flyer due Sat Dec 5**, **meeting with Ald. Lee Mon Dec 7**, hearing Thu Dec 10.
 Done this session (running locally, where data.cityofchicago.org works; chicago.gov still blocks scripted access):
 - Crash data pulled. `tools/safety-crashes/crash_queries.py` now uses 10k pages and KSI-only people; `summarize_ksi.py` and `corridor_trend.py` are new. Outputs are in `data/processed/safety-crashes/`.
-  - Claim 10 is now MOSTLY SUPPORTED. Bridgeport 2021-25: 3,747 crashes, 68 KSI, 4 under 18, 6 aged 65+, 5 deaths. Ward 11: 8,035 crashes, 150 KSI, 14 deaths.
+  - Claim 10 is now MOSTLY SUPPORTED. Bridgeport 2021-25: 3,747 crashes, 68 KSI, 4 under 18, 6 aged 65+, 5 deaths. Ward 11: 8,918 crashes, 160 KSI, 14 deaths (corrected 2026-12-04: the earlier 8,035/150 pull used a box that clipped the ward).
 - New area `research/vision-zero/`: plan targets, the missed goal, the official fatality list (gzaz-isa6), and city vs ward vs Bridgeport KSI index with charts in `data/processed/vision-zero/`.
   - The Riley O'Neil dooring is confirmed in the official Vision Zero list.
 - New area `research/history-daley/`: R.M. Daley's bike record (1991 advisory council, Bike 2000, Bike 2015 aim to halve bike injuries) and Halsted lane history, including the 2021 Amazon viaduct removal.
@@ -15,6 +24,7 @@ Done this session (running locally, where data.cityofchicago.org works; chicago.
   - `report/flyer/flyer.html` + `flyer.pdf`: two-sided letter. Fill in the "Prepared by" line, and have the Chinese line checked by a native speaker.
   - `report/lee-meeting/brief.md/.html/.pdf`.
   - Both are published as private claude.ai artifacts.
+  - Flyer translations: `report/flyer/flyer-cantonese.*` (Traditional, written Cantonese) and `flyer-mandarin.*` (Simplified). Edit `report/flyer/i18n/*.body.html`, then run `.venv/bin/python tools/report/build_i18n.py`. Need native-speaker review before printing. The Lee brief stays English-only by decision. All three flyers (EN/Cantonese/Mandarin) are now written as advocacy FOR the proposal, aimed at persuading the 11th Ward office, with no mention of the alderperson by name. The published claude.ai flyer artifact is the older neutral version.
 - Python env: `python3 -m venv .venv && .venv/bin/pip install "mcp>=1" pandas pyarrow matplotlib weasyprint markdown`.
 
 Still open before Dec 10: read the 2017 VZ plan PDF and the bridgeport2027 page in a normal browser (survey deadline, video); confirm O'Neil's age; Justin Kerr article; Halsted/35th traffic counts; Census ACS; whether Halsted is metered or an IDOT route.

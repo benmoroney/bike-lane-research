@@ -1,0 +1,84 @@
+game_id,date,game_type,opponent,start_time_local,daynight,site,duration_min,attendance,score,series
+824621,2026-04-03,REG,Toronto Blue Jays,13:10,day,CHI12,177,33171,4-5,Regular Season
+824622,2026-04-04,REG,Toronto Blue Jays,13:10,day,CHI12,167,18389,3-6,Regular Season
+824620,2026-04-05,REG,Toronto Blue Jays,13:10,day,CHI12,160,22326,0-3,Regular Season
+824619,2026-04-06,REG,Baltimore Orioles,18:40,night,CHI12,144,17221,2-1,Regular Season
+824618,2026-04-07,REG,Baltimore Orioles,14:11,day,CHI12,188,10750,4-2,Regular Season
+824617,2026-04-08,REG,Baltimore Orioles,13:11,day,CHI12,181,10133,5-3,Regular Season
+824616,2026-04-14,REG,Tampa Bay Rays,18:40,night,CHI12,173,14648,8-5,Regular Season
+824615,2026-04-15,REG,Tampa Bay Rays,18:52,night,CHI12,159,10193,8-3,Regular Season
+824614,2026-04-16,REG,Tampa Bay Rays,13:10,day,CHI12,195,10128,5-3,Regular Season
+824611,2026-04-24,REG,Washington Nationals,18:40,night,CHI12,157,17588,4-5,Regular Season
+824613,2026-04-25,REG,Washington Nationals,15:10,day,CHI12,184,35174,6-3,Regular Season
+824612,2026-04-26,REG,Washington Nationals,13:10,day,CHI12,147,24259,2-1,Regular Season
+824609,2026-04-27,REG,Los Angeles Angels,21:40,night,CHI12,173,10193,7-8,Regular Season
+824610,2026-04-28,REG,Los Angeles Angels,18:40,night,CHI12,167,11857,2-5,Regular Season
+824608,2026-04-29,REG,Los Angeles Angels,12:11,day,CHI12,175,15901,2-3,Regular Season
+824607,2026-05-08,REG,Seattle Mariners,18:41,night,CHI12,159,23011,12-8,Regular Season
+824606,2026-05-09,REG,Seattle Mariners,18:11,night,CHI12,171,25438,1-6,Regular Season
+824605,2026-05-10,REG,Seattle Mariners,13:10,day,CHI12,150,19247,1-2,Regular Season
+824604,2026-05-12,REG,Kansas City Royals,18:41,night,CHI12,153,13256,5-6,Regular Season
+824603,2026-05-13,REG,Kansas City Royals,18:41,night,CHI12,151,11905,5-6,Regular Season
+824602,2026-05-14,REG,Kansas City Royals,18:41,night,CHI12,149,14913,2-6,Regular Season
+824601,2026-05-15,REG,Chicago Cubs,18:40,night,CHI12,188,38723,10-5,Regular Season
+824600,2026-05-16,REG,Chicago Cubs,18:10,night,CHI12,160,38795,3-8,Regular Season
+824599,2026-05-17,REG,Chicago Cubs,13:11,day,CHI12,198,38608,8-9,Regular Season
+824598,2026-05-25,REG,Minnesota Twins,13:11,day,CHI12,139,30114,1-3,Regular Season
+824597,2026-05-26,REG,Minnesota Twins,18:40,night,CHI12,192,15432,5-3,Regular Season
+824596,2026-05-27,REG,Minnesota Twins,18:40,night,CHI12,140,14796,2-15,Regular Season
+824595,2026-05-28,REG,Minnesota Twins,13:10,day,CHI12,147,14194,2-6,Regular Season
+824594,2026-05-29,REG,Detroit Tigers,18:40,night,CHI12,149,30019,3-4,Regular Season
+824593,2026-05-30,REG,Detroit Tigers,13:11,day,CHI12,144,29435,1-7,Regular Season
+824592,2026-05-31,REG,Detroit Tigers,13:11,day,CHI12,140,28764,1-2,Regular Season
+824591,2026-06-09,REG,Atlanta Braves,18:40,night,CHI12,189,20494,5-6,Regular Season
+824590,2026-06-10,REG,Atlanta Braves,18:42,night,CHI12,156,14622,1-2,Regular Season
+824588,2026-06-12,REG,Los Angeles Dodgers,18:41,night,CHI12,162,37882,2-8,Regular Season
+824587,2026-06-13,REG,Los Angeles Dodgers,15:11,day,CHI12,168,37832,7-1,Regular Season
+824586,2026-06-14,REG,Los Angeles Dodgers,13:10,day,CHI12,156,38507,4-6,Regular Season
+824585,2026-06-22,REG,Cleveland Guardians,18:41,night,CHI12,183,23151,5-6,Regular Season
+824584,2026-06-23,REG,Cleveland Guardians,18:41,night,CHI12,126,28883,1-2,Regular Season
+824583,2026-06-24,REG,Cleveland Guardians,15:50,day,CHI12,198,17664,4-3,Regular Season
+824582,2026-06-26,REG,Kansas City Royals,18:40,night,CHI12,174,31130,1-22,Regular Season
+824581,2026-06-27,REG,Kansas City Royals,15:10,day,CHI12,147,28569,1-2,Regular Season
+824580,2026-06-28,REG,Kansas City Royals,13:12,day,CHI12,172,27301,5-4,Regular Season
+824579,2026-07-07,REG,Boston Red Sox,18:41,night,CHI12,173,25392,8-1,Regular Season
+824578,2026-07-08,REG,Boston Red Sox,18:41,night,CHI12,159,23973,5-0,Regular Season
+824577,2026-07-09,REG,Boston Red Sox,13:11,day,CHI12,152,19148,2-1,Regular Season
+824575,2026-07-10,REG,Athletics,18:40,night,CHI12,159,37539,1-14,Regular Season
+824576,2026-07-11,REG,Athletics,13:10,day,CHI12,136,22742,0-1,Regular Season
+824574,2026-07-12,REG,Athletics,13:10,day,CHI12,140,27175,1-9,Regular Season
+824573,2026-07-24,REG,Houston Astros,18:41,night,CHI12,198,28657,9-5,Regular Season
+824571,2026-07-25,REG,Houston Astros,18:11,night,CHI12,164,30029,4-1,Regular Season
+824572,2026-07-26,REG,Houston Astros,13:12,day,CHI12,164,32581,3-12,Regular Season
+824570,2026-07-27,REG,New York Yankees,19:00,night,CHI12,193,22357,9-5,Regular Season
+824569,2026-07-28,REG,New York Yankees,18:41,night,CHI12,163,33743,3-2,Regular Season
+824567,2026-07-29,REG,New York Yankees,18:40,night,CHI12,223,31694,5-6,Regular Season
+824568,2026-07-30,REG,New York Yankees,13:11,day,CHI12,195,29384,1-2,Regular Season
+824566,2026-08-07,REG,Cleveland Guardians,18:40,night,CHI12,153,33750,8-2,Regular Season
+824565,2026-08-08,REG,Cleveland Guardians,18:32,night,CHI12,171,38227,3-6,Regular Season
+824564,2026-08-09,REG,Cleveland Guardians,13:10,day,CHI12,173,31263,3-5,Regular Season
+824563,2026-08-11,REG,Cincinnati Reds,18:41,night,CHI12,163,38113,5-4,Regular Season
+824562,2026-08-12,REG,Cincinnati Reds,18:40,night,CHI12,142,24099,0-5,Regular Season
+824561,2026-08-13,REG,Cincinnati Reds,12:10,day,CHI12,186,17013,9-8,Regular Season
+824589,2026-08-20,REG,Atlanta Braves,13:11,day,CHI12,142,17052,2-0,Regular Season
+824559,2026-08-21,REG,New York Mets,19:00,night,CHI12,143,31599,4-6,Regular Season
+824560,2026-08-22,REG,New York Mets,18:10,night,CHI12,203,30705,10-5,Regular Season
+824558,2026-08-23,REG,New York Mets,13:09,day,CHI12,154,27721,1-2,Regular Season
+824557,2026-08-24,REG,Texas Rangers,18:41,night,CHI12,187,11471,11-2,Regular Season
+824556,2026-08-25,REG,Texas Rangers,18:41,night,CHI12,196,19892,7-11,Regular Season
+824555,2026-08-26,REG,Texas Rangers,18:41,night,CHI12,201,16038,4-10,Regular Season
+824554,2026-09-04,REG,Minnesota Twins,18:40,night,CHI12,139,25616,1-4,Regular Season
+824553,2026-09-05,REG,Minnesota Twins,18:10,night,CHI12,163,27749,6-4,Regular Season
+824552,2026-09-06,REG,Minnesota Twins,17:20,night,CHI12,176,32024,1-10,Regular Season
+824551,2026-09-08,REG,Pittsburgh Pirates,18:41,night,CHI12,161,18375,9-3,Regular Season
+824549,2026-09-09,REG,Pittsburgh Pirates,18:40,night,CHI12,180,14803,4-2,Regular Season
+824550,2026-09-10,REG,Pittsburgh Pirates,18:39,night,CHI12,149,17741,2-0,Regular Season
+824548,2026-09-17,REG,Detroit Tigers,18:40,night,CHI12,153,18472,1-3,Regular Season
+824547,2026-09-18,REG,Detroit Tigers,18:40,night,CHI12,194,26204,11-8,Regular Season
+824545,2026-09-19,REG,Detroit Tigers,13:11,day,CHI12,159,30631,1-3,Regular Season
+824546,2026-09-20,REG,Detroit Tigers,17:00,day,CHI12,170,21354,1-8,Regular Season
+824544,2026-09-25,REG,Colorado Rockies,18:41,night,CHI12,151,35778,1-6,Regular Season
+824543,2026-09-26,REG,Colorado Rockies,18:10,night,CHI12,166,31938,9-6,Regular Season
+824542,2026-09-27,REG,Colorado Rockies,14:11,day,CHI12,139,29767,2-4,Regular Season
+849833,2026-10-07,D,Cleveland Guardians,15:07,day,CHI12,196,40590,9-3,AL Division Series
+849832,2026-10-08,D,Cleveland Guardians,19:08,night,CHI12,219,39920,9-5,AL Division Series
