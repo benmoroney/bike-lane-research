@@ -32,6 +32,10 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
   The gaps are likely down to how locations are coded.
 
 ## 2. Vision Zero: where the 11th Ward stands now that the plan has ended
+- **Pre-plan baseline (2017 Action Plan, IDOT data, excludes expressways):** 2010–2014 averaged **111 deaths** and about **1,900 serious injuries** a year (deaths by year: 120, 101, 122, 113, 98).
+  - 2025 had 100 deaths, about 10% below that baseline. The sources count deaths slightly differently.
+- **Bridgeport was not a Vision Zero priority.** It was not one of the plan's 8 High Crash Areas. None of its streets were on the plan's High Crash Corridor list; the nearest were Western from 35th to Garfield, and Halsted only south of 67th.
+  - The ward got no targeted Vision Zero investment, yet the June 2026 death happened here.
 - **The plan (June 2017, Mayor Emanuel):**
   - Main goal: zero traffic deaths and serious injuries by 2026.
   - Interim targets: −20% deaths and −35% serious injuries by 2020.
@@ -56,7 +60,21 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
   - The budget office says later years simply aren't authorized yet.
   - The implication is that projects funded in 2026–27 are the ones most likely to get built.
 
-## 3. Bridgeport heritage
+## 3. Proven elsewhere: Complete Streets results
+- **Citywide (CDOT 2025):** deaths in 2024 were 30% below the 2021 peak, against 9% nationwide. Serious injuries were 18% below 2021, the lowest since 2012.
+- **Grand Ave, Chicago Ave to Damen (2024):**
+  - Zero severe crashes since installation, against about 4 a year before.
+  - Injuries down 13%; bike riding up 52% (CDOT, data through Nov 2025).
+- **Long Ave greenway:** a 97% drop in the share of drivers over 20 mph. This is the model for the proposed **Union Ave greenway**.
+- **NYC DOT (2021), 100+ miles of lanes studied:** protected lanes cut cyclists' injury risk by 34%.
+- **Hoboken, NJ:** 9 years with no traffic deaths. Daylighting (no parking near crosswalks), lower speeds and signal timing together.
+- **Our own check, to keep expectations honest** (CPD data, 50 m buffers):
+  - Milwaukee Ave from Western to California (2020): crashes −17%, against −7% citywide.
+  - Severe crashes on single corridors are too few (about 2 a year) to show an effect.
+  - Clark St from Hollywood to Devon, after its 2023 curb upgrade, was inconclusive.
+  - **Do not promise a Halsted-specific percentage.** The evidence for the design is network-wide.
+
+## 4. Bridgeport heritage
 - **Mayor Richard M. Daley:**
   - Created the Mayor's Bicycle Advisory Council in 1991.
   - The Bike 2000 Plan (1992) called for 300 miles of bikeways.
@@ -66,7 +84,7 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
   - He reportedly rode more than 150 miles a week (Christian Science Monitor, 2002).
 - **The point:** cycling is not an outsider's cause in Bridgeport. Finishing Halsted is consistent with the neighborhood's own civic legacy.
 
-## 4. Riders: who and when (Divvy open data, 2019–Oct 2026)
+## 5. Riders: who and when (Divvy open data, 2019–Oct 2026)
 - **Year-round use.**
   - June–September carry about 53% of area trips.
   - A winter day averages 100–145 trips, about ¼ of a summer day.
@@ -81,7 +99,7 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
   - Riders come mostly from the north and northwest, along the Halsted and 26th St corridors.
   - Absolute numbers are small: Divvy is not a measure of all cycling to games.
 
-## 5. Residents' concerns we take seriously, and proposed responses
+## 6. Residents' concerns we take seriously, and proposed responses
 | Concern | What's true | Suggested commitment |
 |---|---|---|
 | Parking loss | One side of Halsted and 35th loses parking; no counts are published. A rough estimate: Emerald diagonal parking could offset about Halsted's loss, but not Halsted plus 35th. | Publish block-by-block counts before final design. Let businesses help choose the side. Keep loading zones and short-term spaces. Check whether Halsted has metered spaces (meter-contract costs if removed). |
@@ -91,10 +109,16 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
 | Snow | Mini-plows exist; past service has been uneven. | Written Streets and Sanitation commitment; snow reporting through 311. |
 | Cost | Not published; paid from capital bonds, which are separate from the operating deficit. | Publish the cost and funding mix. |
 | Process | Early engagement; Lee says the plan is not final. | Show what changed in response to input. Extend the survey if needed. |
-| Chinatown language access | About half of Armour Square adults have limited English (ACS, see community findings). | Chinese-language materials and interpreters; sessions at CBCAC and the Pui Tak Center. |
+| Chinatown language access | About half of Armour Square adults have limited English (ACS, see community findings). CDOT's meeting flyer is available in Chinese and Spanish. | Cantonese and Mandarin interpreters on Dec 10; a Chinese-language survey; sessions at CBCAC and the Pui Tak Center. |
 | "Brighton Park ripped theirs out" | False: Archer was adjusted (17 spaces restored, a short barrier section removed). | Get the design details right up front to avoid a costly redo. |
 
-## 6. Gaps worth raising with CDOT
+## 7. Gaps worth raising with CDOT
+**What CDOT's project page (chicago.gov/bridgeport2027) says, and doesn't:**
+   - It confirms all five projects. 35th is 1.0 mile; CDOT has **recorded speeds up to 70 mph** there. 26th is 0.25 mile; Halsted, Emerald and Union are each 1.5 miles.
+   - It links the survey, the video and an RSVP form.
+   - It does **not** mention parking removal on Halsted or 35th. That comes only from staff quotes in the press. Ask CDOT to post the parking plan and counts.
+   - It gives **no survey deadline**.
+   - Its "Infrastructure Glossary" has copy-paste errors. "Protected bike lane" is defined as shared-lane markings, and "back-in angle parking" as bike parking. Worth fixing before Dec 10, since opponents may seize on them.
 1. Will the plan fix the **Halsted bike-lane gap under the Orange Line/Metra viaduct, north of Archer**? The lane was removed in Dec 2021 for the Amazon turn lane.
 2. Which **side** of Halsted and 35th keeps parking, and how is that decided?
 3. What is the **cost**, the **schedule**, and the **survey deadline**?
@@ -105,4 +129,5 @@ Build the Halsted and 35th protected lanes. Settle the real tradeoffs (parking s
 - Crash data: `data/processed/safety-crashes/` and `data/processed/vision-zero/`. Methods are in `research/vision-zero/findings.md`.
 - Ridership: `research/divvy-ridership/findings.md` and `research/sox-gameday/findings.md`.
 - History: `research/history-daley/findings.md`.
+- Complete Streets results: `research/complete-streets/findings.md`.
 - News: Sun-Times 2025-08-25 and 2026-12-02; Block Club 2026-02-23; Tribune 2026-12-02; Streetsblog Chicago 2022-02-16; Christian Science Monitor 2002-07-30; Governing 2006.

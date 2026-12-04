@@ -64,3 +64,24 @@ Accessed 2026-12-04, by the coordinator. The data comes from running queries aga
 - Check whether the ward's Halsted, Archer or Cermak segments are on the 2018 High Crash Corridor list (HCC Framework Plan PDF).
 - Find out whether CDOT has announced a successor plan ("Vision Zero 2.0"); nothing was found as of 2026-12-04.
 - Get IDOT statewide crash data for the years before 2017, if a true pre-plan baseline is needed.
+
+## 6. Update 2026-12-04: the 2017 Action Plan PDF (now in the repo at research/17_0612 VZ Action Plan_FOR WEB.pdf)
+- **Baseline: VERIFIED.** IDOT 2010-2014, excluding expressways:
+  - Killed: 120, 101, 122, 113, 98 (2010-2014). Total 554; average 111 a year.
+  - Seriously injured: 1,844, 1,800, 1,826, 1,982, 2,028. Total 9,480; average 1,896 a year.
+  - KSI rose 8% over 2010-2014.
+- **Compared with the CDOT fatality list:** 2025 (100) is about 10% below the 2010-14 average. 2021 (186) was 68% above it. The two sources differ in definitions, so treat these comparisons as approximate.
+- **High Crash Areas: VERIFIED.** There are 8, none covering the 11th Ward:
+  1. Belmont-Cragin
+  2. Austin
+  3. Near Northwest Side
+  4. West Side
+  5. Near West Side
+  6. Downtown
+  7. Englewood
+  8. Washington Park
+- **High Crash Corridors: VERIFIED.** The plan lists 31 neighborhood corridors and 12 downtown corridors. None are in Bridgeport or Armour Square. The nearest are:
+  - Western Ave/Blvd from 35th to Garfield (#20)
+  - Roosevelt from Halsted to Michigan (#18)
+  - Halsted, but only from Marquette (67th) to 79th (#26)
+- The plan's 2020 targets were −20% deaths and −35% serious injuries, with elimination by 2026 (p. 6, 22).
