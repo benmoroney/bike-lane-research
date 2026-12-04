@@ -1,0 +1,129 @@
+year,corridor,rideable_type,member_casual,trips
+2019,26th St,classic_bike,casual,73
+2019,26th St,classic_bike,member,313
+2019,31st St,classic_bike,casual,284
+2019,31st St,classic_bike,member,2650
+2019,35th St,classic_bike,casual,318
+2019,35th St,classic_bike,member,1939
+2019,Halsted/Emerald (~800 W),classic_bike,casual,539
+2019,Halsted/Emerald (~800 W),classic_bike,member,3798
+2020,26th St,classic_bike,casual,44
+2020,26th St,classic_bike,member,232
+2020,26th St,electric_bike,casual,7
+2020,26th St,electric_bike,member,21
+2020,31st St,classic_bike,casual,559
+2020,31st St,classic_bike,member,1602
+2020,31st St,electric_bike,casual,110
+2020,31st St,electric_bike,member,263
+2020,35th St,classic_bike,casual,437
+2020,35th St,classic_bike,member,1070
+2020,35th St,electric_bike,casual,97
+2020,35th St,electric_bike,member,61
+2020,Halsted/Emerald (~800 W),classic_bike,casual,795
+2020,Halsted/Emerald (~800 W),classic_bike,member,2297
+2020,Halsted/Emerald (~800 W),electric_bike,casual,144
+2020,Halsted/Emerald (~800 W),electric_bike,member,406
+2021,26th St,classic_bike,casual,119
+2021,26th St,classic_bike,member,247
+2021,26th St,electric_bike,casual,34
+2021,26th St,electric_bike,member,45
+2021,31st St,classic_bike,casual,887
+2021,31st St,classic_bike,member,3534
+2021,31st St,electric_bike,casual,383
+2021,31st St,electric_bike,member,1118
+2021,35th St,classic_bike,casual,778
+2021,35th St,classic_bike,member,1978
+2021,35th St,electric_bike,casual,524
+2021,35th St,electric_bike,member,720
+2021,Halsted/Emerald (~800 W),classic_bike,casual,1245
+2021,Halsted/Emerald (~800 W),classic_bike,member,2970
+2021,Halsted/Emerald (~800 W),electric_bike,casual,856
+2021,Halsted/Emerald (~800 W),electric_bike,member,1193
+2022,26th St,classic_bike,casual,111
+2022,26th St,classic_bike,member,188
+2022,26th St,electric_bike,casual,99
+2022,26th St,electric_bike,member,187
+2022,31st St,classic_bike,casual,757
+2022,31st St,classic_bike,member,2942
+2022,31st St,electric_bike,casual,718
+2022,31st St,electric_bike,member,3170
+2022,35th St,classic_bike,casual,592
+2022,35th St,classic_bike,member,1524
+2022,35th St,electric_bike,casual,874
+2022,35th St,electric_bike,member,1404
+2022,Halsted/Emerald (~800 W),classic_bike,casual,923
+2022,Halsted/Emerald (~800 W),classic_bike,member,2135
+2022,Halsted/Emerald (~800 W),electric_bike,casual,1116
+2022,Halsted/Emerald (~800 W),electric_bike,member,1841
+2023,26th St,classic_bike,casual,94
+2023,26th St,classic_bike,member,360
+2023,26th St,electric_bike,casual,47
+2023,26th St,electric_bike,member,188
+2023,31st St,classic_bike,casual,661
+2023,31st St,classic_bike,member,3635
+2023,31st St,electric_bike,casual,719
+2023,31st St,electric_bike,member,4082
+2023,35th St,classic_bike,casual,705
+2023,35th St,classic_bike,member,2183
+2023,35th St,electric_bike,casual,677
+2023,35th St,electric_bike,member,2296
+2023,Halsted/Emerald (~800 W),classic_bike,casual,856
+2023,Halsted/Emerald (~800 W),classic_bike,member,1955
+2023,Halsted/Emerald (~800 W),electric_bike,casual,1104
+2023,Halsted/Emerald (~800 W),electric_bike,member,2004
+2024,26th St,classic_bike,casual,100
+2024,26th St,classic_bike,member,299
+2024,26th St,electric_bike,casual,91
+2024,26th St,electric_bike,member,472
+2024,26th St,electric_scooter,casual,6
+2024,26th St,electric_scooter,member,17
+2024,31st St,classic_bike,casual,595
+2024,31st St,classic_bike,member,3099
+2024,31st St,electric_bike,casual,672
+2024,31st St,electric_bike,member,3353
+2024,31st St,electric_scooter,casual,78
+2024,31st St,electric_scooter,member,151
+2024,35th St,classic_bike,casual,768
+2024,35th St,classic_bike,member,1492
+2024,35th St,electric_bike,casual,1039
+2024,35th St,electric_bike,member,1689
+2024,35th St,electric_scooter,casual,106
+2024,35th St,electric_scooter,member,78
+2024,Halsted/Emerald (~800 W),classic_bike,casual,695
+2024,Halsted/Emerald (~800 W),classic_bike,member,1943
+2024,Halsted/Emerald (~800 W),electric_bike,casual,885
+2024,Halsted/Emerald (~800 W),electric_bike,member,2022
+2024,Halsted/Emerald (~800 W),electric_scooter,casual,115
+2024,Halsted/Emerald (~800 W),electric_scooter,member,68
+2025,26th St,classic_bike,casual,58
+2025,26th St,classic_bike,member,86
+2025,26th St,electric_bike,casual,83
+2025,26th St,electric_bike,member,76
+2025,31st St,classic_bike,casual,483
+2025,31st St,classic_bike,member,749
+2025,31st St,electric_bike,casual,836
+2025,31st St,electric_bike,member,1833
+2025,35th St,classic_bike,casual,479
+2025,35th St,classic_bike,member,618
+2025,35th St,electric_bike,casual,1308
+2025,35th St,electric_bike,member,1417
+2025,Halsted/Emerald (~800 W),classic_bike,casual,448
+2025,Halsted/Emerald (~800 W),classic_bike,member,1143
+2025,Halsted/Emerald (~800 W),electric_bike,casual,1317
+2025,Halsted/Emerald (~800 W),electric_bike,member,2705
+2026,26th St,classic_bike,casual,44
+2026,26th St,classic_bike,member,228
+2026,26th St,electric_bike,casual,156
+2026,26th St,electric_bike,member,205
+2026,31st St,classic_bike,casual,310
+2026,31st St,classic_bike,member,704
+2026,31st St,electric_bike,casual,890
+2026,31st St,electric_bike,member,1643
+2026,35th St,classic_bike,casual,312
+2026,35th St,classic_bike,member,565
+2026,35th St,electric_bike,casual,1588
+2026,35th St,electric_bike,member,1487
+2026,Halsted/Emerald (~800 W),classic_bike,casual,275
+2026,Halsted/Emerald (~800 W),classic_bike,member,888
+2026,Halsted/Emerald (~800 W),electric_bike,casual,1357
+2026,Halsted/Emerald (~800 W),electric_bike,member,3553
