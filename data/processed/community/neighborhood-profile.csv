@@ -1,0 +1,29 @@
+geography,indicator,value,definition,time_window,source,status
+Bridgeport (CCA 60),median_household_income,74610,Median household income (CMAP table; 2024 dollars per snapshot),ACS 2020-2024 5-yr,CMAP Community Data Snapshot Bridgeport June 2026 (via search excerpt),PARTIAL
+Armour Square (CCA 34),median_household_income,45340,Median household income,ACS 2020-2024 5-yr,CMAP Community Data Snapshot Armour Square June 2026 (via search excerpt),PARTIAL
+City of Chicago,median_household_income,77902,Median household income,ACS 2020-2024 5-yr,CMAP snapshots (comparison column),PARTIAL
+CMAP region,median_household_income,93091,Median household income,ACS 2020-2024 5-yr,CMAP snapshots (comparison column),PARTIAL
+Bridgeport (CCA 60),commute_drive_alone_pct,46.4,Share of workers 16+ (CMAP 'over time' table; work-at-home shown separately),ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_carpool_pct,13.1,same,ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_transit_pct,16.6,same,ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_walk_or_bike_pct,5.5,Walk and bike combined (CMAP does not split),ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_work_at_home_pct,16.0,Workers who work at home (2899 workers),ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_drive_alone_pct_2010_14,52.5,same definition earlier window,ACS 2010-2014 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),commute_walk_or_bike_pct_2010_14,8.6,same definition earlier window,ACS 2010-2014 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Armour Square (CCA 34),commute_drive_alone_pct,43.1,Share of workers (2584 workers),ACS 2020-2024 5-yr,CMAP Armour Square snapshot,PARTIAL
+Armour Square (CCA 34),commute_carpool_pct,20.2,Share of workers (1209 workers),ACS 2020-2024 5-yr,CMAP Armour Square snapshot,PARTIAL
+City of Chicago,households_no_vehicle_pct,26.6,Households with no vehicle available (308497),ACS 2020-2024 5-yr,CMAP Chicago municipality snapshot,PARTIAL
+Armour Square (CCA 34),households_no_vehicle_pct,UNRESOLVED,Search excerpt showed 4.0% but comparison columns (city 7.4%) conflict with city 26.6%; likely misread row,ACS 2020-2024 5-yr,CMAP Armour Square snapshot,CONTRADICTED
+Bridgeport (CCA 60),speaks_chinese_at_home_pct,31.5,Share of population 5+ speaking Chinese at home,ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),non_english_at_home_pct,51.0,Share of population 5+ speaking a language other than English,ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Bridgeport (CCA 60),english_less_than_very_well_pct,28.6,Persons 5+ speaking English less than very well (9199),ACS 2020-2024 5-yr,CMAP Bridgeport snapshot,PARTIAL
+Armour Square (CCA 34),speaks_chinese_at_home_pct,58.3,Share of population 5+ speaking Chinese at home (64.1 in 2010-14),ACS 2020-2024 5-yr,CMAP Armour Square snapshot,PARTIAL
+Armour Square (CCA 34),english_only_pct,34.3,Persons 5+ English only (4563),ACS 2020-2024 5-yr,CMAP Armour Square snapshot,PARTIAL
+Armour Square (CCA 34),english_less_than_very_well_pct,50.5,Persons 5+ speaking English less than very well (6718),ACS 2020-2024 5-yr,CMAP Armour Square snapshot,PARTIAL
+City of Chicago,english_less_than_very_well_pct,14.6,Persons 5+ speaking English less than very well,ACS 2020-2024 5-yr,CMAP snapshots,PARTIAL
+Armour Square (CCA 34),lep_households_pct,62,Limited-English-proficiency households (CDPH via Chicago Health Atlas; cited secondhand),2020-2021,South Shore Hospital CHNA 2022 citing Chicago Health Atlas,UNVERIFIED
+Armour Square (CCA 34),population,13885,Total population (Wikipedia; dashboard shows ~13842),2024 (ACS 5-yr),Wikipedia / Chicago Community Dashboard,PARTIAL
+Armour Square (CCA 34),under5_pct,4.2,Share under 5 (580),ACS 2020-2024 5-yr,Chicago Community Dashboard,PARTIAL
+Bridgeport (CCA 60),population,~33000,Total population (dashboard 33039 for 2020; 33091 cited for 2019-23),ACS 5-yr,Chicago Community Dashboard / secondary,PARTIAL
+Bridgeport (CCA 60),asian_pct,39-41,Non-Hispanic Asian share (39% ACS 2017-21 Medill; 40.7% ACS 2019-23 secondary),ACS 5-yr,Medill Reports; Wikipedia/Grokipedia,PARTIAL
+Bridgeport (CCA 60),asian_growth_2010_2020,3138 (+28%),Asian population change 2010->2020 decennial,2010-2020 Census,Chicago Sun-Times 2021-11-09,PARTIAL

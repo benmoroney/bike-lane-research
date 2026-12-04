@@ -1,0 +1,6 @@
+component,count_2021_2025,unit_cost_usd,unit_cost_source,total_usd,notes
+deaths,7,14393000,NSC Injury Facts 2024 comprehensive cost per death,100751000,count from claim 10 (Bike Grid Now citing CDOT) - UNVERIFIED pending crash-data agent
+serious_injuries (KSI minus deaths),66,1167000,NSC Injury Facts 2024 comprehensive cost per disabling injury,77022000,assumes 73 KSI includes the 7 deaths
+total_KSI_only,,,,177773000,excludes ~2900+ minor-injury and property-damage crashes; 5-yr total; ~35.6M per year
+deaths_alt_USDOT_VSL_2025,7,14200000,USDOT VSL base year 2025,99400000,cross-check of death component
+deaths_economic_only_NHTSA_2019,7,1600000,NHTSA Blincoe 2023 (2019 dollars) avg economic cost per fatality,11200000,excludes quality-of-life; budget-type costs only
