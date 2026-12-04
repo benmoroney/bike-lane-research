@@ -2,9 +2,26 @@
 
 Status as of 2026-12-04. Repo: benmoroney/bike-lane-research.
 
-## Where we are
+## UPDATE 2026-12-04 (evening, local session on Ben's machine)
+Deadlines: **flyer due Sat Dec 5**, **meeting with Ald. Lee Mon Dec 7**, hearing Thu Dec 10.
+Done this session (running locally, where data.cityofchicago.org works; chicago.gov still blocks scripted access):
+- Crash data pulled. `tools/safety-crashes/crash_queries.py` now uses 10k pages and KSI-only people; `summarize_ksi.py` and `corridor_trend.py` are new. Outputs are in `data/processed/safety-crashes/`.
+  - Claim 10 is now MOSTLY SUPPORTED. Bridgeport 2021-25: 3,747 crashes, 68 KSI, 4 under 18, 6 aged 65+, 5 deaths. Ward 11: 8,035 crashes, 150 KSI, 14 deaths.
+- New area `research/vision-zero/`: plan targets, the missed goal, the official fatality list (gzaz-isa6), and city vs ward vs Bridgeport KSI index with charts in `data/processed/vision-zero/`.
+  - The Riley O'Neil dooring is confirmed in the official Vision Zero list.
+- New area `research/history-daley/`: R.M. Daley's bike record (1991 advisory council, Bike 2000, Bike 2015 aim to halve bike injuries) and Halsted lane history, including the 2021 Amazon viaduct removal.
+- Synthesis: `report/claims-verdicts.md` (verdict table and talking points).
+- Deliverables:
+  - `report/flyer/flyer.html` + `flyer.pdf`: two-sided letter. Fill in the "Prepared by" line, and have the Chinese line checked by a native speaker.
+  - `report/lee-meeting/brief.md/.html/.pdf`.
+  - Both are published as private claude.ai artifacts.
+- Python env: `python3 -m venv .venv && .venv/bin/pip install "mcp>=1" pandas pyarrow matplotlib weasyprint markdown`.
+
+Still open before Dec 10: read the 2017 VZ plan PDF and the bridgeport2027 page in a normal browser (survey deadline, video); confirm O'Neil's age; Justin Kerr article; Halsted/35th traffic counts; Census ACS; whether Halsted is metered or an IDOT route.
+
+## Where we were (before this update)
 Phase 1 (research) is done: 10 specialist agents ran. Every area has `research/<slug>/findings.md` (some also `agent-report.md`).
-Phase 2 (verification + data pulls) and Phase 3 (synthesis + deliverables) have not started.
+Phase 2 (verification + data pulls) and Phase 3 (synthesis + deliverables) had not started.
 
 The proposal: CDOT "Connecting Bridgeport - Transportation Safety Proposal" (released 2026-12-02).
 Halsted 26th-Pershing curb-protected (~1.5 mi); 35th Ashland-Halsted protected (~1 mi); short curb segments on 26th;

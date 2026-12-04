@@ -31,10 +31,10 @@ START, END = "2018-01-01T00:00:00", "2026-12-31T23:59:59"
 
 def soda(ds, params):
     url = BASE + ds + ".json?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=120) as r:
+    with urllib.request.urlopen(url, timeout=300) as r:
         return json.load(r)
 
-def pages(ds, params, size=50000):
+def pages(ds, params, size=10000):
     off = 0
     while True:
         rows = soda(ds, {**params, "$limit": size, "$offset": off, "$order": ":id"})
@@ -53,7 +53,7 @@ def people_params():
     # People has no location; filter by crash_record_id after crash download, or use a
     # subquery-free approach: pull people for KSI + all ped/bike in date window, then join.
     return {"$select": "crash_record_id,person_type,age,sex,injury_classification,crash_date",
-            "$where": f"crash_date between '{START}' and '{END}' AND (injury_classification in ('FATAL','INCAPACITATING INJURY') OR person_type in ('PEDESTRIAN','BICYCLE','NON-MOTOR VEHICLE'))"}
+            "$where": f"crash_date between '{START}' and '{END}' AND injury_classification in ('FATAL','INCAPACITATING INJURY')"}
 
 def pip(x, y, poly):
     inside = False
