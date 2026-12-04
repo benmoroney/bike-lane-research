@@ -12,4 +12,4 @@ Goal: help residents decide for themselves, using data, on the claims raised in 
 - agents/    - agent roster and briefs
 
 ## Status
-Intake phase. Research begins on "begin search".
+Phase 1 research complete. See CONTINUE.md for status and next steps.
