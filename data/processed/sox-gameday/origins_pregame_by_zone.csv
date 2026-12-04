@@ -1,0 +1,114 @@
+group,zone,event_trips,control_equiv_trips,excess,event_per_game,excess_per_game,share_of_event_trips
+Postseason 2021,Armour Square,10.0,5.67,4.33,5.0,2.17,0.14
+Postseason 2021,Bridgeport,2.0,0.33,1.67,1.0,0.83,0.03
+Postseason 2021,Chinatown,4.0,0.33,3.67,2.0,1.83,0.06
+Postseason 2021,Douglas,1.0,5.33,-4.33,0.5,-2.17,0.01
+Postseason 2021,Grand Boulevard,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2021,Halsted business district (26th-37th),6.0,1.67,4.33,3.0,2.17,0.08
+Postseason 2021,Logan Square,2.0,0.0,2.0,1.0,1.0,0.03
+Postseason 2021,Loop,10.0,0.0,10.0,5.0,5.0,0.14
+Postseason 2021,Lower West Side (Pilsen),3.0,0.33,2.67,1.5,1.33,0.04
+Postseason 2021,Near North Side,3.0,0.0,3.0,1.5,1.5,0.04
+Postseason 2021,Near South Side,22.0,0.33,21.67,11.0,10.83,0.3
+Postseason 2021,Near West Side,4.0,0.0,4.0,2.0,2.0,0.06
+Postseason 2021,North Center,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2021,West Town,4.0,0.0,4.0,2.0,2.0,0.06
+Postseason 2026,Armour Square,8.0,2.67,5.33,4.0,2.67,0.09
+Postseason 2026,Bridgeport,4.0,0.83,3.17,2.0,1.58,0.04
+Postseason 2026,Chinatown,4.0,0.0,4.0,2.0,2.0,0.04
+Postseason 2026,Douglas,3.0,1.42,1.58,1.5,0.79,0.03
+Postseason 2026,East Garfield Park,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,Fuller Park,1.0,0.25,0.75,0.5,0.38,0.01
+Postseason 2026,Halsted business district (26th-37th),5.0,1.25,3.75,2.5,1.88,0.06
+Postseason 2026,Hyde Park,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,Kenwood,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,Lake View,3.0,0.0,3.0,1.5,1.5,0.03
+Postseason 2026,Lincoln Park,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,Logan Square,2.0,0.0,2.0,1.0,1.0,0.02
+Postseason 2026,Loop,17.0,0.33,16.67,8.5,8.33,0.19
+Postseason 2026,Lower West Side (Pilsen),10.0,0.0,10.0,5.0,5.0,0.11
+Postseason 2026,McKinley Park,1.0,0.67,0.33,0.5,0.17,0.01
+Postseason 2026,Near North Side,7.0,0.0,7.0,3.5,3.5,0.08
+Postseason 2026,Near South Side,7.0,0.75,6.25,3.5,3.12,0.08
+Postseason 2026,Near West Side,6.0,0.0,6.0,3.0,3.0,0.07
+Postseason 2026,North Center,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,Oakland,1.0,0.0,1.0,0.5,0.5,0.01
+Postseason 2026,West Town,4.0,0.0,4.0,2.0,2.0,0.04
+Regular 2019-2025,Archer Heights,3.0,0.0,3.0,0.01,0.01,0.0
+Regular 2019-2025,Armour Square,1473.0,1220.75,252.25,2.97,0.51,0.17
+Regular 2019-2025,Avondale,6.0,0.0,6.0,0.01,0.01,0.0
+Regular 2019-2025,Bridgeport,543.0,241.08,301.92,1.09,0.61,0.06
+Regular 2019-2025,Brighton Park,6.0,0.33,5.67,0.01,0.01,0.0
+Regular 2019-2025,Chinatown,189.0,70.08,118.92,0.38,0.24,0.02
+Regular 2019-2025,Douglas,1029.0,858.67,170.33,2.07,0.34,0.12
+Regular 2019-2025,East Garfield Park,10.0,0.5,9.5,0.02,0.02,0.0
+Regular 2019-2025,Edgewater,5.0,0.0,5.0,0.01,0.01,0.0
+Regular 2019-2025,Englewood,2.0,0.0,2.0,0.0,0.0,0.0
+Regular 2019-2025,Fuller Park,90.0,40.83,49.17,0.18,0.1,0.01
+Regular 2019-2025,Gage Park,11.0,1.67,9.33,0.02,0.02,0.0
+Regular 2019-2025,Grand Boulevard,91.0,42.42,48.58,0.18,0.1,0.01
+Regular 2019-2025,Greater Grand Crossing,23.0,22.42,0.58,0.05,0.0,0.0
+Regular 2019-2025,Halsted business district (26th-37th),623.0,430.0,193.0,1.26,0.39,0.07
+Regular 2019-2025,Humboldt Park,4.0,0.0,4.0,0.01,0.01,0.0
+Regular 2019-2025,Hyde Park,149.0,52.92,96.08,0.3,0.19,0.02
+Regular 2019-2025,Kenwood,94.0,15.75,78.25,0.19,0.16,0.01
+Regular 2019-2025,Lake View,44.0,4.92,39.08,0.09,0.08,0.0
+Regular 2019-2025,Lincoln Park,113.0,10.83,102.17,0.23,0.21,0.01
+Regular 2019-2025,Lincoln Square,6.0,0.33,5.67,0.01,0.01,0.0
+Regular 2019-2025,Logan Square,47.0,1.5,45.5,0.09,0.09,0.01
+Regular 2019-2025,Loop,1052.0,161.33,890.67,2.12,1.8,0.12
+Regular 2019-2025,Lower West Side (Pilsen),558.0,48.42,509.58,1.12,1.03,0.07
+Regular 2019-2025,McKinley Park,141.0,33.33,107.67,0.28,0.22,0.02
+Regular 2019-2025,Near North Side,346.0,38.25,307.75,0.7,0.62,0.04
+Regular 2019-2025,Near South Side,1074.0,142.25,931.75,2.17,1.88,0.13
+Regular 2019-2025,Near West Side,365.0,46.17,318.83,0.74,0.64,0.04
+Regular 2019-2025,New City,28.0,6.5,21.5,0.06,0.04,0.0
+Regular 2019-2025,North Center,13.0,0.0,13.0,0.03,0.03,0.0
+Regular 2019-2025,North Lawndale,9.0,0.83,8.17,0.02,0.02,0.0
+Regular 2019-2025,Oakland,65.0,31.92,33.08,0.13,0.07,0.01
+Regular 2019-2025,Other / suburbs,3.0,0.0,3.0,0.01,0.01,0.0
+Regular 2019-2025,Rogers Park,1.0,0.33,0.67,0.0,0.0,0.0
+Regular 2019-2025,South Lawndale,27.0,1.0,26.0,0.05,0.05,0.0
+Regular 2019-2025,South Shore,4.0,2.17,1.83,0.01,0.0,0.0
+Regular 2019-2025,Uptown,14.0,0.0,14.0,0.03,0.03,0.0
+Regular 2019-2025,Washington Park,14.0,10.5,3.5,0.03,0.01,0.0
+Regular 2019-2025,West Town,192.0,4.75,187.25,0.39,0.38,0.02
+Regular 2019-2025,Woodlawn,11.0,6.25,4.75,0.02,0.01,0.0
+Regular 2026 (inferred),Archer Heights,1.0,0.0,1.0,0.02,0.02,0.0
+Regular 2026 (inferred),Armour Square,180.0,103.33,76.67,3.21,1.37,0.13
+Regular 2026 (inferred),Avondale,3.0,0.25,2.75,0.05,0.05,0.0
+Regular 2026 (inferred),Bridgeport,94.0,29.58,64.42,1.68,1.15,0.07
+Regular 2026 (inferred),Brighton Park,5.0,0.33,4.67,0.09,0.08,0.0
+Regular 2026 (inferred),Chinatown,27.0,4.67,22.33,0.48,0.4,0.02
+Regular 2026 (inferred),Douglas,101.0,62.58,38.42,1.8,0.69,0.07
+Regular 2026 (inferred),East Garfield Park,1.0,0.0,1.0,0.02,0.02,0.0
+Regular 2026 (inferred),Fuller Park,13.0,9.67,3.33,0.23,0.06,0.01
+Regular 2026 (inferred),Gage Park,3.0,0.33,2.67,0.05,0.05,0.0
+Regular 2026 (inferred),Grand Boulevard,9.0,2.08,6.92,0.16,0.12,0.01
+Regular 2026 (inferred),Greater Grand Crossing,1.0,0.0,1.0,0.02,0.02,0.0
+Regular 2026 (inferred),Halsted business district (26th-37th),100.0,45.67,54.33,1.79,0.97,0.07
+Regular 2026 (inferred),Hyde Park,24.0,5.5,18.5,0.43,0.33,0.02
+Regular 2026 (inferred),Kenwood,18.0,0.0,18.0,0.32,0.32,0.01
+Regular 2026 (inferred),Lake View,16.0,0.58,15.42,0.29,0.28,0.01
+Regular 2026 (inferred),Lincoln Park,35.0,1.75,33.25,0.62,0.59,0.02
+Regular 2026 (inferred),Logan Square,13.0,0.25,12.75,0.23,0.23,0.01
+Regular 2026 (inferred),Loop,220.0,22.17,197.83,3.93,3.53,0.16
+Regular 2026 (inferred),Lower West Side (Pilsen),113.0,6.92,106.08,2.02,1.89,0.08
+Regular 2026 (inferred),McKinley Park,26.0,2.25,23.75,0.46,0.42,0.02
+Regular 2026 (inferred),Near North Side,55.0,4.83,50.17,0.98,0.9,0.04
+Regular 2026 (inferred),Near South Side,177.0,17.33,159.67,3.16,2.85,0.13
+Regular 2026 (inferred),Near West Side,71.0,8.83,62.17,1.27,1.11,0.05
+Regular 2026 (inferred),New City,1.0,0.0,1.0,0.02,0.02,0.0
+Regular 2026 (inferred),North Center,4.0,1.0,3.0,0.07,0.05,0.0
+Regular 2026 (inferred),Oakland,9.0,2.0,7.0,0.16,0.12,0.01
+Regular 2026 (inferred),Rogers Park,2.0,0.0,2.0,0.04,0.04,0.0
+Regular 2026 (inferred),South Lawndale,2.0,0.33,1.67,0.04,0.03,0.0
+Regular 2026 (inferred),South Shore,1.0,0.0,1.0,0.02,0.02,0.0
+Regular 2026 (inferred),Uptown,6.0,0.33,5.67,0.11,0.1,0.0
+Regular 2026 (inferred),Washington Park,2.0,0.67,1.33,0.04,0.02,0.0
+Regular 2026 (inferred),West Town,56.0,3.83,52.17,1.0,0.93,0.04
+Regular 2026 (inferred),Woodlawn,2.0,1.33,0.67,0.04,0.01,0.0
+Postseason 2021,Fuller Park,0.0,0.33,-0.33,0.0,-0.17,0.0
+Postseason 2026,South Shore,0.0,0.33,-0.33,0.0,-0.17,0.0
+Regular 2026 (inferred),Edgewater,0.0,0.67,-0.67,0.0,-0.01,0.0
+Regular 2026 (inferred),Lincoln Square,0.0,2.33,-2.33,0.0,-0.04,0.0

@@ -1,0 +1,21 @@
+group,corridor,event_trips,control_equiv_trips,excess,event_per_game,excess_per_game,share_of_event_trips
+Postseason 2021,East/South (outside proposal),10.0,9.67,0.33,5.0,0.17,0.14
+Postseason 2021,Local Bridgeport (Emerald/Union/Halsted local),3.0,0.33,2.67,1.5,1.33,0.04
+Postseason 2021,North-west: via Halsted (PBL proposed 26th-39th) / Union,20.0,1.67,18.33,10.0,9.17,0.27
+Postseason 2021,North: via Wentworth/State/Federal (26th St curb segments),40.0,2.33,37.67,20.0,18.83,0.55
+Postseason 2026,East/South (outside proposal),14.0,4.33,9.67,7.0,4.83,0.16
+Postseason 2026,Local Bridgeport (Emerald/Union/Halsted local),5.0,0.75,4.25,2.5,2.12,0.06
+Postseason 2026,North-west: via Halsted (PBL proposed 26th-39th) / Union,34.0,1.08,32.92,17.0,16.46,0.39
+Postseason 2026,North: via Wentworth/State/Federal (26th St curb segments),32.0,1.42,30.58,16.0,15.29,0.36
+Postseason 2026,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),3.0,0.92,2.08,1.5,1.04,0.03
+Regular 2019-2025,East/South (outside proposal),2639.0,2009.17,629.83,5.32,1.27,0.31
+Regular 2019-2025,Local Bridgeport (Emerald/Union/Halsted local),399.0,270.5,128.5,0.8,0.26,0.05
+Regular 2019-2025,North-west: via Halsted (PBL proposed 26th-39th) / Union,2113.0,455.25,1657.75,4.26,3.34,0.25
+Regular 2019-2025,North: via Wentworth/State/Federal (26th St curb segments),2943.0,678.92,2264.08,5.93,4.56,0.35
+Regular 2019-2025,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),384.0,135.17,248.83,0.77,0.5,0.04
+Regular 2026 (inferred),East/South (outside proposal),313.0,161.0,152.0,5.59,2.71,0.22
+Regular 2026 (inferred),Local Bridgeport (Emerald/Union/Halsted local),67.0,37.33,29.67,1.2,0.53,0.05
+Regular 2026 (inferred),North-west: via Halsted (PBL proposed 26th-39th) / Union,397.0,50.92,346.08,7.09,6.18,0.28
+Regular 2026 (inferred),North: via Wentworth/State/Federal (26th St curb segments),529.0,74.0,455.0,9.45,8.12,0.38
+Regular 2026 (inferred),West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),85.0,18.17,66.83,1.52,1.19,0.06
+Postseason 2021,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),0.0,0.33,-0.33,0.0,-0.17,0.0

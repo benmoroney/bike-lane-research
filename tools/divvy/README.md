@@ -64,4 +64,4 @@ start/end_station_id, start/end_station_name, start/end_lat, start/end_lng, gend
    the study area — consistent with, not proof of, using that street.
 6. No cleaning of very short (<60 s) or very long trips is applied (Divvy says it already removes
    trips < 60 s and staff trips); filter yourself if needed.
-7. E-scooters appear in 2020–2022 and again from 2024-ish data as `electric_scooter`.
+7. `electric_scooter` appears in the 2024 files (in the study area: 3.8% of 2024 trips); none in other years.

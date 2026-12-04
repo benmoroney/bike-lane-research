@@ -1,0 +1,23 @@
+group,corridor,event_trips,control_equiv_trips,excess,event_per_game,excess_per_game,share_of_event_trips
+Postseason 2021,East/South (outside proposal),19,5.0,14.0,9.5,7.0,0.26
+Postseason 2021,Local Bridgeport (Emerald/Union/Halsted local),3,0.33,2.67,1.5,1.33,0.04
+Postseason 2021,North-west: via Halsted (PBL proposed 26th-39th) / Union,19,0.67,18.33,9.5,9.17,0.26
+Postseason 2021,North: via Wentworth/State/Federal (26th St curb segments),28,0.33,27.67,14.0,13.83,0.38
+Postseason 2021,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),4,0.0,4.0,2.0,2.0,0.06
+Postseason 2026,East/South (outside proposal),11,3.58,7.42,5.5,3.71,0.14
+Postseason 2026,Local Bridgeport (Emerald/Union/Halsted local),4,0.75,3.25,2.0,1.62,0.05
+Postseason 2026,North-west: via Halsted (PBL proposed 26th-39th) / Union,30,0.33,29.67,15.0,14.83,0.37
+Postseason 2026,North: via Wentworth/State/Federal (26th St curb segments),32,0.25,31.75,16.0,15.88,0.4
+Postseason 2026,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),4,0.0,4.0,2.0,2.0,0.05
+Regular 2019-2025,East/South (outside proposal),1685,999.83,685.17,3.4,1.38,0.29
+Regular 2019-2025,Local Bridgeport (Emerald/Union/Halsted local),245,156.25,88.75,0.49,0.18,0.04
+Regular 2019-2025,North-west: via Halsted (PBL proposed 26th-39th) / Union,1733,269.92,1463.08,3.49,2.95,0.3
+Regular 2019-2025,North: via Wentworth/State/Federal (26th St curb segments),1882,301.58,1580.42,3.79,3.19,0.32
+Regular 2019-2025,Unknown,10,2.25,7.75,0.02,0.02,0.0
+Regular 2019-2025,West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),301,75.0,226.0,0.61,0.46,0.05
+Regular 2026 (inferred),East/South (outside proposal),258,93.83,164.17,4.61,2.93,0.22
+Regular 2026 (inferred),Local Bridgeport (Emerald/Union/Halsted local),46,29.83,16.17,0.82,0.29,0.04
+Regular 2026 (inferred),North-west: via Halsted (PBL proposed 26th-39th) / Union,405,38.33,366.67,7.23,6.55,0.34
+Regular 2026 (inferred),North: via Wentworth/State/Federal (26th St curb segments),413,39.42,373.58,7.38,6.67,0.35
+Regular 2026 (inferred),Unknown,2,0.33,1.67,0.04,0.03,0.0
+Regular 2026 (inferred),West: via 35th St / 31st St (35th St PBL proposed Halsted-Ashland),53,9.75,43.25,0.95,0.77,0.04
