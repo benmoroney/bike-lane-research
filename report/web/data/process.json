@@ -1,0 +1,479 @@
+{
+ "timeline": [
+  {
+   "date": "2023-11-01",
+   "date_label": "Nov 2023",
+   "event": "CDOT's Southwest Side Neighborhood Bike Network task force names 35th St a priority corridor; its notes call for protected lanes with parking tradeoffs",
+   "source": "CDOT 35th St project page; McKinley Park News (task-force notes)",
+   "url": "https://www.chicago.gov/content/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/35thStAshlandtoHalsted.html",
+   "label": "PARTIAL"
+  },
+  {
+   "date": "2026-06-04",
+   "date_label": "Before June 5, 2026",
+   "event": "11th Ward Safe Streets Union members ask Ald. Lee for protected Halsted lanes in meetings (per the group's organizer)",
+   "source": "Chicago Tribune via Daily Herald",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "label": "PARTIAL"
+  },
+  {
+   "date": "2026-06-05",
+   "event": "CDOT Complete Streets planner Riley O'Neil killed on Halsted near 32nd St: doored in the painted lane, then struck by a semi",
+   "source": "ABC7; Streetsblog; Sun-Times; CDOT Vision Zero list",
+   "url": "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/",
+   "label": "VERIFIED",
+   "date_label": "2026-06-05"
+  },
+  {
+   "date": "2026-06-07",
+   "event": "11th Ward newsletter: 35th St (Halsted-Ashland) lane plan 'still in planning'; Lee has commissioned a CDOT traffic study, Pershing to 29th",
+   "source": "11th Ward newsletter (via newsletter tracker)",
+   "url": "https://chicago-newsletter-aggregator.pages.dev/newsletter/311106d2-92aa-4966-9e1b-312d756b87f5",
+   "label": "PARTIAL",
+   "date_label": "2026-06-07"
+  },
+  {
+   "date": "2026-06-08",
+   "event": "Memorial ride for O'Neil; Lee: 'It's going to take all of us working together to get physical infrastructure that protects people better.'",
+   "source": "Streetsblog Chicago",
+   "url": "https://chi.streetsblog.org/2026/06/17/complete-streets-planner-riley-oneil-died-in-a-paint-only-bike-lane-protesters-demand-we-value-people-over-parking",
+   "label": "VERIFIED",
+   "date_label": "2026-06-08"
+  },
+  {
+   "date": "2026-06-15",
+   "event": "Chicago, Bike Grid Now! protest ride on Halsted to the ward's Democratic Party office; demand: improve safety on Halsted",
+   "source": "Streetsblog Chicago",
+   "url": "https://chi.streetsblog.org/2026/06/17/complete-streets-planner-riley-oneil-died-in-a-paint-only-bike-lane-protesters-demand-we-value-people-over-parking",
+   "label": "PARTIAL",
+   "date_label": "2026-06-15"
+  },
+  {
+   "date": "2026-06-20",
+   "date_label": "June-Nov 2026",
+   "event": "Per the Safe Streets Union organizer: advocates had pushed for a decade, but talks became serious only after June 5; Lee then met monthly with advocates, CDOT and, later, the Greater Bridgeport and South Loop Chamber",
+   "source": "Sun-Times",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "label": "PARTIAL"
+  },
+  {
+   "date": "2026-07-23",
+   "event": "12th Ward Ald. Ramirez: 'no plans to remove parking' on her stretch of 35th (Ashland-Western), outside this proposal",
+   "source": "McKinley Park News (quoting her Facebook comment)",
+   "url": "https://mckinleypark.news/news/8527-no-plans-to-remove-parking-for-bike-lanes-says-alderwoman",
+   "label": "PARTIAL",
+   "date_label": "2026-07-23"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "CDOT posts 'Connecting Bridgeport' proposal, video, survey online (Tue); ward newsletter dated Dec 1 promotes it; CDOT flyers to 35th/Halsted businesses and Emerald/Union residents",
+   "source": "Sun-Times ('released online Tuesday'); 11th Ward newsletter (via tracker)",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "label": "PARTIAL",
+   "date_label": "2026-12-01"
+  },
+  {
+   "date": "2026-12-02",
+   "event": "Sun-Times, Tribune and Streetsblog report the proposal (Wed)",
+   "source": "Sun-Times; Tribune; Streetsblog",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "label": "VERIFIED",
+   "date_label": "2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "date_label": "Dec 3, 2026 (inferred from 'Thursday')",
+   "event": "Greater Bridgeport and South Loop Chamber issues statement opposing 'external proposals' (Sun-Times: 'Thursday')",
+   "source": "Sun-Times (updated article)",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "label": "VERIFIED"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CDOT Community Open House, 6:00-7:30 pm, McGuane Park Fieldhouse, 2901 S. Poplar Ave.; ASL, Spanish and Chinese interpretation",
+   "source": "CDOT project page and meeting flyer",
+   "url": "https://www.chicago.gov/bridgeport2027",
+   "label": "VERIFIED",
+   "date_label": "2026-12-10"
+  }
+ ],
+ "quotes": [
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "As they are currently, I'm interested in seeing what the community response to it is and making adjustments.",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "I don't believe that the way that they're written today is going to end up being … what we end up with at the end.",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "Business, and the ability of the police to sort of get to where they need to go is something that weighs heavy on my mind",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "The question is, what and how.",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "We're all trying to learn from some of those challenges and ensure that, you know, we're doing this in the most thoughtful way possible",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson",
+   "quote": "It's going to take all of us working together to get physical infrastructure that protects people better.",
+   "url": "https://chi.streetsblog.org/2026/06/17/complete-streets-planner-riley-oneil-died-in-a-paint-only-bike-lane-protesters-demand-we-value-people-over-parking",
+   "date": "2026-06-08"
+  },
+  {
+   "who": "Ald. Nicole Lee (11th)",
+   "role": "Alderperson (on O'Neil, social media post quoted by ABC7)",
+   "quote": "by all accounts a great public servant who was passionate about bike accessibility",
+   "url": "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/",
+   "date": "2026-06-07"
+  },
+  {
+   "who": "Amanda Woodall",
+   "role": "CDOT senior planner (project video)",
+   "quote": "Which side of the street is not predetermined.",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Amanda Woodall",
+   "role": "CDOT senior planner (project video)",
+   "quote": "proven features for reducing crash severity by encouraging safer vehicle speeds",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Erica Schroeder",
+   "role": "CDOT spokesperson",
+   "quote": "Input gathered during this phase will directly inform final project designs and implementation timelines.",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "Erica Schroeder",
+   "role": "CDOT spokesperson",
+   "quote": "early community engagement phase",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  },
+  {
+   "who": "CDOT spokesperson",
+   "role": "CDOT (on O'Neil)",
+   "quote": "We are deeply saddened by the loss of our beloved colleague, Riley.",
+   "url": "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/",
+   "date": "2026-06-07"
+  },
+  {
+   "who": "David Powe",
+   "role": "CDOT Assistant Commissioner, Complete Streets (Reddit post, quoted by Streetsblog)",
+   "quote": "Our hearts are broken, but we want to make sure Riley's legacy lives on.",
+   "url": "https://chi.streetsblog.org/2026/12/02/six-months-after-cdot-planner-riley-oneils-halsted-bike-crash-his-colleagues-hope-to-install-protected-lanes-there",
+   "date": "2026-06"
+  },
+  {
+   "who": "Mayor Brandon Johnson",
+   "role": "Mayor (on O'Neil)",
+   "quote": "a valued colleague and dedicated advocate whose work touched communities across Chicago",
+   "url": "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/",
+   "date": "2026-06-07"
+  },
+  {
+   "who": "Greater Bridgeport and South Loop Chamber of Commerce",
+   "role": "Business association (statement)",
+   "quote": "external proposals that entirely ignore the negative effects on our livelihoods and families, especially when those proposals are advanced without community input",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "date": "2026-12-03 (inferred from 'Thursday')"
+  },
+  {
+   "who": "11th Ward Safe Streets Union (organizer, by email)",
+   "role": "Resident safety group",
+   "quote": "Too many people have been injured or killed in Bridgeport because of fast, unsafe driving on our neighborhood streets",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "date": "2026-12-02"
+  }
+ ],
+ "survey": {
+  "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=qc02cC0GUUGBRJfdxW5wJ-iZDikALy9FmI9hJIfwnD5UOVhNT08wOVc0U1lOUFhBRlBZNVRCU1cwOC4u",
+  "page": "https://www.chicago.gov/bridgeport2027",
+  "rsvp": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=qc02cC0GUUGBRJfdxW5wJ-iZDikALy9FmI9hJIfwnD5UQ0FEUzdWNzJMMDVKRkhLSzBQNjNLNTNORC4u",
+  "platform": "Microsoft Forms",
+  "languages": [
+   "English",
+   "Spanish",
+   "Traditional Chinese"
+  ],
+  "anonymous": "Form says it does not collect name/email unless you provide it",
+  "deadline": null,
+  "deadline_note": "No closing date stated in: CDOT project page, survey form header, CDOT meeting flyer, Sun-Times, Tribune, Streetsblog, City Wire, 11th Ward newsletter (Dec 1). Do not imply it closes Dec 10.",
+  "source": "CDOT project page + survey form, read 2026-12-04"
+ },
+ "ward_office": {
+  "name": "Ald. Nicole T. Lee, 11th Ward",
+  "office": "3659 S. Halsted St., Chicago, IL 60609",
+  "phone": "773-254-6677",
+  "email": "ward11@cityofchicago.org",
+  "city_hall": "121 N. LaSalle St., Room 300, Chicago, IL 60602",
+  "url": "https://www.chicago.gov/city/en/about/wards/11.html",
+  "note": "No separate official ward website found; votenicolelee.com is a campaign site. The ward office sits on Halsted inside the proposed 26th-Pershing segment.",
+  "cdot_contact": "cdotoutreach@cityofchicago.org (accommodation requests, per CDOT flyer)"
+ },
+ "kerr": {
+  "found": true,
+  "url": "https://mckinleypark.news/neighborhood/forums/neighborhood-news/616-meeting-for-bike-lanes-and-parking-removal-on-35th-street",
+  "found_note": "Candidates only: the specific article residents attributed to Kerr is unconfirmed.",
+  "note": "No opinion piece by Justin Kerr arguing against the plan was found. Three McKinley Park News items by him are the likely candidates residents shared; which one they meant is unconfirmed. Site footer says unauthorized AI/LLM use is prohibited: we extracted facts only, no text reuse.",
+  "items": [
+   {
+    "title": "Meeting for Bike Lanes and Parking Removal on 35th Street (forum post)",
+    "date": "~2026-12-03 (page showed '1 day 10 hours ago' on 2026-12-04)",
+    "url": "https://mckinleypark.news/neighborhood/forums/neighborhood-news/616-meeting-for-bike-lanes-and-parking-removal-on-35th-street"
+   },
+   {
+    "title": "No Plans to Remove Parking for Bike Lanes, Says Alderwoman",
+    "date": "2026-07-27",
+    "url": "https://mckinleypark.news/news/8527-no-plans-to-remove-parking-for-bike-lanes-says-alderwoman"
+   },
+   {
+    "title": "Planning Points to West 35th Street for Protected Bike Lanes",
+    "date": "2026-07-09",
+    "url": "https://mckinleypark.news/news/8479-planning-points-to-west-35th-street-for-protected-bike-lanes"
+   }
+  ],
+  "claims": [
+   {
+    "claim": "CDOT proposes protected lanes on 35th from Ashland to Bubbly Creek in McKinley Park (Dec post)",
+    "verdict": "VERIFIED",
+    "evidence": "CDOT: 35th St Ashland-Halsted, 1.0 mi protected lane. Ashland-creek stretch is McKinley Park community area but 11th Ward on both sides (portal spot check: wards ['11'])."
+   },
+   {
+    "claim": "The plan removes street parking on 35th and Halsted (Dec post headline and text)",
+    "verdict": "PARTIAL",
+    "evidence": "Parking goes from one side only; CDOT: 'Parking is proposed to remain on one side of each block', no residential parking or permit zones changed. CDOT counted 19% weekday / 29% weekend average occupancy on 35th. Post omits both."
+   },
+   {
+    "claim": "Emerald and Union become 'neighborhood bikeways' (Dec post)",
+    "verdict": "PARTIAL",
+    "evidence": "Union: neighborhood greenway with contraflow lane. Emerald: traffic calming, back-in angle parking, bump-outs; CDOT does not call it a bikeway."
+   },
+   {
+    "claim": "Emerald parking becomes back-in diagonal (Dec post)",
+    "verdict": "VERIFIED",
+    "evidence": "CDOT page; Sun-Times and Tribune add that this increases spaces on Emerald to offset Halsted. Post omits the added spaces."
+   },
+   {
+    "claim": "Protected lanes with parking removal will not continue on 35th through McKinley Park (Dec post)",
+    "verdict": "PARTIAL",
+    "evidence": "True for the 12th Ward stretch west of the ward line (Ramirez, 2026-07-23, Ashland-Western). But the proposal itself runs through McKinley Park from Ashland to Bubbly Creek."
+   },
+   {
+    "claim": "Ramirez cancelled the plans 'following reporting' on parking removal (Dec post)",
+    "verdict": "UNVERIFIED",
+    "evidence": "Cause is the author's characterization; Ramirez's quoted Facebook comment gives no reason."
+   },
+   {
+    "claim": "Dec 10, 6-7:30 pm, McGuane Park, 2901 S. Poplar (Dec post)",
+    "verdict": "VERIFIED",
+    "evidence": "CDOT flyer and project page."
+   },
+   {
+    "claim": "News poll: 57.5% against protected lanes with parking removal on 35th (Jul 27)",
+    "verdict": "PARTIAL",
+    "evidence": "Self-selected online reader poll, not a sample; the poll page later showed 61.3% no of 137 votes. Not evidence of neighborhood opinion."
+   },
+   {
+    "claim": "Nov 2023 task force called for removing 35th St parking for protected lanes (Jul 9)",
+    "verdict": "PARTIAL",
+    "evidence": "CDOT's 35th page confirms the 2023 task force named 35th a priority corridor; the parking detail rests on task-force notes quoted by the author."
+   },
+   {
+    "claim": "35th through McKinley Park is split 11th Ward north side / 12th Ward south side (Jul 9)",
+    "verdict": "PARTIAL",
+    "evidence": "Portal spot check (2023 ward map), 4 points west of Ashland: 1 showed a north/south split. Does not affect the proposal segment, which is all 11th Ward."
+   }
+  ]
+ },
+ "orgs": [
+  {
+   "name": "11th Ward Safe Streets Union",
+   "position": "Supports; members asked Lee for protected Halsted lanes before June 2026; called the proposal 'heartening'",
+   "url": "https://www.dailyherald.com/2026/12/02/bike-lanes-halsted-bridgeport/",
+   "label": "PARTIAL"
+  },
+  {
+   "name": "Chicago, Bike Grid Now!",
+   "position": "Supports protected lanes; June 15, 2026 protest ride demanding Halsted safety; citywide 'bike grid' goal",
+   "url": "https://chi.streetsblog.org/2026/06/17/complete-streets-planner-riley-oneil-died-in-a-paint-only-bike-lane-protesters-demand-we-value-people-over-parking",
+   "label": "VERIFIED"
+  },
+  {
+   "name": "Greater Bridgeport and South Loop Chamber of Commerce",
+   "position": "Opposes: statement against 'external proposals … advanced without community input'; had been in monthly talks with Lee and CDOT",
+   "url": "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "label": "VERIFIED"
+  },
+  {
+   "name": "Southwest Chamber of Commerce",
+   "position": "Hosted 'Bike Lanes and Businesses' talk (2026-07-21); no formal position on this proposal found",
+   "url": "https://mckinleypark.news/about/announcements/8557-southwest-chamber-talks-bike-lanes-and-businesses",
+   "label": "PARTIAL"
+  },
+  {
+   "name": "McKinley Park Development Council",
+   "position": "Sat on the 2023 CDOT task force that backed protected lanes on 35th (per task-force notes)",
+   "url": "https://mckinleypark.news/news/8479-planning-points-to-west-35th-street-for-protected-bike-lanes",
+   "label": "PARTIAL"
+  },
+  {
+   "name": "11th Ward IPO",
+   "position": "No public statement found",
+   "url": null,
+   "label": "UNVERIFIED"
+  },
+  {
+   "name": "Active Transportation Alliance",
+   "position": "No Bridgeport-specific statement found",
+   "url": null,
+   "label": "UNVERIFIED"
+  }
+ ],
+ "oneil": {
+  "name": "Riley O'Neil",
+  "role": "CDOT Complete Streets planner; previously led Chicago's Bike Parking Program",
+  "date": "2026-06-05 (Fri), about 3 pm",
+  "place": "Halsted St near 32nd St (VZ list: 3234 S. Halsted), Bridgeport",
+  "how": "Doored in the painted bike lane, then struck by a semi",
+  "memorial": "CDOT renamed some bike racks 'Riley Racks' (ABC7)",
+  "citation": "Driver of the parked car cited for unsafe door opening and parking in a prohibited area (also suspended license, no insurance) - ABC7",
+  "age": "Do not print (sources conflict)",
+  "note": "Direction of travel and of the semi differ by outlet; print only 'doored, then struck by a semi'.",
+  "url": "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/"
+ },
+ "proposal": {
+  "release": "Posted online Tue 2026-12-01 (Sun-Times); press Wed 2026-12-02",
+  "status": "Community Engagement - Fall 2026 (CDOT)",
+  "segments": [
+   {
+    "street": "35th St",
+    "from_to": "Ashland-Halsted",
+    "mi": 1.0,
+    "type": "Protected bike lane; also rush-hour parking restrictions removed, lower speed limit, bus-stop consolidation (#35)"
+   },
+   {
+    "street": "26th St",
+    "from_to": "Canal-Stewart; Wentworth-Federal",
+    "mi": 0.25,
+    "type": "Concrete curb added to existing lane"
+   },
+   {
+    "street": "Halsted St",
+    "from_to": "26th-Pershing",
+    "mi": 1.5,
+    "type": "Painted lane -> curb-protected"
+   },
+   {
+    "street": "Emerald Ave",
+    "from_to": "Pershing-26th",
+    "mi": 1.5,
+    "type": "2 -> 1 travel lanes; back-in angle parking one side; bump-outs"
+   },
+   {
+    "street": "Union Ave",
+    "from_to": "Pershing-26th",
+    "mi": 1.5,
+    "type": "Greenway: 1 northbound lane + painted bike lanes both ways (contraflow)"
+   }
+  ],
+  "parking": "One side of Halsted and 35th loses parking; side 'not predetermined'; CDOT asking businesses, weighing parking/loading demand. Emerald gains spaces. No counts published. Lee 'concerned' about removing all parking on one side of Halsted and suggested an alternative could be possible (not described).",
+  "cost": "Not published; depends on final 'scope and design' (CDOT spokesperson)",
+  "funding": "City capital bond funds for traffic safety + 'other local funding sources' (CDOT spokesperson via Tribune)",
+  "construction": "No date announced",
+  "cdot_35th_data": "2021-25: 9 fatal/life-altering crashes; 46% of vehicles over limit; top 66 mph; parking occupancy 19% weekday / 29% weekend",
+  "cdot_page_errors": "CDOT glossary definitions are mismatched (e.g., 'protected bike lane' text describes a shared lane; 'back-in angle parking' text describes bike parking). 35th top speed is 70 mph on one CDOT page, 66 mph on another. Do not copy CDOT glossary text.",
+  "police": "CPD 9th District station is on Halsted near 31st St (Tribune) - Lee cites police access as a concern"
+ },
+ "ward_check_35th": [
+  {
+   "lon": -87.6466,
+   "n_ward": "11",
+   "s_ward": "11",
+   "n_ca": "Bridgeport",
+   "s_ca": "Bridgeport"
+  },
+  {
+   "lon": -87.652,
+   "n_ward": "11",
+   "s_ward": "11",
+   "n_ca": "Bridgeport",
+   "s_ca": "Bridgeport"
+  },
+  {
+   "lon": -87.656,
+   "n_ward": "11",
+   "s_ward": "11",
+   "n_ca": "Bridgeport",
+   "s_ca": "Bridgeport"
+  },
+  {
+   "lon": -87.662,
+   "n_ward": "11",
+   "s_ward": "11",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  },
+  {
+   "lon": -87.6655,
+   "n_ward": "11",
+   "s_ward": "11",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  },
+  {
+   "lon": -87.67,
+   "n_ward": "11",
+   "s_ward": "12",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  },
+  {
+   "lon": -87.676,
+   "n_ward": "12",
+   "s_ward": "12",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  },
+  {
+   "lon": -87.68,
+   "n_ward": "12",
+   "s_ward": "12",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  },
+  {
+   "lon": -87.685,
+   "n_ward": "12",
+   "s_ward": "12",
+   "n_ca": "Mckinley Park",
+   "s_ca": "Mckinley Park"
+  }
+ ],
+ "accessed": "2026-12-04"
+}

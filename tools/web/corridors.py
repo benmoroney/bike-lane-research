@@ -18,8 +18,10 @@ Method (crash part)
   bike/ped crash = first_crash_type in (PEDALCYCLIST, PEDESTRIAN).
 - Windows: before = up to 3 most recent full calendar years before the install year, >= 2018, excluding 2020;
   after = full calendar years after the install year through 2025. The install year itself is always excluded.
-  Exceptions (documented per row): Clark curb upgrade (before = 2022 only, the posts era); Archer (installed 2025,
-  compare Jan-Nov 2022-24 with Jan-Nov 2026, same months for the city).
+  Exceptions (documented per row): Clark curb upgrade (before = 2022 only, the posts era). Installs of 2024-25
+  (Grand, Halsted south, Milwaukee California-Logan, Archer) use Jan-Nov months of each year so that Jan-Nov 2026
+  counts: 2024 installs compare Jan-Nov 2021-23 with Jan-Nov 2025-26; Archer (2025) Jan-Nov 2022-24 with Jan-Nov 2026.
+  The city control always uses the same months.
 - Control: citywide crashes over exactly the same windows/months. pct = corridor % change in annual average;
   city_pct = citywide % change; diff_vs_city = pct - city_pct (percentage points);
   net_pct = ((after/before)/(city_after/city_before) - 1)*100 with an approximate 95% CI from a Poisson
@@ -81,7 +83,7 @@ CORRIDORS = [
          url="https://blockclubchicago.org/2020/10/05/logan-squares-milwaukee-avenue-gets-protected-bike-lanes-but-some-business-owners-protest-lost-parking/"),
     dict(id="milwaukee_california_logan", corridor="Milwaukee Ave, California to Logan Blvd",
          segs=[("MILWAUKEE AVE", "N CALIFORNIA AVE", "N SACRAMENTO"), ("MILWAUKEE AVE", "N SACRAMENTO AVE", "W LOGAN BLVD")],
-         install_year=2024, before=[2021, 2022, 2023], after=[2025], design="concrete-protected",
+         install_year=2024, before=[2021, 2022, 2023], after=[2025, 2026], months="Jan-Nov", design="concrete-protected",
          install_source="CDOT project page 'Milwaukee Avenue - California to Logan' (installed 2024)",
          url="https://chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/MilwaukeeAvenueCaliforniatoLogan.html"),
     dict(id="milwaukee_addison_irving", corridor="Milwaukee Ave, Addison to Irving Park",
@@ -121,17 +123,17 @@ CORRIDORS = [
          install_year=2023, before=[2019, 2021, 2022], after=[2024, 2025], design="concrete-protected northbound lane",
          install_source="Streetsblog Chicago 2023-09-21 (concrete islands being installed); 2024-03-13 (in service)",
          url="https://chi.streetsblog.org/2023/09/21/protected-bike-lanes-are-coming-to-dearborn-clark-and-maybe-someday-wells-in-river-north",
-         extra_flags=["downtown_control_fit"]),
+         ),
     dict(id="grand_chicago_damen", corridor="Grand Ave, Chicago Ave to Damen",
          segs=[("GRAND AVE", "W CHICAGO AVE", "N DAMEN AVE")],
-         install_year=2024, before=[2021, 2022, 2023], after=[2025],
+         install_year=2024, before=[2021, 2022, 2023], after=[2025, 2026], months="Jan-Nov",
          design="protected bike lanes, bus boarding islands, refuge islands, raised crosswalks",
          install_source="CDOT project page 'Grand Ave: Chicago to Ogden' (built summer 2024)",
          url="https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html"),
     dict(id="halsted_pershing_59th", corridor="Halsted St, Pershing to 59th (New City/Englewood)",
          segs=[("HALSTED ST", "W 41ST ST", "W PERSHING RD"), ("HALSTED ST", "W 47TH ST", "W 41ST ST"),
                ("HALSTED ST", "W GARFIELD BLVD", "W 47TH ST"), ("HALSTED ST", "W 59TH ST", "W GARFIELD BLVD")],
-         install_year=2024, before=[2021, 2022, 2023], after=[2025], design="protected bike lanes (some segments awaiting hard protection, Jan 2025)",
+         install_year=2024, before=[2021, 2022, 2023], after=[2025, 2026], months="Jan-Nov", design="protected bike lanes (some segments awaiting hard protection, Jan 2025)",
          install_source="CDOT Complete Streets 2024 Highlights; Streetsblog Chicago 2025-01-03",
          url="https://chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2024Highlights.html"),
     dict(id="archer_western_47th", corridor="Archer Ave, Western to 47th St (Brighton Park)",
@@ -145,10 +147,11 @@ CORRIDORS = [
 EXCLUDED = [
     {"corridor": "Halsted St, 26th to Lumber (north of the proposal)", "reason": "protected before Nov 2018 (in every snapshot); no 'before' period in CPD data"},
     {"corridor": "Loomis St, Eleanor to Cermak (Bridgeport-Pilsen)", "reason": "protected before Nov 2018 (curbs added later, date unsourced); no 'before' period"},
-    {"corridor": "31st St, Wells to King Dr core", "reason": "protected before Nov 2018; only the King Dr-lakefront piece (2019) is evaluated"},
+    {"corridor": "31st St, LaSalle to King Dr core", "reason": "protected before Nov 2018; King Dr-lakefront (2019) is evaluated; Wells-LaSalle (~240 m, 2019) too short"},
     {"corridor": "18th St, Canal to Clark", "reason": "protected before Nov 2018. 18th St State-Indiana is new (2022-25) but install year unsourced"},
     {"corridor": "Wells St, Roosevelt to 9th / Wentworth north of 18th / Wells-Wentworth Connector", "reason": "short (<400 m) and install years unsourced (Streetsblog 2023-12-06 describes them as new or not yet open)"},
-    {"corridor": "Halsted St, Roosevelt to Van Buren; Fulton Market to Hubbard", "reason": "install year unsourced (protected between Nov 2021 and Dec 2025 snapshots)"},
+    {"corridor": "Halsted St, Roosevelt to Van Buren", "reason": "install year unsourced (protected between Nov 2021 and Dec 2025 snapshots)"},
+    {"corridor": "Halsted St, Fulton Market to Hubbard (2021 per snapshots)", "reason": "short (364 m); not evaluated"},
     {"corridor": "Dearborn St, Polk to Kinzie (2012; rebuilt 2018-19 and 2024)", "reason": "original install predates CPD citywide data; rebuilds are not a protection change"},
     {"corridor": "Clark St, Montrose to Winnemac (2025)", "reason": "installed from Aug 2025; no full after-year yet"},
     {"corridor": "~55 other corridors first protected between the Nov 2021 and Dec 2025 snapshots", "reason": "exact install year unsourced; a 2022-25 bracket cannot define windows"},
@@ -218,6 +221,42 @@ def classify(r):
 def pct(a, b):
     return None if not b else round((a / b - 1) * 100, 1)
 
+SNAPS = [("2018-11", "auur-f9g5", "bikeroute"), ("2020-02", "ard8-rcb7", "displayrou"),
+         ("2021-01", "8ec2-eaj2", "displayrou"), ("2021-11", "9saw-v2cz", "displayrou")]
+
+def snapshot_presence(routes):
+    """Share of each evaluated corridor's current protected length that lies within 25 m of a protected row in each
+    deprecated Bike Routes snapshot (as-of dates = dataset metadata 'Time Period'). Cross-check for install years."""
+    snaps = {}
+    for lab, d, f in SNAPS:
+        rows = cached(f"{d}.json", lambda d=d: soda.query(d, "$limit=5000"))
+        gs = [proj(shape(r["the_geom"])) for r in rows if "the_geom" in r and (r.get(f) or "").upper() == "PROTECTED BIKE LANE"]
+        snaps[lab] = unary_union(gs).buffer(25)
+    out = {}
+    for c in CORRIDORS:
+        if c["segs"] is None: out[c["id"]] = "not a protected row in any snapshot incl. Dec 2025"; continue
+        g = proj(corridor_geom(c, routes))
+        out[c["id"]] = {k: round(g.intersection(u).length / g.length, 2) for k, u in snaps.items()}
+    return out
+
+def grand_detail(routes):
+    """KSI crashes on Grand (Chicago-Damen) after the summer-2024 install, split mid-corridor vs end junctions."""
+    c = [c for c in CORRIDORS if c["id"] == "grand_chicago_damen"][0]
+    g = corridor_geom(c, routes); rows, _ = crashes_in(c, g)
+    gp = proj(g); line = gp.geoms[0] if gp.geom_type == "MultiLineString" else gp
+    ends = [Point(line.coords[0]), Point(line.coords[-1])]
+    if gp.geom_type == "MultiLineString":
+        ends = [Point(gg.coords[i]) for gg in gp.geoms for i in (0, -1)]
+        ends = [e for e in ends if sum(e.distance(o) < 1 for o in ends) == 1] or ends
+    res = []
+    for r in rows:
+        if r["crash_date"] >= "2024-10-01" and classify(r)[0]:
+            pt = Point(xy(float(r["longitude"]), float(r["latitude"])))
+            res.append({"date": r["crash_date"][:10], "type": r.get("first_crash_type"),
+                        "end_junction": min(pt.distance(e) for e in ends) < 60})
+    return {"note": "KSI crashes in 50 m buffer from 2024-10-01 to 2026-11-30; end_junction = within 60 m of a corridor end",
+            "cdot_cutoff": "2025-11-11", "crashes": sorted(res, key=lambda x: x["date"])}
+
 # ---------------------------------------------------------------- run
 def main():
     routes = bike_routes()
@@ -257,12 +296,16 @@ def main():
         sek = math.sqrt(1 / (ka + .5) + 1 / (kb + .5))
         flags = []
         if cb / nb < 30: flags.append("small_n")
-        if kb + ka < 10: flags.append("few_ksi")
+        if min(kb, ka) < 10: flags.append("few_ksi")
+        if min(bb, ba) < 10: flags.append("few_bikeped")
+        # COVID dip test: corridor 2020/2019 ratio far below the city's -> citywide control fits poorly
+        dip = by[2020]["n"] / max(1, by[2019]["n"])
+        if dip < 0.45: flags.append("control_fit_poor")
         if nb < 2 or na < 2: flags.append("short_window")
-        if jan_nov: flags.append("partial_year_2026_jan_nov")
+        if jan_nov: flags.append("jan_nov_months")
         if c.get("approx"): flags.append("install_year_inferred")
         flags += c.get("extra_flags", [])
-        lab = lambda ys: (f"{ys[0]}" if len(ys) == 1 else ",".join(str(y) for y in ys)) + (" (Jan-Nov)" if jan_nov else "")
+        lab = lambda ys: (f"{ys[0]}" if len(ys) == 1 else ",".join(str(y) for y in ys)) + (" (Jan-Nov each yr)" if jan_nov else "")
         row = {
             "id": c["id"], "corridor": c["corridor"], "install_year": c["install_year"],
             "install_source": c["install_source"], "url": c["url"], "design": c["design"],
@@ -274,14 +317,17 @@ def main():
             "net_ci95": [round((R * math.exp(-1.96 * se) - 1) * 100), round((R * math.exp(1.96 * se) - 1) * 100)],
             "ksi_before": round(kb / nb, 1), "ksi_after": round(ka / na, 1), "ksi_n": [kb, ka],
             "ksi_city_pct": pct(CKa / na, CKb / nb),
-            "ksi_net_pct": round((Rk - 1) * 100), "ksi_net_ci95": [round((Rk * math.exp(-1.96 * sek) - 1) * 100),
-                                                                   round((Rk * math.exp(1.96 * sek) - 1) * 100)],
+            "ksi_net_pct": round((Rk - 1) * 100) if min(kb, ka) >= 10 else None,
+            "ksi_net_ci95": [round((Rk * math.exp(-1.96 * sek) - 1) * 100), round((Rk * math.exp(1.96 * sek) - 1) * 100)] if min(kb, ka) >= 10 else None,
             "bikeped_before": round(bb / nb, 1), "bikeped_after": round(ba / na, 1), "bikeped_n": [bb, ba],
-            "bikeped_pct": pct(ba / na, bb / nb) if bb else None, "bikeped_city_pct": pct(CBa / na, CBb / nb),
-            "crashes_n": [cb, ca],
+            "bikeped_pct": pct(ba / na, bb / nb) if min(bb, ba) >= 10 else None, "bikeped_city_pct": pct(CBa / na, CBb / nb),
+            "crashes_n": [cb, ca], "covid_dip_2020_vs_2019": round(dip, 2),
+            "_pool": {"b": cb, "a": ca, "scale": (na / nb) * (Ca / na) / (Cb / nb), "kb": kb, "ka": ka,
+                      "kscale": (na / nb) * (CKa / na) / (CKb / nb)},
             "crashes_before_per_km": round(cb / nb / (length_m / 1000), 1),
             "n_flag": flags,
-            "series": {str(y): [by[y]["n"], by[y]["ksi"], by[y]["bp"]] for y in range(2018, 2027)},
+            "series": {(str(y) if y < 2026 else "2026_jan_nov"): [by[y]["n"], by[y]["ksi"], by[y]["bp"]] for y in range(2018, 2027)},
+            "series_note": "[crashes, KSI, bike/ped] per calendar year; 2026 = Jan 1-Nov 30 only",
         }
         out.append(row)
         top = speeds.most_common(1)[0] if speeds else (None, 0)
@@ -295,23 +341,30 @@ def main():
 
     # pooled: observed after vs expected-from-city-trend after, summed over distinct corridors
     def pooled(skip):
-        rs = [r for r in out if r["id"] not in skip]
-        o = sum(r["crashes_after_avg"] for r in rs)
-        e = sum(r["crashes_before_avg"] * (1 + r["city_pct"] / 100) for r in rs)
-        ok = sum(r["ksi_after"] for r in rs)
-        ek = sum(r["ksi_before"] * (1 + r["ksi_city_pct"] / 100) for r in rs)
-        return {"corridors": len(rs), "crashes_obs_after": round(o, 1), "crashes_expected": round(e, 1),
-                "crashes_net_pct": round((o / e - 1) * 100, 1), "ksi_obs_after": round(ok, 1),
-                "ksi_expected": round(ek, 1), "ksi_net_pct": round((ok / ek - 1) * 100, 1)}
+        # raw counts: observed after-window count vs expected = before count x (window-length ratio) x city change;
+        # approx 95% CI: var(log O/E) = 1/O + sum(scale_i^2 * before_i)/E^2  (Poisson on both windows)
+        rs = [r["_pool"] for r in out if r["id"] not in skip]
+        def one(bk, ak, sk):
+            O = sum(r[ak] for r in rs); E = sum(r[bk] * r[sk] for r in rs)
+            se = math.sqrt(1 / O + sum(r[sk] ** 2 * r[bk] for r in rs) / E ** 2)
+            R = O / E
+            return {"observed": O, "expected": round(E, 1), "net_pct": round((R - 1) * 100, 1),
+                    "ci95": [round((R * math.exp(-1.96 * se) - 1) * 100, 1), round((R * math.exp(1.96 * se) - 1) * 100, 1)]}
+        return {"corridors": len(rs), "crashes": one("b", "a", "scale"), "ksi": one("kb", "ka", "kscale")}
+    pool_rows = {r["id"]: r.pop("_pool") for r in out}
+    for r in out: r["_pool"] = pool_rows[r["id"]]
     pooled_all = pooled({"clark_edgewater_devon_curb"})
     pooled_noarcher = pooled({"clark_edgewater_devon_curb", "archer_western_47th"})
     print("pooled", pooled_all, "\nno archer", pooled_noarcher)
+    for r in out: r.pop("_pool")
+    grand_ksi = grand_detail(routes)
+    snap = snapshot_presence(routes)
     (OUT / "corridors.json").write_text(json.dumps(out, separators=(",", ":")))
     distinct_speeds = sorted({s["modal_posted_speed"] for s in scatter})
     meta = {
         "accessed": ACCESSED,
         "method": __doc__.split("Method (crash part)")[1].strip(),
-        "data_through": "CPD crash reports to 2026-12-04; 2026 used only as Jan 1-Nov 30 (Archer only)",
+        "data_through": "CPD crash reports to 2026-12-04; 2026 used only as Jan 1-Nov 30 (rows with jan_nov_months, and series '2026_jan_nov')",
         "sources": {"crashes": "https://data.cityofchicago.org/d/85ca-t3if",
                     "bike_routes_current": "https://data.cityofchicago.org/d/hvv9-38ut",
                     "bike_routes_snapshots": ["https://data.cityofchicago.org/d/auur-f9g5 (as of Nov 2018)",
@@ -319,21 +372,25 @@ def main():
                                               "https://data.cityofchicago.org/d/8ec2-eaj2 (as of Jan 2021)",
                                               "https://data.cityofchicago.org/d/9saw-v2cz (as of Nov 2021)"]},
         "n_flag_rules": {"small_n": "before-window average < 30 crashes/yr in buffer",
-                         "few_ksi": "fewer than 10 KSI crashes in before+after windows combined",
+                         "few_ksi": "fewer than 10 KSI crashes in the smaller window; ksi_net_pct set to null",
                          "short_window": "before or after window is a single year",
-                         "partial_year_2026_jan_nov": "uses Jan-Nov months only (corridor and city alike)",
                          "install_year_inferred": "install year inferred from Bike Routes snapshots, not an announcement",
                          "mixed_baseline": "before window already had a protection treatment",
                          "construction_overlap": "after window overlaps construction and the April 2026 modifications",
-                         "downtown_control_fit": "Loop/River North traffic recovered from COVID differently from the city; citywide control fits poorly"},
+                         "control_fit_poor": "corridor 2020 crashes fell to < 45% of 2019 (city: 78%); traffic recovered differently from the city, so the citywide control fits poorly",
+                         "few_bikeped": "fewer than 10 bike/ped crashes in the smaller window; bikeped_pct set to null",
+                         "jan_nov_months": "windows use Jan-Nov of each year (corridor and city alike) so 2026 can be included"},
         "caveats": ["Crashes within 50 m include cross-street intersection crashes.",
                     "No traffic or bike volume data: changes are counts, not rates per trip.",
                     "Corridors are chosen for treatment because they had many crashes; regression to the mean biases simple before/after toward showing declines.",
                     "Single corridors have a handful of KSI crashes a year; KSI changes here are not statistically meaningful.",
                     "CPD citywide coverage begins Sept 2017; no corridor installed before 2019 can be evaluated with this data."],
-        "pooled": {"definition": "sum over distinct corridors (Clark upgrade row excluded) of annual after-window averages vs "
-                                 "before averages scaled by each corridor's citywide change; KSI uses citywide KSI change",
+        "pooled": {"definition": "distinct corridors (Clark upgrade row excluded): observed after-window crash counts vs expected = "
+                                 "before count x window-length ratio x citywide change over the same windows (KSI uses citywide KSI change); "
+                                 "approx Poisson 95% CI. Lead with excluding_archer (Archer's after window overlaps construction).",
                    "all": pooled_all, "excluding_archer": pooled_noarcher},
+        "grand_ksi_after_install": grand_ksi,
+        "snapshot_presence": snap,
         "city_full_year": city_full, "city_jan_nov": city_jn,
         "excluded": EXCLUDED,
         "scatter_test": {
@@ -372,7 +429,8 @@ def write_claims():
         w = f"before {r['before_window']} vs after {r['after_window']}"
         per = "/Jan-Nov" if "partial_year_2026_jan_nov" in r["n_flag"] else "/yr"
         small = ", ".join(r["n_flag"])
-        lab = "VERIFIED" if not r["n_flag"] else "PARTIAL"
+        weak = {"short_window", "install_year_inferred", "mixed_baseline", "construction_overlap", "control_fit_poor", "small_n"}
+        lab = "PARTIAL" if weak & set(r["n_flag"]) else "VERIFIED"
         add(f"corr_{r['id']}_crashes",
             f"{r['corridor']}: crashes {r['crashes_before_avg']:.0f}{per} -> {r['crashes_after_avg']:.0f}{per} ({r['pct']:+.0f}%) vs city {r['city_pct']:+.1f}% (net {r['net_pct']:+.0f}%, 95% CI {r['net_ci95'][0]:+d} to {r['net_ci95'][1]:+d}%)",
             {"before": r["crashes_before_avg"], "after": r["crashes_after_avg"], "pct": r["pct"], "city_pct": r["city_pct"],
@@ -390,29 +448,37 @@ def write_claims():
             w, "PARTIAL", "first_crash_type PEDALCYCLIST or PEDESTRIAN; no bike-volume data, so a rise can reflect more riders",
             geography=r["corridor"])
     p = meta["pooled"]
-    add("corr_pooled_crashes", f"Across {p['all']['corridors']} Chicago protected-lane corridors (2019-2025 installs), total crashes tracked the citywide trend (net {p['all']['crashes_net_pct']:+.0f}%; {p['excluding_archer']['crashes_net_pct']:+.0f}% without Archer)",
-        p, "per-corridor windows (see corridors.json)", "PARTIAL", "pooled observed vs city-trend-expected annual averages; corridors chosen for high crashes (regression to the mean)",
-        geography="11 Chicago corridors")
-    add("corr_pooled_ksi", f"Across the same corridors, KSI crashes ran {abs(p['all']['ksi_net_pct']):.0f}% below the city-trend expectation ({abs(p['excluding_archer']['ksi_net_pct']):.0f}% without Archer): {p['all']['ksi_obs_after']}/yr observed vs {p['all']['ksi_expected']}/yr expected",
-        p, "per-corridor windows", "PARTIAL", "small counts; after windows of 1 yr for 2024-25 installs; Archer after window overlaps construction",
-        geography="11 Chicago corridors")
-    add("corr_clark_window_dependence", "Clark St (Edgewater-Devon) crashes did not fall: net +7% vs city for 2018-19 -> 2022-25 and +7% for 2022 -> 2024-25 (posts -> curb)",
-        [r["net_pct"] for r in rows if r["id"].startswith("clark")], "two windows", "VERIFIED",
-        "honest counterexample; KSI went 1 -> 11 crashes over the posts-era comparison", geography="Clark St, Edgewater to Devon")
-    add("corr_grand_vs_cdot", "Our buffer check of Grand Ave (Chicago-Damen) finds KSI crashes 2.0/yr before (2021-23) and 2 in 2025, not CDOT's 'zero since installation'; 3 more KSI crashes Jan-Nov 2026",
-        {"ksi_before_avg": 2.0, "ksi_2025": 2, "ksi_2026_jan_nov": 3}, "2021-23, 2025, 2026 Jan-Nov", "PARTIAL",
-        "CDOT's figure ends 2025-11-11 and may exclude end intersections; one 2025 KSI crash is at the west-end junction (2025-11-07)",
+    def ci(x): return f"95% CI {x['ci95'][0]:+.0f} to {x['ci95'][1]:+.0f}%"
+    pa, pn = p["all"], p["excluding_archer"]
+    add("corr_pooled_crashes", f"Across {pn['corridors']} Chicago protected-lane corridors installed 2019-2024, total crashes tracked the citywide trend: net {pn['crashes']['net_pct']:+.0f}% ({ci(pn['crashes'])}); with Archer {pa['crashes']['net_pct']:+.0f}%",
+        p, "per-corridor windows (see corridors.json)", "PARTIAL", "observed vs city-trend-expected counts; corridors chosen for high crashes (regression to the mean)",
+        geography=f"{pn['corridors']} Chicago corridors")
+    add("corr_pooled_ksi", f"Across the same {pn['corridors']} corridors, KSI crashes were {pn['ksi']['observed']} observed vs {pn['ksi']['expected']:.0f} expected from the city trend (net {pn['ksi']['net_pct']:+.0f}%, {ci(pn['ksi'])}); with Archer {pa['ksi']['net_pct']:+.0f}% ({ci(pa['ksi'])})",
+        p, "per-corridor windows", "PARTIAL", "if the CI spans 0 the change is not distinguishable from the city trend; Archer's after window overlaps construction",
+        geography=f"{pn['corridors']} Chicago corridors")
+    ck = {r["id"]: r for r in rows if r["id"].startswith("clark")}
+    a_, b_ = ck["clark_edgewater_devon_posts"], ck["clark_edgewater_devon_curb"]
+    add("corr_clark_window_dependence", f"Clark St (Edgewater-Devon) crashes did not fall relative to the city: net {a_['net_pct']:+.0f}% for {a_['before_window']} -> {a_['after_window']} and {b_['net_pct']:+.0f}% for {b_['before_window']} -> {b_['after_window']} (posts -> curb); KSI crashes {a_['ksi_n'][0]} -> {a_['ksi_n'][1]}",
+        {"posts": a_["net_pct"], "curb": b_["net_pct"], "ksi_n": a_["ksi_n"]}, "two windows", "VERIFIED",
+        "honest counterexample; earlier '+21%' figure (research/complete-streets) used a different, hand-drawn buffer and is superseded", geography="Clark St, Edgewater to Devon")
+    gk = meta["grand_ksi_after_install"]["crashes"]
+    mid_after = [x["date"] for x in gk if not x["end_junction"] and x["date"] > "2025-11-11"]
+    mid_before = [x["date"] for x in gk if not x["end_junction"] and x["date"] <= "2025-11-11"]
+    g_ = [r for r in rows if r["id"] == "grand_chicago_damen"][0]
+    add("corr_grand_vs_cdot", f"Grand Ave (Chicago-Damen): our buffer finds {len(gk)} KSI crashes from Oct 2024 to Nov 2026, {len(mid_before) + len(mid_after)} of them mid-corridor ({len(mid_before)} before and {len(mid_after)} after CDOT's 2025-11-11 cutoff); CDOT's 'zero severe crashes' held only to its cutoff",
+        gk, "2024-10-01 to 2026-11-30", "PARTIAL",
+        f"KSI before-window avg {g_['ksi_before']} per Jan-Nov (CDOT says 4/yr; definitions differ). Mid-corridor dates after cutoff: {', '.join(mid_after) or 'none'}",
         geography="Grand Ave, Chicago Ave to Damen")
-    add("corr_scatter_skipped", "No speed-limit / lane-width scatter: Chicago publishes no street speed-limit or lane-width layer, crash-report speed limit is 30 mph on every corridor, and crash lane counts stop in 2019",
+    add("corr_scatter_skipped", "No speed-limit / lane-width scatter: Chicago publishes no street speed-limit or lane-width layer, crash-report modal speed limit is 30 mph on all 12 evaluated corridors, and crash lane counts stop in 2019",
         meta["scatter_test"]["per_corridor"], "2018-2025", "VERIFIED", meta["scatter_test"]["why"], definition="modal posted_speed_limit in crash reports per corridor buffer")
-    add("corr_excluded_bridgeport_lanes", "Bridgeport-area lanes on Halsted (26th-Lumber), Loomis (Eleanor-Cermak), 31st (Wells-King) and 18th (Canal-Clark) were protected before Nov 2018, so CPD data has no 'before' period for them",
+    add("corr_excluded_bridgeport_lanes", "Bridgeport-area lanes on Halsted (26th-Lumber), Loomis (Eleanor-Cermak), 31st (LaSalle-King) and 18th (Canal-Clark) were protected before Nov 2018, so CPD data has no 'before' period for them",
         None, "Bike Routes snapshots Nov 2018-Dec 2025", "VERIFIED", "", source="Chicago Data Portal Bike Routes snapshots (auur-f9g5, ard8-rcb7, 8ec2-eaj2, 9saw-v2cz, hvv9-38ut)",
         url="https://data.cityofchicago.org/d/hvv9-38ut", definition="segment protected in snapshot if >=50% of its length lies within 25 m of a protected row")
     for e in ev["items"]:
         for f in e["figures"]:
             C.append({"id": f"ext_{e['id']}_{f['k']}", "claim": f["text"], "value": f["v"], "definition": e["scope"],
-                      "geography": e["scope"].split(";")[0], "window": "", "source": e["source"], "url": f.get("url", e["url"]),
-                      "accessed": A, "label": e["label"].split(" ")[0], "note": e["caveat"] + " Read: " + e["read"]})
+                      "geography": e["scope"].split(";")[0], "window": e["window"], "source": e["source"], "url": f.get("url", e["url"]),
+                      "accessed": A, "label": f.get("label", e["label"].split(" ")[0]), "note": e["caveat"] + " Read: " + e["read"]})
     (ROOT / "report/web/claims/corridors.json").write_text(json.dumps(C, ensure_ascii=False, indent=0))
     print("claims", len(C))
 

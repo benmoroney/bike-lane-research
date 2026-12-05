@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Close the Halsted Gap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Roboto+Mono:wght@400;500;700&display=swap">
+<style>
+/*
+VOICE: a city-desk data story told to neighbors: exact, local, unhedged, and honest about the parking cost.
+IDEA: a CDOT street plan sheet at night: Bridgeport drawn as a dark street grid where lane types light up.
+PICTURE: a sticky vector map of the 11th Ward. Halsted's unprotected 1.5 miles glow safety orange between cyan protected lanes.
+COLOUR and TYPE: charcoal map field, safety orange #FF5F1F proposal, cyan #00D7F0 existing protection, crimson hazards, green gains; Inter 800 headlines, Inter 18px body, Roboto Mono data.
+LAYOUT: single-column scroll at left, sticky map at right (above 960px); map pinned on top below. Big stats break the grid, details hold method.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#F8F9FA,#0f1216);--ink:light-dark(#14171c,#e8ebef);--mute:light-dark(#5b6470,#9aa4b1);
+--rule:light-dark(#dde1e6,#262c34);--card:light-dark(#ffffff,#161a20);
+--map:#101317;--street:#2a3038;--street2:#3a424d;--label:#8b95a2;
+--orange:#FF5F1F;--cyan:#00D7F0;--red:light-dark(#c8102e,#ff4d5e);--redm:#ff3b4e;--green:light-dark(#0f8a4f,#35d07f);--gold:#f5b700;
+--orange-ink:light-dark(#c2410c,#FF5F1F);--gold-ink:light-dark(#8a6500,#f5b700);--mono:"Roboto Mono",ui-monospace,Menlo,monospace;--sans:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{overflow-wrap:anywhere;color:inherit;text-decoration-color:var(--orange);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,58px)}h2{font-size:clamp(26px,3.2vw,38px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:62ch}
+.mono,.num{font-family:var(--mono)}
+.mute{color:var(--mute)}.small{font-size:15px}.tiny{font-size:13px}
+/* progress + nav */
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--orange);z-index:50;transition:width .2s ease-in-out}
+nav.toc{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav.toc .scroll{display:flex;gap:4px;overflow-x:auto;padding:8px max(3vw,12px);scrollbar-width:none}
+nav.toc a{flex:none;font-size:14px;font-weight:600;padding:8px 12px;min-height:44px!important;border-radius:999px;text-decoration:none;color:var(--mute);transition:all .2s ease-in-out;min-height:36px;display:flex;align-items:center}
+nav.toc a.on{background:var(--ink);color:var(--bg)}
+/* hero */
+.hero{background:var(--map);color:#eef1f4;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(32px,5vw,64px);position:relative;overflow:hidden}
+.hero .kicker{font-family:var(--mono);font-size:14px;color:var(--orange);margin-bottom:18px}
+.hero h1{max-width:17ch;color:#fff}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{color:#c4ccd6;font-size:20px;max-width:60ch}
+.statrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(28px,4vw,48px);max-width:1240px}
+.stat .n{font:800 clamp(44px,6vw,76px)/1 var(--mono);letter-spacing:-.04em}
+.stat .l{font-size:16px;margin-top:8px;color:#c4ccd6;max-width:28ch}
+.hero .stat .n.red{color:#ff5a6a}.hero .stat .n.or{color:var(--orange)}.hero .stat .n.cy{color:var(--cyan)}
+.herogrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.heromap{margin:0;position:relative}.heromap svg{width:100%;aspect-ratio:3/4;max-height:78vh;display:block}
+.heromap figcaption{color:#8b95a2;margin-top:6px;font-family:var(--mono)}
+@media (max-width:860px){.herogrid{grid-template-columns:1fr}.heromap svg{aspect-ratio:4/3;max-height:52vh}}
+.hero,.band.dark,.mapwrap,.act>div,.memorial,.heromap,#tip,#loading{color-scheme:dark}
+.memorial>div{color:#e8ebef}
+.band.dark .widget,.band.dark .seg,.band.dark select{color-scheme:dark}
+/* scrolly */
+.scrolly{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:start}
+.steps{padding:0 clamp(20px,3vw,48px) 30vh;grid-column:1;grid-row:1}
+.step{min-height:82vh;padding:4rem 0;display:flex;flex-direction:column;justify-content:center;opacity:.35;transition:opacity .2s ease-in-out}
+.step.on{opacity:1}
+.step .tag{font:500 14px/1 var(--mono);color:var(--mute);margin-bottom:14px}
+.mapwrap{grid-column:2;grid-row:1;position:sticky;top:53px;height:calc(100vh - 53px);background:var(--map);color:#e8ebef;overflow:hidden}
+#map{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#map text{font-family:var(--sans);paint-order:stroke;stroke:#101317;stroke-width:3px;stroke-linejoin:round}
+.layers{position:absolute;left:12px;top:12px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 76px);z-index:3}
+.chip{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);background:#1b2027ee;border:1px solid #2f3742;color:#dfe4ea;padding:0 10px;border-radius:999px;min-height:36px;cursor:pointer;user-select:none;transition:all .2s ease-in-out}
+.chip input{appearance:none;width:12px;height:12px;border-radius:3px;border:2px solid currentColor;margin:0;display:grid;place-content:center}
+.chip input:checked{background:currentColor}
+.chip:has(input:not(:checked)){opacity:.7}
+.legend{position:absolute;left:12px;bottom:12px;right:12px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:#b9c2cc;z-index:3;pointer-events:none}
+.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.maptools{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.maptools button{width:40px;height:40px;border-radius:8px;border:1px solid #2f3742;background:#1b2027ee;color:#e8ebef;font:700 18px/1 var(--sans);cursor:pointer}
+.mapnote{position:absolute;right:12px;bottom:40px;max-width:min(330px,60%);background:#161a20f2;border:1px solid #2f3742;border-left:4px solid var(--orange);padding:10px 12px;font-size:14px;line-height:1.45;border-radius:6px;z-index:3;transition:opacity .2s ease-in-out}
+.mapnote:empty{opacity:0;pointer-events:none}
+#tip{position:fixed;z-index:60;pointer-events:none;background:#0b0d10;color:#f1f3f5;border:1px solid #333b45;padding:8px 10px;border-radius:6px;font-size:14px;line-height:1.4;max-width:300px;opacity:0;transition:opacity .12s ease-in-out}
+#tip b{color:#fff}
+/* bands */
+.band{padding:4rem max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.narrow{max-width:760px}
+.band.alt{background:light-dark(#eef1f4,#13171c)}
+.band.dark{background:var(--map);color:#e8ebef}
+.band.dark .mute{color:#9aa4b1}
+.pull{font:800 clamp(30px,4.4vw,54px)/1.08 var(--sans);letter-spacing:-.02em;max-width:22ch;margin:0;text-wrap:balance}
+.pull small{display:block;font:500 16px/1.4 var(--mono);color:var(--mute);margin-top:16px;letter-spacing:0}
+.mega{font:800 clamp(64px,13vw,170px)/.9 var(--mono);letter-spacing:-.05em;color:var(--orange)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig.tall{min-height:360px}.fig.short{min-height:220px}
+.widget{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:18px 18px 14px;margin:1.5rem 0}
+.band.dark .widget{background:#161a20;border-color:#262c34}
+.whead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.whead h3{margin:0;font-size:18px}
+.ctrls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+select,.btn,input[type=search],input[type=text]{font:500 16px var(--sans);min-height:44px;border-radius:8px;border:1px solid var(--rule);background:var(--card);color:var(--ink);padding:0 12px}
+.btn{cursor:pointer;font-size:14px;font-weight:600;transition:all .2s ease-in-out}
+.btn:hover{border-color:var(--orange)}
+.btn.sm{min-height:36px;font-size:13px;padding:0 10px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--mute);font:600 14px var(--sans);min-height:40px;padding:0 12px;cursor:pointer;transition:all .2s ease-in-out}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.readout{font:500 15px/1.5 var(--mono);color:var(--mute);min-height:1.5em;margin-top:8px}
+.readout b{color:var(--ink)}
+.band.dark .readout b{color:#fff}
+svg .axis text{font:12px var(--mono);fill:var(--mute)}
+svg .axis line,svg .axis path{stroke:var(--rule)}
+svg .gl{stroke:var(--rule);stroke-dasharray:2 3}
+.spark{display:inline-block;width:84px;height:20px;vertical-align:-3px;margin:0 2px}
+sup.c{font:600 12px var(--mono);margin-left:1px}
+sup.c a{text-decoration:none;color:var(--orange-ink);padding:0 2px}
+.lbl{display:inline-block;font:700 11px/1 var(--mono);padding:3px 5px;border-radius:4px;vertical-align:2px;margin-left:4px}
+.lbl.V{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.lbl.P{background:color-mix(in srgb,var(--gold) 22%,transparent);color:light-dark(#7a5a00,#f5c84a)}
+.lbl.N{background:color-mix(in srgb,var(--mute) 18%,transparent);color:var(--ink)}
+.lbl.U,.lbl.C{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+details{border-top:1px solid var(--rule);padding:14px 0}
+details>summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:32px;align-items:center}
+details>summary::after{content:"+";font:700 22px var(--mono);color:var(--orange);transition:transform .2s ease-in-out}
+details[open]>summary::after{transform:rotate(45deg)}
+details>div{padding-top:10px}
+ul.tight{padding-left:1.1em;margin:0 0 1em}ul.tight li{margin:.25em 0}
+/* memorial */
+.memorial{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1px;background:#262c34;border:1px solid #262c34;margin-top:1.5rem}
+.memorial>div{background:#101317;padding:18px}
+.memorial .nm{font-weight:800;font-size:20px;color:#fff}
+.memorial .dt{font:500 13px var(--mono);color:#9aa4b1;margin:4px 0 8px}
+.memorial .cx{font-size:15px;color:#c4ccd6;line-height:1.45}
+.memorial .anon .nm{color:#9aa4b1;font-weight:600;font-size:16px}
+/* before/after */
+.ba{position:relative;aspect-ratio:8/3;background:#1b2027;border-radius:10px;overflow:hidden;touch-action:pan-y;user-select:none}
+.ba .pane{position:absolute;inset:0}
+.ba .pane svg{width:100%;height:100%;display:block}
+.ba .after{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:var(--orange);transform:translateX(-1px);pointer-events:none}
+.ba .handle::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--orange);color:#111;font:800 12px var(--sans);padding:8px 8px;border-radius:999px;white-space:nowrap}
+.ba .tagL,.ba .tagR{position:absolute;top:10px;font:700 13px var(--mono);background:#000a;color:#fff;padding:4px 8px;border-radius:4px}
+.ba .tagL{left:10px}.ba .tagR{right:10px}
+input[type=range]{width:100%;accent-color:var(--orange);min-height:44px}
+/* concern cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:1.5rem}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:20px}
+.card .q{font-size:15px;color:var(--mute);margin-bottom:8px}
+.card h3{font-size:20px}
+.card details{border-top:1px solid var(--rule);margin-top:10px;padding:8px 0 0}
+.card details>summary{font-size:15px}
+/* asks */
+ol.asks{counter-reset:a;list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+ol.asks li{counter-increment:a;background:var(--card);padding:18px 18px 18px 64px;position:relative}
+ol.asks li::before{content:counter(a);position:absolute;left:18px;top:16px;font:800 26px/1 var(--mono);color:var(--orange)}
+ol.asks .who{font:500 13px var(--mono);color:var(--mute)}
+/* timeline */
+.tl{position:relative;margin-top:1.5rem;padding-left:28px;border-left:3px solid var(--rule)}
+.tl .ev{position:relative;margin:0 0 22px}
+.tl .ev::before{content:"";position:absolute;left:-36px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--mute)}
+.tl .ev.bp::before{border-color:var(--orange);background:var(--orange)}
+.tl .d{font:700 14px var(--mono);color:var(--mute)}
+.tl h3{font-size:18px;margin:2px 0 4px}
+.tl p{font-size:16px;margin:0}
+/* find my block */
+.fmb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;max-width:560px}
+.fmbout{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:14px}
+.fmbout>div{border-left:3px solid var(--orange);padding:4px 0 4px 12px}
+.fmbout .n{font:800 30px/1.1 var(--mono)}
+.fmbout .l{font-size:14px;color:var(--mute)}
+/* tables */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:700 13px var(--sans);color:var(--mute)}
+td.r,th.r{text-align:right;font-family:var(--mono);white-space:nowrap}
+.act{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:1.5rem}
+.act>div{border:1px solid #2f3742;border-radius:12px;padding:20px;background:#161a20}
+.act h3{color:#fff}
+.act .big{font:800 22px/1.2 var(--mono);color:var(--orange);margin-bottom:6px}
+#loading{position:fixed;inset:auto 12px 12px auto;z-index:70;background:#0b0d10;color:#e8ebef;font:500 13px var(--mono);padding:8px 12px;border-radius:6px;border:1px solid #333b45}
+footer{padding:3rem max(5vw,16px) 4rem;font-size:15px;color:var(--mute);border-top:1px solid var(--rule)}
+@media (max-width:960px){
+ .scrolly{display:block}
+ .mapwrap{top:53px;height:46vh;z-index:5;border-bottom:1px solid #262c34}
+ .steps{padding:0 16px 10vh}
+ .step{min-height:62vh;padding:2.5rem 0}
+ .step .inner{background:var(--bg);padding:16px;border-radius:10px;box-shadow:0 4px 24px #0002}
+ .mapnote{display:block;left:8px;right:8px;bottom:8px;max-width:none;font-size:13px;padding:6px 8px}
+ .legend{display:none}
+ .ntype{display:none}
+}
+@media (max-width:600px){
+ body{font-size:18px}
+ .ba{min-width:620px}
+ .band{padding:3rem 16px}
+ .chip{font-size:12px;padding:0 8px;min-height:32px}
+ table{font-size:13px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}
+ .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}
+ .stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute);font-size:12px}
+ .stack td:empty{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="bar"></div>
+<div id="loading">Loading data…</div>
+<div id="tip" role="tooltip"></div>
+<div id="copyfb" hidden style="position:fixed;inset:auto 12px 12px 12px;z-index:80;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px;max-width:720px;margin:auto"><p class="small" style="margin:0 0 6px">Copying is blocked here. Select the text below and copy it.</p><textarea id="copyta" rows="6" style="width:100%;font:13px var(--mono)" aria-label="Data to copy"></textarea><button class="btn sm" id="copyclose">Close</button></div>
+
+<header class="hero" id="top">
+  <div class="wrap herogrid"><div>
+    <div class="kicker">Connecting Bridgeport · CDOT proposal posted Dec 1, 2026 · Open house Thu Dec 10, McGuane Park</div>
+    <h1>Halsted gets a curb south of Pershing. <em>Through Bridgeport, it's 1.5 miles of paint.</em></h1>
+    <p>CDOT's plan would put a curb between bikes and traffic on Halsted from 26th St to Pershing and build protected lanes on 35th from Ashland to Halsted. It would also calm Union and Emerald. Below: the crash records, ridership, parking math and the open questions, block by block.<sup class="c" data-c="net-02 basemap-len-halsted"></sup></p>
+    <div class="statrow">
+      <div class="stat"><div class="n red num">160</div><div class="l">people killed or seriously injured in the 11th Ward, 2021–2025, 14 of them killed<sup class="c" data-c="crashes-03"></sup></div></div>
+      <div class="stat"><div class="n red num" id="h-bike">10–14</div><div class="l">bike crashes a year on Halsted (26th–Pershing) since 2023, up from 2–7 a year before<sup class="c" data-c="crashes-04"></sup></div></div>
+      <div class="stat"><div class="n cy num">1 in 3</div><div class="l">Chinatown and Armour Square households own no car<sup class="c" data-c="census-nocar-chinatown census-nocar-armoursquare"></sup></div></div>
+    </div>
+  </div>
+  <figure class="heromap"><svg id="heromap" role="img" aria-label="Halsted Street from Cermak to 47th: protected lanes north of 26th and south of Pershing, paint in between"></svg><figcaption class="tiny">Halsted, Cermak to 47th St. City bike-route data, Dec 2025.</figcaption></figure>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="scroll" id="toc">
+  <a href="#gap">The gap</a><a href="#crashes">Crashes</a><a href="#ride">Riding</a><a href="#neighbors">Neighbors</a><a href="#sox">Sox</a><a href="#fmb">Your block</a><a href="#remember">Remember</a><a href="#hoods">Areas</a><a href="#growth">Network</a><a href="#evidence">Evidence</a><a href="#design">Design</a><a href="#parking">Parking</a><a href="#money">Money</a><a href="#ops">Streets</a><a href="#concerns">Concerns</a><a href="#asks">Asks for Ald. Lee</a><a href="#history">History</a><a href="#act">Act</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main>
+<section class="scrolly" aria-label="Map story">
+  <div class="mapwrap" aria-label="Map of the 11th Ward">
+    <svg id="map" role="img" aria-label="Map of Bridgeport bike lanes, crashes and the proposal"></svg>
+    <div class="layers" id="layers" role="group" aria-label="Map layers"></div>
+    <div class="maptools"><button id="z-in" aria-label="Zoom in">+</button><button id="z-out" aria-label="Zoom out">−</button><button id="z-home" aria-label="Reset map" title="Reset">⌂</button></div>
+    <div class="mapnote" id="mapnote"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="steps" id="steps">
+    <div class="step" id="gap" data-s="gap"><div class="inner">
+      <div class="tag">Halsted, 26th St → Pershing Rd</div>
+      <h2>Paint is all Bridgeport's Halsted has ever had</h2>
+      <p>The city's bike-route maps show only painted or buffered lanes on Halsted from Archer to Pershing in every snapshot from June 2012 to December 2025.<sup class="c" data-c="net-03"></sup> South of Pershing and just north of 26th, Halsted already has protected lanes, though the northbound lane under the viaduct north of 26th was removed in 2021.<sup class="c" data-c="net-02 asks-viaduct-gap"></sup> The proposal closes the 1.5-mile gap between them.<sup class="c" data-c="basemap-len-halsted"></sup></p>
+    </div></div>
+    <div class="step" data-s="oneil"><div class="inner">
+      <div class="tag">3234 S Halsted · June 5, 2026</div>
+      <h2>Riley O'Neil was killed in that painted lane</h2>
+      <p>O'Neil, a CDOT Complete Streets planner, was doored by a parked driver in the painted lane, then struck by a semi.<sup class="c" data-c="victims-05 proc-oneil"></sup> The city's crash record lists his death as a fatal bike crash flagged as a dooring.<sup class="c" data-c="crashes-06"></sup> The site sits 12 m from the centerline of the proposed curb-protected segment.<sup class="c" data-c="basemap-crash-on-corridor"></sup></p>
+    </div></div>
+    <div class="step" data-s="doors"><div class="inner">
+      <div class="tag">Doorings on Halsted, 2018–2026</div>
+      <h2>One in five Halsted bike crashes is a car door</h2>
+      <p>Police coded 13 of the 70 bike crashes on Halsted between 26th and Pershing as doorings.<sup class="c" data-c="crashes-05"></sup> That is a floor: officers do not always tick the box. A curb-protected lane puts a buffer between the open door and the rider.</p>
+    </div></div>
+    <div class="step" data-s="rise" id="crashes"><div class="inner">
+      <div class="tag">Bike crashes on Halsted, by year <svg class="spark" id="spk-halsted" aria-hidden="true"></svg></div>
+      <h2>Halsted bike crashes roughly tripled after 2022</h2>
+      <p>The 26th–Pershing stretch logged 2–7 bike crashes a year from 2018 to 2022, then 10–14 a year from 2023 on.<sup class="c" data-c="crashes-04"></sup> All six bike crashes there that killed or seriously injured someone since 2018 happened in 2023 or later.<sup class="c" data-c="crashes-07"></sup> More riders likely explain part of the rise (bike volumes on Halsted are not counted); the street itself did not change.</p>
+      <div class="widget">
+        <div class="whead"><h3 id="cw-title">Halsted bike crashes: 2–7 a year, then 10–14</h3>
+          <div class="ctrls">
+            <select id="cw-geo" aria-label="Geography"><option value="halsted_26th_pershing">Halsted 26th–Pershing</option><option value="35th_ashland_halsted">35th Ashland–Halsted</option><option value="bridgeport">Bridgeport</option><option value="ward11">11th Ward (2023 map)</option></select>
+            <select id="cw-metric" aria-label="Measure"><option value="bike">Bike crashes</option><option value="ped">Pedestrian crashes</option><option value="ksi_people">Killed or seriously injured</option><option value="total">All crashes</option></select>
+          </div></div>
+        <div class="fig short" id="cw"></div>
+        <div class="readout" id="cw-read" aria-live="polite">Click a bar to filter the map to that year.</div>
+        <div class="ctrls" style="margin-top:8px"><button class="btn sm" id="cw-all">Show all years</button><button class="btn sm" data-copy="crashes">Copy CSV</button></div>
+      </div>
+    </div></div>
+    <div class="step" data-s="ward"><div class="inner">
+      <div class="tag">11th Ward, 2021–2025</div>
+      <h2>160 people were killed or seriously injured in the ward in five years</h2>
+      <p>CPD reports inside today's 11th Ward boundary count 8,918 crashes, 160 people killed or seriously injured and 14 deaths from 2021 through 2025.<sup class="c" data-c="crashes-03"></sup> At least five of them were children and at least 19 were 65 or older.<sup class="c" data-c="crashes-17"></sup> Bridgeport alone recorded 37 pedestrian crashes in 2026 so far, the most since at least 2018.<sup class="c" data-c="crashes-13"></sup></p>
+    </div></div>
+    <div class="step" data-s="ride" id="ride"><div class="inner">
+      <div class="tag">Divvy, Bridgeport · Armour Square · Chinatown <svg class="spark" id="spk-divvy" aria-hidden="true"></svg></div>
+      <h2>People ride here all winter: a December–February day keeps 23% of a summer day's trips</h2>
+      <p>From 2021 to 2025, June–September carried 53% of the area's Divvy trips; the other eight months carried 47%.<sup class="c" data-c="divvy-jun-sep-share"></sup> Every winter since 2022–23 averaged 100–145 trips a day.<sup class="c" data-c="divvy-winter-per-day"></sup> Area trips grew 126% from 2019 to 2024, against 53% citywide, then dipped 17% in 2025 before rising 11% in January–October 2026.<sup class="c" data-c="divvy-growth-vs-city divvy-dip-2025 divvy-ytd-latest"></sup></p>
+    </div></div>
+    <div class="step" data-s="neighbors" id="neighbors"><div class="inner">
+      <div class="tag">ACS 2020–2024, households with no vehicle</div>
+      <h2>A third of Chinatown and Armour Square households have no car</h2>
+      <p>Census estimates put zero-car households at 32.6% in Chinatown, 35.3% in Armour Square and 20.3% in Bridgeport.<sup class="c" data-c="census-nocar-chinatown census-nocar-armoursquare census-nocar-bridgeport"></sup> In the 11th Ward (approximated from 18 census tracts), about 6,295 workers (21.5%) commute by transit, on foot or by bike.<sup class="c" data-c="census-wbt-ward11"></sup> Armour Square is older than the city: 22.5% of residents are 65 or over.<sup class="c" data-c="census-65-armoursquare"></sup></p>
+    </div></div>
+    <div class="step" data-s="sox" id="sox"><div class="inner">
+      <div class="tag">Divvy arrivals near Rate Field</div>
+      <h2>2026 was the biggest bike-to-Sox season since at least 2019</h2>
+      <p>Home games in 2026 drew 20 Divvy arrivals in the three hours before first pitch, against 5 on matched non-game days.<sup class="c" data-c="sox-2026-pre sox-2026-record"></sup> The two October ALDS home games drew 49 per game.<sup class="c" data-c="sox-alds26-pre"></sup> Judging by where trips started, about 36% of the extra riders came from the Halsted/Union direction.<sup class="c" data-c="sox-approach-2026"></sup></p>
+    </div></div>
+  </div>
+</section>
+
+<section class="band" id="fmb">
+  <div class="wrap narrow">
+    <h2 id="fmb-h">Every intersection in the 11th Ward has its own crash count</h2>
+    <p class="mute small">Pick an intersection in the 11th Ward. The map jumps there and counts what happened within 250 m (about two blocks), 2021–2026.</p>
+    <div class="fmb"><input type="search" id="fmb-in" list="fmb-list" placeholder="e.g. Halsted & 31st" aria-label="Intersection"><button class="btn" id="fmb-go">Show</button></div>
+    <datalist id="fmb-list"></datalist>
+    <div class="fmbout" id="fmb-out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="band alt" id="remember">
+  <div class="wrap">
+    <h2>24 people died on 11th Ward streets since 2018</h2>
+    <p>The city's Vision Zero list and CPD records show 23 traffic deaths inside today's ward from January 2018 through Oct. 28, 2026, plus one more recorded after the list's last update.<sup class="c" data-c="victims-01 victims-03"></sup> News coverage names few of them. We list the names reported in mainstream outlets and keep every other death on the record by date and place.<sup class="c" data-c="victims-09"></sup> This list joins the city's Vision Zero list with CPD records, so its 2021–25 count runs higher than the 14 deaths in CPD crash reports alone.</p>
+    <div class="memorial" id="memorial"></div>
+    <div class="ctrls" style="margin-top:12px"><button class="btn sm" data-copy="victims">Copy CSV</button></div>
+    <details><summary>How this list was built</summary><div class="small mute" id="mem-method"></div></details>
+  </div>
+</section>
+
+<section class="band" id="hoods">
+  <div class="wrap">
+    <h2>Four neighborhoods, four different stakes in the same plan</h2>
+    <div class="cards">
+      <article class="card"><div class="q">Bridgeport · Halsted, Union, Emerald</div><h3>Parking is the worry; 77% of ward households own a car</h3><p class="small">One in five Bridgeport households has no car, and 22.1% of workers get to work by transit, foot or bike.<sup class="c" data-c="census-nocar-bridgeport census-wbt-bridgeport"></sup> Most ward households do own a car, so block-by-block parking counts matter most here.<sup class="c" data-c="census-carowners-ward11"></sup> 31.5% of residents speak Chinese at home.<sup class="c" data-c="census-chinese-bridgeport"></sup></p></article>
+      <article class="card"><div class="q">Chinatown · 26th St curbs, Wentworth–Federal</div><h3>Older, car-free and walking: 13.7% walk to work</h3><p class="small">A third of Chinatown households have no car and 21.7% of residents are 65 or over.<sup class="c" data-c="census-nocar-chinatown census-65-chinatown"></sup> Chinatown workers walk to work far more often than the city average of 5.8%.<sup class="c" data-c="census-walk-chinatown-vs-city"></sup> 43.8% of households are limited-English, so outreach in Chinese decides whether residents can weigh in at all.<sup class="c" data-c="census-lephh-chinatown"></sup></p></article>
+      <article class="card"><div class="q">Armour Square · 26th St, near Rate Field</div><h3>Money matters: median income about $45,000</h3><p class="small">Armour Square's median household income is about $45,212, and 35.3% of households have no car.<sup class="c" data-c="census-income-armoursquare census-nocar-armoursquare"></sup> Fengan Yan, 55, was killed riding on 26th St near Stewart in 2022, at the end of the Canal–Stewart stretch where the plan adds a curb.<sup class="c" data-c="victims-06 basemap-len-26th"></sup></p></article>
+      <article class="card"><div class="q">McKinley Park edge · 35th St across Bubbly Creek</div><h3>47.9% of McKinley Park speaks Spanish at home, and 46% of 35th St drivers speed</h3><p class="small">47.9% of McKinley Park residents speak Spanish at home.<sup class="c" data-c="census-spanish-mckinleypark"></sup> CDOT says 46% of drivers on 35th exceed the limit, and its 35th count found parking 19% full on weekdays.<sup class="c" data-c="proc-35-speed proc-35-parking-occ"></sup> The whole 35th segment lies in the 11th Ward.<sup class="c" data-c="proc-35-ward"></sup></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ridecharts">
+  <div class="wrap">
+    <div class="grid2">
+      <div class="widget">
+        <div class="whead"><h3>Area Divvy trips grew 126% from 2019 to 2024</h3><div class="ctrls"><div class="seg" id="dv-mode"><button class="on" data-v="stack">Classic + e-bike</button><button data-v="total">Total</button></div><button class="btn sm" data-copy="divvy">Copy CSV</button></div></div>
+        <div class="fig" id="dv"></div>
+        <div class="readout" id="dv-read" aria-live="polite">Hover the chart for monthly trips.</div>
+      </div>
+      <div class="widget">
+        <div class="whead"><h3>June–September carries 53% of trips; the other eight months, 47%</h3><button class="btn sm" data-copy="season">Copy CSV</button></div>
+        <div class="fig" id="ssn"></div>
+        <div class="readout" id="ssn-read" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="widget">
+        <div class="whead"><h3>A third of Chinatown and Armour Square households have no car (90% margin)</h3><button class="btn sm" data-copy="census">Copy CSV</button></div>
+        <div class="fig short" id="cz"></div>
+      </div>
+      <div class="widget">
+        <div class="whead"><h3>Game days bring a pre-pitch Divvy surge to Rate Field</h3><div class="ctrls"><div class="seg" id="sx-mode"><button class="on" data-v="night">Night games</button><button data-v="alds_2026">2026 ALDS</button></div><button class="btn sm" data-copy="sox">Copy CSV</button></div></div>
+        <div class="fig short" id="sx"></div>
+        <div class="readout" id="sx-read" aria-live="polite">Arrivals per half hour at the 4 stations within 800 m of the park.</div>
+      </div>
+    </div>
+    <details><summary>Divvy, Census and game-day methods</summary><div class="small" id="ride-method"><ul class="tight"><li>Divvy: trips that start or end in two rectangles approximating Bridgeport, Armour Square and Chinatown, Jan 2019 to Oct 2026 (Divvy trip data). The Halsted & 21st edge station is excluded in every year.<sup class="c" data-c="divvy-growth-2019-2024"></sup></li><li>Census: ACS 2020–2024 5-year estimates with 90% margins; tracts assigned to areas by centroid, and the 11th Ward approximated from 18 tracts.<sup class="c" data-c="census-chinatown-def"></sup></li><li>Game days: the 4 Divvy stations within 800 m of Rate Field, arrivals in the 3 hours before first pitch, against matched non-game days in the same month and weekday. Divvy is a small share of fans: about 4–7 extra trips per 10,000 paid attendance.<sup class="c" data-c="sox-per10k"></sup></li></ul></div></details>
+  </div>
+</section>
+
+<section class="band dark" id="growth">
+  <div class="wrap">
+    <div class="grid2">
+      <div>
+        <h2>Chicago's on-street bike network grew from 178 to 446 miles since 2012</h2>
+        <p>Protected miles citywide nearly doubled from 35.2 (Nov 2021) to 68.8 (Dec 2025).<sup class="c" data-c="net-06 net-05"></sup> In the study area around Bridgeport, from Pilsen to Bronzeville, protected lanes went from 4.1 to 11.7 miles between Nov 2021 and Dec 2025, but Halsted from 26th to Pershing never got protection.<sup class="c" data-c="net-04 net-03"></sup></p>
+        <div class="widget">
+          <div class="whead"><h3>Study-area protected lanes grew from 4.1 to 11.7 miles</h3><div class="ctrls"><div class="seg" id="ng-geo"><button class="on" data-v="area">Study area</button><button data-v="citywide">Citywide</button></div><button class="btn sm" data-copy="network">Copy CSV</button></div></div>
+          <div class="fig short" id="ng"></div>
+          <label class="small mute" for="ng-slider">Drag through the city's map snapshots: <b id="ng-snap" class="mono"></b></label>
+          <input type="range" id="ng-slider" min="0" max="7" value="7" step="1">
+          <div class="readout" id="ng-read" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="widget" style="padding:0;overflow:hidden;background:var(--map)"><svg id="gmap" style="width:100%;aspect-ratio:1;display:block" role="img" aria-label="Bike network around Bridgeport at the selected snapshot"></svg></div>
+    </div>
+    <details><summary>How the snapshots work</summary><div class="small mute"><ul class="tight"><li>The portal keeps old versions of its Bike Routes layer.</li><li>A segment's first appearance is an "existed by" date, not a build date.</li><li>No snapshot exists between Nov 2021 and Dec 2025.</li><li>Miles are centerline miles: a two-way street counts once.</li></ul><sup class="c" data-c="net-04 net-08"></sup></div></details>
+  </div>
+</section>
+
+<section class="band" id="evidence">
+  <div class="wrap">
+    <h2>Results vary by street: Archer and Harrison beat the city trend, Dearborn trailed it</h2>
+    <p>We re-ran before/after crash counts within 50 m of Chicago protected lanes built since 2019, against the citywide trend over the same years. On Archer in Brighton Park, crashes fell 16% against the city trend and serious or fatal crashes fell from about 8 a year to 1, though the after-period is under a year and overlaps the work.<sup class="c" data-c="corr_archer_western_47th_crashes corr_archer_western_47th_ksi"></sup> Halsted south of Pershing is mixed: total crashes fell 8% against the city, but bike and pedestrian crashes rose from 7.7 to 14.0 a year while the city's rose 36%; pooled across 10 other corridors the change was −3%, inside the noise, so we promise no percentage for Halsted.<sup class="c" data-c="corr_halsted_pershing_59th_crashes corr_halsted_pershing_59th_bikeped corr_pooled_crashes"></sup></p>
+    <div class="widget">
+      <div class="whead"><h3>Pooled, crashes moved −3% against the city trend: inside the noise</h3><div class="ctrls"><div class="seg" id="ev-mode"><button class="on" data-v="dot">By corridor</button><button data-v="scatter">vs crash density</button></div><button class="btn sm" data-copy="corridors">Copy CSV</button></div></div>
+      <div class="fig tall" id="ev"></div>
+      <div class="readout" id="ev-read" aria-live="polite">Left of zero = fewer crashes than the city trend predicts. Hover a corridor.</div>
+    </div>
+    <div class="grid2" id="ext"></div>
+    <details><summary>Method, flags and the FHWA change</summary><div class="small" id="ev-method"></div></details>
+  </div>
+</section>
+
+<section class="band alt" id="design">
+  <div class="wrap">
+    <h2 id="ba-title">A curb moves the bike lane out of the door zone</h2>
+    <div class="ctrls" style="margin-bottom:12px"><div class="seg" id="ba-pick"><button class="on" data-v="halsted">Halsted</button><button data-v="35th">35th St</button><button data-v="emerald">Emerald</button></div></div>
+    <div class="scroll"><div class="ba" id="ba"><div class="pane before" id="ba-b"></div><div class="pane after" id="ba-a"></div><div class="handle"></div><span class="tagL">Today</span><span class="tagR">Proposed</span></div></div>
+    <label class="small mute" for="ba-range">Drag to compare</label>
+    <input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Before and after comparison">
+    <p class="small mute" id="ba-cap">Illustrative, not to scale. CDOT has not published cross-sections.</p>
+  </div>
+</section>
+
+<section class="band" id="parking">
+  <div class="wrap">
+    <div class="mega num" id="pk-mega">79–339</div>
+    <p class="pull">curb spaces lost, net, if Halsted and 35th each lose one side and Emerald gains back-in angle parking<small>Our estimate from street geometry. CDOT has published no counts.<sup class="c" data-c="curb-net-full curb-no-cdot-counts"></sup></small></p>
+    <div class="grid2" style="margin-top:2rem">
+      <div>
+        <h2>Parking is the real tradeoff, and it should be counted block by block</h2>
+        <p>One side of Halsted from 26th to Pershing holds roughly 216–313 legal spaces; one side of 35th holds 157–201.<sup class="c" data-c="curb-halsted-one-side curb-35th-one-side"></sup> Back-in angle parking on Emerald could add about 175–188 spaces with 45° stalls or about 294 with 60° stalls; at 60° that roughly replaces one side of Halsted, but nothing offsets 35th.<sup class="c" data-c="curb-emerald-gain curb-net-halsted-emerald curb-net-full"></sup> On 35th, CDOT counted parking 19% full on weekdays and 29% on weekends, and says no residential permit zones would be removed.<sup class="c" data-c="proc-35-parking-occ proc-35-noresidential"></sup></p>
+        <p>The Greater Bridgeport and South Loop Chamber of Commerce opposes the proposals as lacking community input.<sup class="c" data-c="proc-chamber"></sup> On Halsted, 65 licensed businesses sit on the east side and 38 on the west, of 145 locations on the two strips.<sup class="c" data-c="biz-side biz-total"></sup> Let the businesses and the Chamber choose, block by block, which side keeps parking.<sup class="c" data-c="proc-parking-side"></sup></p>
+        <p><b>Build Halsted first.</b> It is the 1.5-mile paint-only gap, and every bike crash there that killed or seriously injured someone since 2018 happened in 2023 or later.<sup class="c" data-c="net-01 crashes-07"></sup> Settle 35th once CDOT publishes cross-sections: its parking runs 19–29% full, but its rush-hour lane count is unresolved.<sup class="c" data-c="proc-35-parking-occ traffic-lane-removal"></sup></p>
+      </div>
+      <div class="widget">
+        <div class="whead"><h3>Whole plan: 79–339 curb spaces lost, net</h3><button class="btn sm" data-copy="parking">Copy CSV</button></div>
+        <div class="fig tall" id="pk"></div>
+        <div class="whead" style="margin-top:12px"><h3>One side of Halsted holds 216–313 spaces, block by block</h3><div class="seg" id="pk-side"><button class="on" data-v="W">West side</button><button data-v="E">East side</button></div></div>
+        <div class="fig tall" id="pkb"></div>
+        <div class="readout" id="pk-read" aria-live="polite">Hover a block for its estimate.</div>
+      </div>
+    </div>
+    <details><summary>Parking method and assumptions</summary><div class="small" id="pk-method"></div></details>
+  </div>
+</section>
+
+
+<section class="band alt" id="money">
+  <div class="wrap">
+    <h2>CDOT's own business study is a split decision, and Halsted's serious crashes carry a $4.5M-a-year cost</h2>
+    <div class="grid2">
+      <div>
+        <p>CDOT compared six Chicago bike-lane streets with nearby control streets: sales tax did better on three and worse on three.<sup class="c" data-c="econ-cdot-sales-split econ-cdot-design"></sup> The two most like Halsted's plan, Milwaukee and Clybourn, trailed their controls on sales tax, though Milwaukee's jobs grew 37% against 9%.<sup class="c" data-c="econ-cdot-protected-only2 econ-cdot-milwaukee-sales econ-cdot-milwaukee-jobs"></sup> Shop owners elsewhere overestimate how many customers drive: Bristol owners guessed 41%, the real share was 22%.<sup class="c" data-c="econ-merchant-bristol econ-merchant-berlin"></sup></p>
+        <div class="widget"><div class="whead"><h3>CDOT's six bike-lane streets split 3–3 on sales tax</h3><button class="btn sm" data-copy="econ">Copy CSV</button></div><div class="fig short" id="ec"></div><div class="readout" id="ec-read" aria-live="polite">Hover a corridor.</div></div>
+      </div>
+      <div>
+        <div class="mega num" style="font-size:clamp(56px,9vw,110px)">$4.5M</div>
+        <p class="pull" style="font-size:clamp(22px,2.6vw,32px)">a year: USDOT's value of the 18 people incapacitated on Halsted, 26th–Pershing, 2021–25, across all travel modes<small>A curb would prevent only some of these, and CDOT has published no cost. At published Chicago rates of about $0.5–0.8M per mile, the 1.5-mile lane would be on the order of $0.75–1.2M, once; ask for the estimate and funding mix before final design.<sup class="c" data-c="ops-cost-halsted-ksi ops-cost-compare proc-cost"></sup></small></p>
+        <p>The project would be paid from capital bond money set aside for traffic safety, which is separate from the operating deficit.<sup class="c" data-c="ops-cost-funding ops-cost-separate-pot"></sup> The main Complete Streets and Vision Zero capital line fell from $791M to $212M between the 2022–26 and 2025–29 plans, though the budget office counts $430M for safer streets across all sources.<sup class="c" data-c="ops-cost-cs-vz-cut ops-cost-obm"></sup></p>
+      </div>
+    </div>
+    <details><summary>Economic studies elsewhere, including negative results</summary><div class="small" id="econ-ext"></div></details>
+  </div>
+</section>
+
+<section class="band" id="ops">
+  <div class="wrap">
+    <h2>The open questions: lanes on 35th, snow, and police and fire access</h2>
+    <div class="cards">
+      <article class="card"><div class="q">Traffic</div><h3>Halsted carries 9,000–17,600 vehicles a day, under FHWA's 20,000 screen</h3><p class="small">City camera counts put Halsted at about 9,000 to 17,600 vehicles a day, busiest near Archer; IDOT's figure is 12,100, and 35th carries 13,100.<sup class="c" data-c="traffic-halsted-adt-city traffic-halsted-aadt-idot traffic-35th-aadt-idot traffic-fhwa-screen"></sup> Reports say Halsted and 35th lose parking, not travel lanes, but no source gives before-and-after lane counts, and the 2017 state inventory codes 35th as four lanes at rush hour.<sup class="c" data-c="traffic-lane-removal traffic-35th-design-iris"></sup> Ask CDOT to publish cross-sections for both streets before the parking side is chosen; the #8 Halsted bus averaged 16,586 weekday riders route-wide in 2025.<sup class="c" data-c="traffic-bus8"></sup></p></article>
+      <article class="card"><div class="q">Speed</div><h3>46% of drivers on 35th speed, CDOT says</h3><p class="small">CDOT reports 46% of vehicles on 35th exceed the limit, with top recorded speeds of 66–70 mph (its pages differ), and counts 9 fatal or life-altering crashes there in 2021–25; our narrower police-report pull finds 5.<sup class="c" data-c="proc-35-speed proc-35-ksi"></sup> The speed camera at McGuane Park on Halsted issued 3,759 tickets in 2025.<sup class="c" data-c="traffic-cam-halsted"></sup></p></article>
+      <article class="card"><div class="q">Snow</div><h3>Protected lanes get their own plows, but clearing is uneven</h3><p class="small">CDOT's in-house crews plow the city's ~70 miles of protected lanes; paint-only Halsted gets no bike-lane clearing today.<sup class="c" data-c="ops-snow-who ops-snow-halsted-now"></sup> Snow requests for protected lanes and bridge sidewalks hit 509 citywide last winter (373 not duplicates), and snow lingered for days after the late-November 2025 storm.<sup class="c" data-c="ops-snow-311-2526 ops-snow-uneven"></sup></p></article>
+      <article class="card"><div class="q">Police and fire access</div><h3>Design the 9th District block first</h3><p class="small">The CPD 9th District station at 3120 S Halsted sits on the proposed lane, and Ald. Lee has raised police access.<sup class="c" data-c="ops-emerg-police-9 ops-emerg-lee-police"></sup> CDOT should draw that block first with the 9th District and the Fire Department, showing driveway access and a separator squad cars and fire trucks can mount; Austin uses such separators, though mountable curbs also let cars in.<sup class="c" data-c="ops-emerg-austin ops-emerg-nacto"></sup> Chicago Fire said in 2024 no Dearborn problems had reached it; we found no Chicago response-time study.<sup class="c" data-c="ops-emerg-cfd-dearborn ops-emerg-no-study"></sup></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="concerns">
+  <div class="wrap">
+    <h2>Every neighbor concern has a local number, and parking is the one real cost</h2>
+    <p class="mute">Each card states the worry fairly, says what it gets right, and names a fix.</p>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="band" id="asks">
+  <div class="wrap narrow">
+    <h2>Ald. Lee says the plan can still change; these asks keep the curb and cut the parking loss</h2>
+    <p>Ald. Lee commissioned the CDOT safety review behind this plan after speeding complaints and Riley O'Neil's death, and says the plan is not final.<sup class="c" data-c="proc-lee-review proc-lee-notfinal"></sup> We ask her to keep a curb on Halsted from 26th to Pershing as the fixed point, and let parking, loading and police access be the parts that change.<sup class="c" data-c="proc-lee-parking"></sup></p>
+    <div class="widget"><h3>Five things Ald. Lee can do this month</h3><ol class="tight small"><li>Ask CDOT for block-by-block parking and loading counts, and a Halsted occupancy count, before a side is chosen.<sup class="c" data-c="curb-no-cdot-counts proxy-none"></sup></li><li>Walk the blocks with Halsted businesses and the Chamber to choose which side keeps parking; CDOT says the side is not predetermined.<sup class="c" data-c="proc-parking-side"></sup></li><li>Ask the 9th District and the Fire Department to review the station block at 3120 S Halsted.<sup class="c" data-c="ops-emerg-police-9"></sup></li><li>Host a session in Chinatown, where 43.8% of households are limited-English.<sup class="c" data-c="census-lephh-chinatown"></sup></li><li>Ask CDOT to publish results at 6 and 12 months and adjust, as the city did on Archer, rather than remove.<sup class="c" data-c="asks-archer-edits"></sup></li></ol></div>
+    <h3 style="margin-top:2rem">Design details for CDOT</h3>
+    <ol class="asks" id="asklist"></ol>
+    <div class="ctrls" style="margin-top:12px"><button class="btn sm" data-copy="asks">Copy asks as text</button></div>
+    <div id="quotes"></div>
+  </div>
+</section>
+
+<section class="band alt" id="history">
+  <div class="wrap narrow">
+    <h2>Bridgeport's own mayor made Chicago a bike city</h2>
+    <p>Richard M. Daley, who grew up in Bridgeport, created the Mayor's Bicycle Advisory Council in 1991, and his Bike 2015 plan set out to halve bike injuries.<sup class="c" data-c="hist-1991 hist-2006 asks-daley-bridgeport"></sup> The 2017 Vision Zero plan promised zero traffic deaths by 2026; the city missed it.<sup class="c" data-c="hist-vz-goal"></sup> That plan, built on 2010–14 data, listed no 11th Ward street as a high-crash corridor; Halsted bike crashes rose after it was written.<sup class="c" data-c="hist-vz-hcc-local crashes-04"></sup></p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section class="band dark" id="act">
+  <div class="wrap">
+    <h2>Three things to do: show up Dec 10, take the survey, call the ward</h2>
+    <div class="act" id="actcards">
+      <div><div class="big">Thu Dec 10, 6:00–7:30 pm</div><h3>Come to the open house</h3><p>McGuane Park fieldhouse, 2901 S. Poplar Ave, 0.12 mi from Halsted.<sup class="c" data-c="basemap-mcguane-dist"></sup> <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=qc02cC0GUUGBRJfdxW5wJ-iZDikALy9FmI9hJIfwnD5UQ0FEUzdWNzJMMDVKRkhLSzBQNjNLNTNORC4u">RSVP on CDOT's form</a>.</p></div>
+      <div><div class="big">CDOT survey</div><h3>Say what you want built</h3><p>Ask for the curb on Halsted and block-by-block parking counts. <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=qc02cC0GUUGBRJfdxW5wJ-iZDikALy9FmI9hJIfwnD5UOVhNT08wOVc0U1lOUFhBRlBZNVRCU1cwOC4u">Take the survey</a> · <a href="https://www.chicago.gov/bridgeport2027">chicago.gov/bridgeport2027</a></p><p class="small mute" id="survey-deadline"></p></div>
+      <div id="ward-card"><div class="big">11th Ward office</div><h3>Tell Ald. Lee directly</h3><p id="ward-contact">Contact details load from the ward office record.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sources">
+  <div class="wrap">
+    <h2>Every number on this page links to its source</h2>
+    <p class="mute small">Labels: <span class="lbl V">VERIFIED</span> checked against data or a primary source · <span class="lbl P">PARTIAL</span> credible but secondary, or our own estimate · <span class="lbl U">UNVERIFIED</span>. Numbered notes match the superscripts above.</p>
+    <details id="srcdet"><summary>Numbered sources for this page</summary><div><ol id="srclist" class="small" style="padding-left:1.6em"></ol></div></details>
+    <details><summary>All research claims (filterable)</summary><div>
+      <div class="ctrls" style="margin-bottom:10px"><input type="search" id="cl-q" placeholder="Filter claims" aria-label="Filter claims"><select id="cl-l" aria-label="Label"><option value="">All labels</option><option>VERIFIED</option><option>PARTIAL</option><option>UNVERIFIED</option><option>CONTRADICTED</option></select><button class="btn sm" data-copy="claims">Copy CSV</button></div>
+      <div class="scroll"><table class="stack"><thead><tr><th>Claim</th><th>Label</th><th>Window</th><th>Source</th></tr></thead><tbody id="cl-body"></tbody></table></div>
+      <p class="readout" id="cl-n"></p>
+    </div></details>
+    <details><summary>About this page</summary><div class="small mute">Prepared by Bridgeport residents for the Connecting Bridgeport proposal, December 2026. Data: Chicago Data Portal (crashes, bike routes, Vision Zero fatalities, business licenses, street centerlines), Divvy trip data, U.S. Census ACS 2020–2024, MLB schedule data, CDOT project pages and news reports linked above. Ward figures use the 2023 ward map for every year. Crash data runs through Dec 3, 2026; 2026 is a partial year.<sup class="c" data-c="crashes-01"></sup> Map data has no tiles: every street is drawn from the city's centerline file.</div></details>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Built for the Dec 10, 2026 Connecting Bridgeport open house. Corrections welcome. Numbers are linked to their sources in the list above.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

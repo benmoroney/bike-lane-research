@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="ha-title ha-desc" font-family="Inter, system-ui, sans-serif">
+<title id="ha-title">Halsted Street as proposed: curb-protected bike lanes, parking one side</title>
+<desc id="ha-desc">Top-down slice of Halsted Street as proposed. From west to east: sidewalk, orange curb-protected bike lane, concrete curb, parked cars, southbound lane, northbound lane, concrete curb, orange curb-protected bike lane, sidewalk. A parked car door opens onto the concrete curb instead of the bike lane. The side that keeps parking is not decided. Illustrative, not to scale.</desc>
+<defs>
+<clipPath id="ha-strip"><rect x="16" y="34" width="768" height="180" rx="6"/></clipPath>
+<pattern id="ha-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="var(--hazard,#d62839)" opacity="0.35"/><line x1="0" y1="0" x2="0" y2="9" stroke="var(--hazard,#d62839)" stroke-width="4"/></pattern>
+</defs>
+<rect x="0" y="0" width="800" height="300" rx="12" fill="var(--sec-panel,#16191d)"/>
+<g clip-path="url(#ha-strip)">
+<rect x="16.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="16.0" y1="64" x2="106.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="109" x2="106.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="154" x2="106.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="199" x2="106.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<rect x="106.0" y="34" width="72.0" height="180" fill="var(--lane,#FF5F1F)"/>
+<rect x="178.0" y="34" width="44.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="185.0" y="24" width="30.0" height="200" rx="8" fill="var(--curb,#adb5bd)" stroke="var(--paint,#e9ecef)" stroke-width="1.5"/>
+<rect x="222.0" y="34" width="88.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="310.0" y="34" width="134.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="444.0" y="34" width="134.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="578.0" y="34" width="44.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="585.0" y="24" width="30.0" height="200" rx="8" fill="var(--curb,#adb5bd)" stroke="var(--paint,#e9ecef)" stroke-width="1.5"/>
+<rect x="622.0" y="34" width="72.0" height="180" fill="var(--lane,#FF5F1F)"/>
+<rect x="694.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="694.0" y1="64" x2="784.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="109" x2="784.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="154" x2="784.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="199" x2="784.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="106.0" y1="34" x2="106.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="694.0" y1="34" x2="694.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="441.0" y1="34" x2="441.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<line x1="447.0" y1="34" x2="447.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<line x1="310.0" y1="34" x2="310.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<g fill="none" stroke="var(--paint,#e9ecef)" stroke-width="2.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="131.0" cy="194.0" r="7"/><circle cx="153.0" cy="194.0" r="7"/><path d="M131.0 194.0 L139.0 183.0 L149.0 183.0 L153.0 194.0 M139.0 183.0 L143.0 194.0 L149.0 183.0 M137.0 179.0 L142.0 179.0"/></g>
+<g fill="none" stroke="var(--paint,#e9ecef)" stroke-width="2.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="647.0" cy="66.0" r="7"/><circle cx="669.0" cy="66.0" r="7"/><path d="M647.0 66.0 L655.0 55.0 L665.0 55.0 L669.0 66.0 M655.0 55.0 L659.0 66.0 L665.0 55.0 M653.0 51.0 L658.0 51.0"/></g>
+<path d="M349.0 44.0 L349.0 68.0 M341.0 60.0 L349.0 72.0 L357.0 60.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M539.0 206.0 L539.0 182.0 M531.0 190.0 L539.0 178.0 L547.0 190.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<g transform="rotate(0 264.0 50.0)"><rect x="234.0" y="-4.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="241.0" y="63.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="243.0" y="17.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 264.0 176.0)"><rect x="234.0" y="122.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="241.0" y="189.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="243.0" y="143.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<path d="M234.0 178.0 L234.0 138.0 A40 40 0 0 0 194.9 169.7 Z" fill="var(--green,#2fbf71)" opacity="0.6"/><line x1="234.0" y1="178.0" x2="194.9" y2="169.7" stroke="var(--sec-car,#ced4da)" stroke-width="5" stroke-linecap="round"/>
+<g><rect x="139.0" y="78.0" width="6" height="44" rx="3" fill="var(--asphalt,#2b2f36)"/><line x1="131.0" y1="113.0" x2="153.0" y2="113.0" stroke="var(--asphalt,#2b2f36)" stroke-width="3" stroke-linecap="round"/><path d="M133.0 98.0 L132.0 113.0 M151.0 98.0 L152.0 113.0" stroke="var(--paint,#e9ecef)" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="142.0" cy="97.0" rx="11" ry="6.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/><circle cx="142.0" cy="104.0" r="5.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/></g>
+<g transform="rotate(0 397.0 128.0)"><rect x="367.0" y="74.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="374.0" y="141.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="376.0" y="95.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 511.0 70.0)"><rect x="481.0" y="16.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="488.0" y="35.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="490.0" y="89.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g><rect x="655.0" y="128.0" width="6" height="44" rx="3" fill="var(--asphalt,#2b2f36)"/><line x1="647.0" y1="137.0" x2="669.0" y2="137.0" stroke="var(--asphalt,#2b2f36)" stroke-width="3" stroke-linecap="round"/><path d="M649.0 152.0 L648.0 137.0 M667.0 152.0 L668.0 137.0" stroke="var(--paint,#e9ecef)" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="658.0" cy="153.0" rx="11" ry="6.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/><circle cx="658.0" cy="146.0" r="5.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/></g>
+</g>
+<rect x="134.0" y="40.0" width="168.0" height="23" rx="11.5" fill="var(--green,#2fbf71)"/><text x="218.0" y="56.0" font-size="13" fill="var(--sec-on-green,#08150e)" text-anchor="middle" font-weight="600">Doors open onto curb</text>
+<rect x="597.0" y="186.0" width="168.0" height="23" rx="11.5" fill="var(--sec-pill,#343a40)"/><text x="681.0" y="202.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="600">No parking this side</text>
+<rect x="634.8" y="7" width="149.2" height="21" rx="4" fill="var(--lane,#FF5F1F)"/>
+<text x="709.4" y="22.5" font-size="13" fill="var(--sec-on-lane,#16191d)" text-anchor="middle" font-weight="700">AFTER (proposed)</text>
+<text x="624.8" y="22.5" font-size="14" fill="var(--sec-ink,#f1f3f5)" text-anchor="end" font-weight="600">Halsted St, 26th St to Pershing Rd</text>
+<text x="784.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="end">View from above</text>
+<text x="61.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="20.0" y1="220" x2="102.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="164.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Protected lane</text>
+<text x="164.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">+ concrete curb</text>
+<line x1="110.0" y1="220" x2="218.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="266.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parking</text>
+<text x="266.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">(side TBD)</text>
+<line x1="226.0" y1="220" x2="306.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="377.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Southbound</text>
+<text x="377.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="314.0" y1="220" x2="440.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="511.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Northbound</text>
+<text x="511.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="448.0" y1="220" x2="574.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="636.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Protected lane</text>
+<text x="636.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">+ concrete curb</text>
+<line x1="582.0" y1="220" x2="690.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="739.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="698.0" y1="220" x2="780.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="16.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="start">Illustrative: not to scale; CDOT has not published cross-sections.</text>
+</svg>

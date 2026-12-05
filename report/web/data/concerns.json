@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "accessed": "2026-12-04",
+  "built_by": "tools/web/asks.py",
+  "claims_files": [
+   "asks.json",
+   "basemap.json",
+   "census.json",
+   "corridors.json",
+   "crashes.json",
+   "curb.json",
+   "divvy.json",
+   "economics.json",
+   "history.json",
+   "network.json",
+   "operations.json",
+   "process.json",
+   "sections.json",
+   "sox.json",
+   "traffic.json",
+   "victims.json"
+  ],
+  "schema": {
+   "id": "slug",
+   "concern_fair": "<=20 words, resident's fair wording",
+   "verdict_label": "one of meta.verdict_labels",
+   "answer_headline": "<=10 words",
+   "answer": "<=3 sentences, each with a local fact",
+   "where_valid": "<=2 sentences",
+   "mitigation": "design/policy fix",
+   "claim_ids": "ids in report/web/claims/*.json",
+   "audience_tags": "resident|lee|advocate"
+  },
+  "verdict_labels": [
+   "True: real tradeoff",
+   "Partly true",
+   "Unproven",
+   "Mostly false",
+   "False as stated",
+   "Already in the plan",
+   "Not supported locally",
+   "Historically false"
+  ],
+  "note": "All parking counts are our own estimates (claims curb-*); CDOT has published none."
+ },
+ "items": [
+  {
+   "id": "parking",
+   "concern_fair": "Halsted and 35th lose a whole side of parking, and people without garages or shop customers feel it first.",
+   "verdict_label": "True: real tradeoff",
+   "answer_headline": "Our estimate: net loss of 79 to 339 spaces",
+   "answer": "CDOT has published no space counts; by our estimate one side of Halsted (26th-Pershing) holds 216-313 legal spaces and one side of 35th (Halsted-Ashland) holds 157-201. Back-in angled parking on Emerald could add 175-188 spaces at 45 degrees or about 294 at 60 degrees, so Halsted plus Emerald nets -138 to -28 or -19 to +78, but counting 35th the plan loses 185-339 or 79-220 spaces. CDOT's own counts found parking on 35th only 19% full on weekdays and 29% on weekends; no such figures exist for Halsted.",
+   "where_valid": "Parking is the real cost of this plan, and Emerald's new spaces are a block away from Halsted's front doors, which matters for people with limited mobility and for deliveries. Which side loses parking is still undecided.",
+   "mitigation": "Publish block-by-block counts before choosing a side; let Halsted businesses help choose; keep ADA, loading and 15-30 minute spaces on the parking side of every block; count Emerald's angled spaces in the published total.",
+   "claim_ids": [
+    "curb-no-cdot-counts",
+    "curb-halsted-one-side",
+    "curb-35th-one-side",
+    "curb-emerald-gain",
+    "curb-net-halsted-emerald",
+    "curb-net-full",
+    "proc-35-parking-occ",
+    "proxy-none",
+    "proc-parking-side"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "business",
+   "concern_fair": "Halsted shops depend on customers who drive in; less parking could cut their sales.",
+   "verdict_label": "Partly true",
+   "answer_headline": "Chicago study: bike-lane streets split 3-3 on sales tax",
+   "answer": "Halsted (2600-3899 S) and 35th (800-1599 W) hold 145 licensed business locations (105 on Halsted, 40 on 35th), and the two strips counted 149 in mid-2016, a peak of 171 in 2021, and 150 in mid-2026. CDOT's 2026 study found sales tax beat the control street on 3 of 6 corridors and trailed on 3, including the two with Halsted-style protected lanes: Milwaukee (+66% vs +111%) and Clybourn (-28% vs -10%). Milwaukee's private-sector jobs still rose 37% against 9% on its control, and CDOT says the study cannot separate cause from correlation.",
+   "where_valid": "Chicago's two closest examples trailed their controls on sales tax, and brokers told CDOT retail tenants want parking. Merchants also tend to overestimate driving customers: Berlin retailers guessed 22% drove, but 7% did.",
+   "mitigation": "Survey Halsted customers on how they arrive before choosing the side; loading zones and short-term spaces on each block; let businesses help pick the parking side (65 Halsted locations are on the east side, 38 on the west); set sales-tax and vacancy baselines now and publish 6- and 12-month results; phase construction to keep storefront access.",
+   "claim_ids": [
+    "biz-total",
+    "biz-trend",
+    "econ-cdot-sales-split",
+    "econ-cdot-protected-only2",
+    "econ-cdot-milwaukee-sales",
+    "econ-cdot-clybourn-sales",
+    "econ-cdot-milwaukee-jobs",
+    "econ-cdot-design",
+    "econ-cdot-tenants-parking",
+    "econ-merchant-berlin",
+    "biz-side"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "traffic",
+   "concern_fair": "Losing curb space and adding concrete could slow Halsted and 35th at rush hour and on Sox game days.",
+   "verdict_label": "Partly true",
+   "answer_headline": "Halsted (12,100 vehicles/day) keeps its travel lanes, as reported",
+   "answer": "As reported, Halsted (12,100 vehicles a day, per IDOT) loses parking on one side, not a travel lane, while one-way Union (about 2,000 a day) and Emerald (about 1,000) drop from two lanes to one. Halsted and 35th (13,100 a day) are both well under the 20,000-a-day level FHWA uses to screen streets for lane reductions. On Archer in Brighton Park, the city added back a southbound lane near Pershing in April 2026, so a design can be tuned after it opens.",
+   "where_valid": "35th may lose rush-hour lanes: state data show four through lanes there at rush hour, CDOT's 35th plan removes the rush-hour parking restrictions, and no lane counts are published. Studies elsewhere find travel-time effects usually small but sometimes real; a Portland State report found NE 16th Ave in Portland under 1 minute per mile slower.",
+   "mitigation": "Publish lane counts and cross-sections for Halsted and 35th; publish before/after traffic counts and travel times; keep left-turn bays at major intersections; retime signals; write a Sox game-day traffic and bike-valet plan.",
+   "claim_ids": [
+    "traffic-lane-removal",
+    "traffic-halsted-aadt-idot",
+    "traffic-side-streets-adt",
+    "traffic-emerald-union-lanes",
+    "traffic-35th-aadt-idot",
+    "traffic-fhwa-screen",
+    "asks-archer-sb-lane",
+    "traffic-35th-design-iris",
+    "asks-portland-traffic",
+    "sox-valet"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "emergency",
+   "concern_fair": "Concrete curbs could block fire trucks and ambulances, or leave drivers nowhere to pull over.",
+   "verdict_label": "Unproven",
+   "answer_headline": "Chicago Fire: no problems reported on Dearborn's protected lanes (2024)",
+   "answer": "The Chicago Fire Department said in 2024 that no problems with Dearborn's protected lanes had been brought to its attention, but we found no Chicago study of response times before and after protected lanes. Engine 29 (3509 S Lowe) sits about 343 m from Halsted, and the CPD 9th District station at 3120 S Halsted sits on the proposed lane. Ald. Lee has raised police access along Halsted, and CDOT has published no lane counts or clear widths for the new design.",
+   "where_valid": "Toronto's early check of one new bike-lane corridor found fire response about 30 seconds slower, a sample the city called very small. No Fire Department review of the Bridgeport design has been published.",
+   "mitigation": "Fire Department and CPD 9th District review of the drawings before construction; mountable curbs at intersections, hydrants and driveways (Austin, TX uses mountable-curb templates so fire trucks can cross separators); a documented clear width.",
+   "claim_ids": [
+    "ops-emerg-cfd-dearborn",
+    "ops-emerg-no-study",
+    "ops-emerg-near-fire",
+    "ops-emerg-police-9",
+    "ops-emerg-lee-police",
+    "traffic-lane-removal",
+    "ops-emerg-toronto",
+    "ops-emerg-austin"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "snow",
+   "concern_fair": "Plows can't get into curb-protected lanes, so they'll be full of snow and ice all winter.",
+   "verdict_label": "Partly true",
+   "answer_headline": "Chicago already plows about 70 miles of protected lanes",
+   "answer": "CDOT's In-House Construction unit plows Chicago's roughly 70 miles of protected lanes, while Streets & Sanitation plows paint-only lanes with the street. Clearing was uneven after the late-November 2025 storm, when snow lingered in Chicago's protected lanes for days. Halsted is already a 2-inch snow route, and residents have filed 49 uncleared-sidewalk complaints on Halsted (26th-Pershing) since 2020; sidewalk snow shoveled into the street is a known cause of re-blocked lanes.",
+   "where_valid": "We found no current published clearing-time standard; the 24-hour goal dates from 2018. Snow cleared from protected lanes must be hauled away, which CDOT says slows clearing during continuous snowfall.",
+   "mitigation": "A written CDOT and Streets & Sanitation clearing standard for Halsted and 35th; mini-plow routes assigned to Bridgeport; enforce the sidewalk-snow ordinance on the Halsted strip; publish 311 protected-lane snow requests each winter.",
+   "claim_ids": [
+    "ops-snow-who",
+    "ops-snow-uneven",
+    "curb-snow-route",
+    "ops-snow-sidewalk-halsted",
+    "ops-snow-standard",
+    "ops-snow-haul",
+    "ops-snow-ordinance"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "cost",
+   "concern_fair": "The city is broke and facing a deficit; this money should go to something else.",
+   "verdict_label": "Partly true",
+   "answer_headline": "No cost published; Halsted's serious crashes valued $4.5M/year",
+   "answer": "CDOT has published no cost for Connecting Bridgeport and says it depends on final scope and design. CDOT says it would be paid from city capital bonds set aside for traffic safety plus other local funds, which are separate from the operating budget that carries the deficit. At USDOT values, serious crashes on Halsted (26th-Pershing) in 2021-2025 cost about $4.5M a year, against the roughly $0.75-1.2M one-time cost we estimate for the Halsted lane.",
+   "where_valid": "Bonds are still debt, and the same 2025 bond package also covers firefighter back pay and police settlements. Chicago's main Complete Streets and Vision Zero capital category fell from $791M to $212M between plans, though the budget office counts $424-430M with grants and other sources.",
+   "mitigation": "Publish the cost estimate and funding mix (bonds, grants, TIF) before final design.",
+   "claim_ids": [
+    "proc-cost",
+    "proc-funding",
+    "ops-cost-separate-pot",
+    "ops-cost-halsted-ksi",
+    "ops-cost-compare",
+    "ops-cost-bond-1p8",
+    "ops-cost-cs-vz-cut",
+    "ops-cost-obm"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "winter-use",
+   "concern_fair": "Nobody rides in winter; the lanes sit empty about four months a year.",
+   "verdict_label": "False as stated",
+   "answer_headline": "Winter days still average 100-145 local Divvy trips",
+   "answer": "June-September carries 53% of Divvy trips in Bridgeport, Armour Square and Chinatown, so the other 8 months carry 47%. Every winter since 2022-23 averaged 100-145 area Divvy trips a day, about 23% of a summer day. Area trips rose 126% from 2019 to 2024, fell 17% in 2025, then rose 11.4% in Jan-Oct 2026 over the same months of 2025.",
+   "where_valid": "Riding does drop sharply in winter: a July or August day sees about 6 times a January day's area trips. Divvy counts only bike-share, and the 2025 dip is unexplained.",
+   "mitigation": "Install year-round bike counters on Halsted and 35th and publish seasonal counts; keep the lanes plowed so winter riders keep riding.",
+   "claim_ids": [
+    "divvy-jun-sep-share",
+    "divvy-winter-per-day",
+    "divvy-winter-summer-ratio",
+    "divvy-growth-2019-2024",
+    "divvy-dip-2025",
+    "divvy-ytd-latest",
+    "divvy-jul-aug-vs-jan"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "side-streets",
+   "concern_fair": "Put bikes on Emerald or quieter side streets and leave Halsted for cars and trucks.",
+   "verdict_label": "Already in the plan",
+   "answer_headline": "Plan already calms 3.0 miles of Union and Emerald",
+   "answer": "The proposal calms 3.0 miles of side streets on Union and Emerald alongside 2.7 miles of protected lanes on Halsted, 35th and 26th. Halsted is where the storefronts and the bike crashes are: 105 licensed business locations, and 70 bike crashes from 2018 through Dec 3, 2026. Halsted is protected south of Pershing and southbound north of 26th (the northbound lane under the viaduct was removed in 2021), so the 1.5 miles through Bridgeport is the paint-only gap.",
+   "where_valid": "Quiet streets do suit many riders, which is why Union's contraflow greenway and Emerald's calming are in the same plan. The busiest local Divvy trip runs along 31st St between Emerald and Shields, not along Halsted.",
+   "mitigation": "Build the network as one package: Halsted protected lanes plus the Union greenway, with Emerald's angled parking counted in the parking total.",
+   "claim_ids": [
+    "basemap-len-protected",
+    "biz-side",
+    "crashes-09",
+    "crashes-01",
+    "net-01",
+    "net-02",
+    "asks-viaduct-gap",
+    "divvy-top-route"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "process",
+   "concern_fair": "It's already decided, it was rushed out after one death, and the alderman isn't really listening.",
+   "verdict_label": "Partly true",
+   "answer_headline": "Plan is 'not final'; parking side still undecided",
+   "answer": "Ald. Lee says she commissioned CDOT's review after speeding complaints and in particular after Riley O'Neil was killed at 3234 S Halsted on June 5, 2026, and that the proposals are not final. The need predates June: the 11th Ward had 8,918 crashes, 160 people killed or seriously injured and 14 deaths in 2021-2025. CDOT says the Halsted parking side is not predetermined, and the Dec 10 meeting offers Spanish, Chinese and ASL interpretation.",
+   "where_valid": "The plan was posted Dec 1 and announced Dec 2, nine days before the only scheduled meeting, with no survey deadline or space counts, and the Greater Bridgeport and South Loop Chamber of Commerce opposes it as lacking community input. Streetsblog describes the final say as resting on informal aldermanic prerogative, not a public vote.",
+   "mitigation": "Publish the survey deadline and results by language; show what changed because of input; keep real choices open (parking side, loading, curb details); hold a second session in Chinatown.",
+   "claim_ids": [
+    "proc-lee-review",
+    "victims-05",
+    "crashes-03",
+    "proc-lee-notfinal",
+    "proc-parking-side",
+    "proc-meeting",
+    "proc-release",
+    "proc-survey",
+    "curb-no-cdot-counts",
+    "proc-chamber",
+    "asks-prerogative"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "cyclist-behavior",
+   "concern_fair": "Cyclists run lights and stop signs; why build special lanes for people who ignore the rules?",
+   "verdict_label": "Not supported locally",
+   "answer_headline": "Both ward cyclist deaths since 2018: drivers were cited",
+   "answer": "Both cyclists killed in the 11th Ward since 2018 died after driver violations: the driver who opened a door into Riley O'Neil on Halsted was cited, and the driver who killed Fengan Yan at 26th and Stewart in 2022 was cited for running the stop sign. About 1 in 5 Halsted bike crashes since 2018 (13 of 70) was a dooring. On foot, Guo Ning Li, 78, was struck in the 24th and Wentworth crosswalk in 2023 by a van driver cited for failing to exercise due care.",
+   "where_valid": "Some cyclists do break rules, and we found no citywide fault statistic that settles it either way.",
+   "mitigation": "Design that makes the legal move the easy one (door-zone buffer, clear intersections, signal timing), plus rules-of-the-road outreach in English, Chinese and Spanish when the lanes open.",
+   "claim_ids": [
+    "victims-02",
+    "victims-05",
+    "proc-oneil-cited",
+    "victims-06",
+    "crashes-05",
+    "victims-07"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "brighton-park",
+   "concern_fair": "Brighton Park tore out its new concrete bike lanes; Bridgeport would just waste money repeating that mistake.",
+   "verdict_label": "Mostly false",
+   "answer_headline": "Archer kept its lanes; 17 parking spaces were restored",
+   "answer": "Block Club and Streetsblog report that on Archer in Brighton Park, the city restored 17 parking spaces in April 2026 and removed a short barrier section near 38th St, but the protected lanes stayed. Block Club corrected its first Archer headline, which said the lanes were removed. Our check of Archer (Western-47th) shows crashes down 16% against the city trend, though the after-period is only Jan-Nov 2026 and overlaps the work.",
+   "where_valid": "The edits were real, and political pressure to remove Archer's lanes continues. Fixing design details after building costs time and goodwill.",
+   "mitigation": "Settle parking, loading and turn-lane details with residents before construction, using Archer's edits as the checklist.",
+   "claim_ids": [
+    "asks-archer-edits",
+    "asks-archer-sb-lane",
+    "corr_archer_western_47th_crashes"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "outsider",
+   "concern_fair": "Bike lanes are for newcomers and outsiders; Bridgeport has always been a driving neighborhood.",
+   "verdict_label": "Historically false",
+   "answer_headline": "Bridgeport's own Mayor Daley started Chicago's bike push in 1991",
+   "answer": "Richard M. Daley, who grew up in Bridgeport, created the Mayor's Bicycle Advisory Council in 1991, and his 2006 Bike 2015 Plan aimed to cut bike injuries in half. Today 20.3% of Bridgeport households have no car, and 22.1% of Bridgeport workers commute by transit, walking or bike. Area Divvy trips grew 126% from 2019 to 2024, against 53% citywide.",
+   "where_valid": "Most 11th Ward households (77.1%) own a car, and Bridgeport's bike-to-work share (1.9%) is not statistically different from the city's 1.4%. Some residents link bike lanes to development pressure, and that worry deserves a direct answer.",
+   "mitigation": "Use local messengers (parish, park, business and Chinatown leaders) and lead with safety for existing residents, including seniors and children.",
+   "claim_ids": [
+    "asks-daley-bridgeport",
+    "hist-1991",
+    "hist-2006",
+    "census-nocar-bridgeport",
+    "census-wbt-bridgeport",
+    "divvy-growth-vs-city",
+    "census-carowners-ward11",
+    "census-bike-vs-city"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  },
+  {
+   "id": "evidence",
+   "concern_fair": "The safety numbers are cherry-picked; protected lanes haven't clearly cut crashes anywhere in Chicago.",
+   "verdict_label": "Partly true",
+   "answer_headline": "10 Chicago corridors: crashes -3% vs city, not significant",
+   "answer": "Across 10 Chicago protected-lane corridors built 2019-2024, total crashes tracked the citywide trend (net -3%, 95% CI -8% to +2%), and Dearborn rose 23% against the city. Milwaukee Ave (Western-California, net -10%) and Halsted from Pershing to 59th (net -8%) improved, though neither result rules out no effect. The local need is clear: Halsted bike crashes went from 2-7 a year (2018-22) to 10-14 a year (2023 through Dec 3, 2026), and all 6 serious or fatal ones came in 2023 or later.",
+   "where_valid": "FHWA dropped bike lanes and road diets from its Proven Safety Countermeasures list by July 2026, though it published no new safety evidence. CDOT's figure of a 47% drop in deaths and serious injuries on new protected-lane streets has no published method.",
+   "mitigation": "A before/after evaluation with bike counts, traffic counts, speeds and crashes published at 12 and 24 months; no promise of a Halsted-specific percentage.",
+   "claim_ids": [
+    "corr_pooled_crashes",
+    "corr_dearborn_kinzie_north_crashes",
+    "corr_milwaukee_western_california_crashes",
+    "corr_halsted_pershing_59th_crashes",
+    "crashes-04",
+    "crashes-07",
+    "crashes-01",
+    "ext_fhwa_psc_removed_list_now",
+    "proc-47pct",
+    "crashes-15"
+   ],
+   "audience_tags": [
+    "resident",
+    "lee",
+    "advocate"
+   ]
+  }
+ ]
+}

@@ -21,7 +21,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "install 2020 (Block Club Chicago 2020-10-05; Sun-Times 2020-09-14; first appears in Bike Routes snapshot as of Jan 2021); flags: none"
+"note": "install 2020 (Block Club Chicago 2020-10-05; Sun-Times 2020-09-14; first appears in Bike Routes snapshot as of Jan 2021); flags: few_ksi"
 },
 {
 "id": "corr_milwaukee_western_california_ksi",
@@ -34,11 +34,8 @@
 9
 ],
 "city_pct": -11.8,
-"net_pct": -49,
-"net_ci95": [
--80,
-28
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Milwaukee Ave, Western to California (Logan Square)",
@@ -72,48 +69,45 @@
 },
 {
 "id": "corr_milwaukee_california_logan_crashes",
-"claim": "Milwaukee Ave, California to Logan Blvd: crashes 101/yr -> 134/yr (+33%) vs city -0.2% (net +33%, 95% CI +8 to +63%)",
+"claim": "Milwaukee Ave, California to Logan Blvd: crashes 94/yr -> 110/yr (+17%) vs city +1.0% (net +15%, 95% CI -3 to +38%)",
 "value": {
-"before": 101.0,
-"after": 134.0,
-"pct": 32.7,
-"city_pct": -0.2,
-"diff_vs_city_pp": 32.9,
-"net_pct": 32.9,
+"before": 94.3,
+"after": 110.0,
+"pct": 16.6,
+"city_pct": 1.0,
+"diff_vs_city_pp": 15.6,
+"net_pct": 15.4,
 "net_ci95": [
-8,
-63
+-3,
+38
 ]
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Milwaukee Ave, California to Logan Blvd",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
-"label": "PARTIAL",
-"note": "install 2024 (CDOT project page 'Milwaukee Avenue - California to Logan' (installed 2024)); flags: few_ksi, short_window"
+"label": "VERIFIED",
+"note": "install 2024 (CDOT project page 'Milwaukee Avenue - California to Logan' (installed 2024)); flags: few_ksi, jan_nov_months"
 },
 {
 "id": "corr_milwaukee_california_logan_ksi",
-"claim": "Milwaukee Ave, California to Logan Blvd: KSI crashes 2.0/yr -> 3.0/yr (counts 6 -> 3); city KSI -25%",
+"claim": "Milwaukee Ave, California to Logan Blvd: KSI crashes 2.0/yr -> 2.0/yr (counts 6 -> 4); city KSI -24%",
 "value": {
 "before": 2.0,
-"after": 3.0,
+"after": 2.0,
 "n": [
 6,
-3
+4
 ],
-"city_pct": -25.3,
-"net_pct": 116,
-"net_ci95": [
--41,
-693
-]
+"city_pct": -24.4,
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Milwaukee Ave, California to Logan Blvd",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -122,19 +116,19 @@
 },
 {
 "id": "corr_milwaukee_california_logan_bikeped",
-"claim": "Milwaukee Ave, California to Logan Blvd: bike/ped crashes 12.3/yr -> 18.0/yr; city bike/ped +28%",
+"claim": "Milwaukee Ave, California to Logan Blvd: bike/ped crashes 11.7/yr -> 17.5/yr; city bike/ped +36%",
 "value": {
-"before": 12.3,
-"after": 18.0,
+"before": 11.7,
+"after": 17.5,
 "n": [
-37,
-18
+35,
+35
 ],
-"city_pct": 27.7
+"city_pct": 35.6
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Milwaukee Ave, California to Logan Blvd",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -163,7 +157,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2020 (Bike Routes snapshots: absent as of Feb 2020, protected as of Jan 2021 (install date inferred, not announced)); flags: install_year_inferred"
+"note": "install 2020 (Bike Routes snapshots: absent as of Feb 2020, protected as of Jan 2021 (install date inferred, not announced)); flags: few_ksi, install_year_inferred"
 },
 {
 "id": "corr_milwaukee_addison_irving_ksi",
@@ -176,11 +170,8 @@
 10
 ],
 "city_pct": -11.8,
-"net_pct": -13,
-"net_ci95": [
--69,
-143
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Milwaukee Ave, Addison to Irving Park",
@@ -234,7 +225,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2020 (Bike Routes snapshots: absent Nov 2018, 77% protected Feb 2020, 100% Jan 2021 (installed 2019-20; 2019 dropped from before)); flags: few_ksi, short_window, install_year_inferred"
+"note": "install 2020 (Bike Routes snapshots: absent Nov 2018, 77% protected Feb 2020, 100% Jan 2021 (installed 2019-20; 2019 dropped from before)); flags: few_ksi, few_bikeped, control_fit_poor, short_window, install_year_inferred"
 },
 {
 "id": "corr_harrison_ashland_halsted_ksi",
@@ -247,11 +238,8 @@
 6
 ],
 "city_pct": -14.6,
-"net_pct": -56,
-"net_ci95": [
--88,
-60
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Harrison St, Ashland to Halsted",
@@ -305,7 +293,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2020 (Bike Routes snapshots: absent Feb 2020, protected Jan 2021 (install date inferred)); flags: install_year_inferred"
+"note": "install 2020 (Bike Routes snapshots: absent Feb 2020, protected Jan 2021 (install date inferred)); flags: few_ksi, few_bikeped, install_year_inferred"
 },
 {
 "id": "corr_loomis_blvd_71_76_ksi",
@@ -318,11 +306,8 @@
 10
 ],
 "city_pct": -11.8,
-"net_pct": 218,
-"net_ci95": [
--43,
-1657
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Loomis Blvd, 71st to 76th",
@@ -376,7 +361,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2019 (Bike Routes snapshots: absent Nov 2018, protected Feb 2020 (installed 2019, inferred)); flags: short_window, install_year_inferred"
+"note": "install 2019 (Bike Routes snapshots: absent Nov 2018, protected Feb 2020 (installed 2019, inferred)); flags: few_ksi, few_bikeped, short_window, install_year_inferred"
 },
 {
 "id": "corr_31st_mlk_lakefront_ksi",
@@ -389,11 +374,8 @@
 10
 ],
 "city_pct": -14.6,
-"net_pct": -55,
-"net_ci95": [
--84,
-25
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "31st St, King Dr to lakefront (Moe Dr / 31st Dr)",
@@ -447,7 +429,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "install 2021 (Block Club Chicago 2021-12-23; protected in Bike Routes snapshot as of Nov 2021, not Jan 2021); flags: none"
+"note": "install 2021 (Block Club Chicago 2021-12-23; protected in Bike Routes snapshot as of Nov 2021, not Jan 2021); flags: few_ksi"
 },
 {
 "id": "corr_clark_edgewater_devon_posts_ksi",
@@ -460,11 +442,8 @@
 11
 ],
 "city_pct": -14.8,
-"net_pct": 350,
-"net_ci95": [
--18,
-2368
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Clark St, Edgewater to Devon (2021 posts)",
@@ -518,7 +497,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2023 (CDOT 'Clark Street Bike Lane Upgrades' page; before window already had posts (mixed baseline)); flags: few_ksi, short_window, mixed_baseline"
+"note": "install 2023 (CDOT 'Clark Street Bike Lane Upgrades' page; before window already had posts (mixed baseline)); flags: few_ksi, few_bikeped, short_window, mixed_baseline"
 },
 {
 "id": "corr_clark_edgewater_devon_curb_ksi",
@@ -531,11 +510,8 @@
 7
 ],
 "city_pct": -20.9,
-"net_pct": 216,
-"net_ci95": [
--45,
-1724
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Clark St, Edgewater to Devon (2023 curb upgrade vs posts era)",
@@ -589,7 +565,7 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2023 (Streetsblog Chicago 2023-09-21 (concrete islands being installed); 2024-03-13 (in service)); flags: downtown_control_fit"
+"note": "install 2023 (Streetsblog Chicago 2023-09-21 (concrete islands being installed); 2024-03-13 (in service)); flags: few_ksi, control_fit_poor"
 },
 {
 "id": "corr_dearborn_kinzie_north_ksi",
@@ -602,11 +578,8 @@
 4
 ],
 "city_pct": -22.3,
-"net_pct": -24,
-"net_ci95": [
--75,
-125
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Dearborn St, Kinzie to Delaware (northbound extension)",
@@ -640,48 +613,45 @@
 },
 {
 "id": "corr_grand_chicago_damen_crashes",
-"claim": "Grand Ave, Chicago Ave to Damen: crashes 99/yr -> 87/yr (-12%) vs city -0.2% (net -12%, 95% CI -31 to +12%)",
+"claim": "Grand Ave, Chicago Ave to Damen: crashes 93/yr -> 80/yr (-14%) vs city +1.0% (net -15%, 95% CI -30 to +4%)",
 "value": {
-"before": 99.0,
-"after": 87.0,
-"pct": -12.1,
-"city_pct": -0.2,
-"diff_vs_city_pp": -11.9,
-"net_pct": -12.0,
+"before": 92.7,
+"after": 80.0,
+"pct": -13.7,
+"city_pct": 1.0,
+"diff_vs_city_pp": -14.7,
+"net_pct": -14.6,
 "net_ci95": [
--31,
-12
+-30,
+4
 ]
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
-"label": "PARTIAL",
-"note": "install 2024 (CDOT project page 'Grand Ave: Chicago to Ogden' (built summer 2024)); flags: few_ksi, short_window"
+"label": "VERIFIED",
+"note": "install 2024 (CDOT project page 'Grand Ave: Chicago to Ogden' (built summer 2024)); flags: few_ksi, few_bikeped, jan_nov_months"
 },
 {
 "id": "corr_grand_chicago_damen_ksi",
-"claim": "Grand Ave, Chicago Ave to Damen: KSI crashes 2.0/yr -> 2.0/yr (counts 6 -> 2); city KSI -25%",
+"claim": "Grand Ave, Chicago Ave to Damen: KSI crashes 2.0/yr -> 2.0/yr (counts 6 -> 4); city KSI -24%",
 "value": {
 "before": 2.0,
 "after": 2.0,
 "n": [
 6,
-2
+4
 ],
-"city_pct": -25.3,
-"net_pct": 54,
-"net_ci95": [
--64,
-564
-]
+"city_pct": -24.4,
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -690,19 +660,19 @@
 },
 {
 "id": "corr_grand_chicago_damen_bikeped",
-"claim": "Grand Ave, Chicago Ave to Damen: bike/ped crashes 3.0/yr -> 6.0/yr; city bike/ped +28%",
+"claim": "Grand Ave, Chicago Ave to Damen: bike/ped crashes 3.0/yr -> 5.5/yr; city bike/ped +36%",
 "value": {
 "before": 3.0,
-"after": 6.0,
+"after": 5.5,
 "n": [
 9,
-6
+11
 ],
-"city_pct": 27.7
+"city_pct": 35.6
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -711,48 +681,45 @@
 },
 {
 "id": "corr_halsted_pershing_59th_crashes",
-"claim": "Halsted St, Pershing to 59th (New City/Englewood): crashes 256/yr -> 255/yr (-0%) vs city -0.2% (net -0%, 95% CI -13 to +15%)",
+"claim": "Halsted St, Pershing to 59th (New City/Englewood): crashes 237/yr -> 220/yr (-7%) vs city +1.0% (net -8%, 95% CI -19 to +3%)",
 "value": {
-"before": 255.7,
-"after": 255.0,
-"pct": -0.3,
-"city_pct": -0.2,
-"diff_vs_city_pp": -0.1,
-"net_pct": -0.1,
+"before": 237.0,
+"after": 219.5,
+"pct": -7.4,
+"city_pct": 1.0,
+"diff_vs_city_pp": -8.4,
+"net_pct": -8.3,
 "net_ci95": [
--13,
-15
+-19,
+3
 ]
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Halsted St, Pershing to 59th (New City/Englewood)",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
-"label": "PARTIAL",
-"note": "install 2024 (CDOT Complete Streets 2024 Highlights; Streetsblog Chicago 2025-01-03); flags: short_window"
+"label": "VERIFIED",
+"note": "install 2024 (CDOT Complete Streets 2024 Highlights; Streetsblog Chicago 2025-01-03); flags: few_ksi, jan_nov_months"
 },
 {
 "id": "corr_halsted_pershing_59th_ksi",
-"claim": "Halsted St, Pershing to 59th (New City/Englewood): KSI crashes 4.7/yr -> 1.0/yr (counts 14 -> 1); city KSI -25%",
+"claim": "Halsted St, Pershing to 59th (New City/Englewood): KSI crashes 3.7/yr -> 1.0/yr (counts 11 -> 2); city KSI -24%",
 "value": {
-"before": 4.7,
+"before": 3.7,
 "after": 1.0,
 "n": [
-14,
-1
+11,
+2
 ],
-"city_pct": -25.3,
-"net_pct": -58,
-"net_ci95": [
--92,
-123
-]
+"city_pct": -24.4,
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Halsted St, Pershing to 59th (New City/Englewood)",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -761,19 +728,19 @@
 },
 {
 "id": "corr_halsted_pershing_59th_bikeped",
-"claim": "Halsted St, Pershing to 59th (New City/Englewood): bike/ped crashes 8.0/yr -> 10.0/yr; city bike/ped +28%",
+"claim": "Halsted St, Pershing to 59th (New City/Englewood): bike/ped crashes 7.7/yr -> 14.0/yr; city bike/ped +36%",
 "value": {
-"before": 8.0,
-"after": 10.0,
+"before": 7.7,
+"after": 14.0,
 "n": [
-24,
-10
+23,
+28
 ],
-"city_pct": 27.7
+"city_pct": 35.6
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Halsted St, Pershing to 59th (New City/Englewood)",
-"window": "before 2021,2022,2023 vs after 2025",
+"window": "before 2021,2022,2023 (Jan-Nov each yr) vs after 2025,2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -782,7 +749,7 @@
 },
 {
 "id": "corr_archer_western_47th_crashes",
-"claim": "Archer Ave, Western to 47th St (Brighton Park): crashes 345/Jan-Nov -> 292/Jan-Nov (-15%) vs city +1.0% (net -16%, 95% CI -27 to -5%)",
+"claim": "Archer Ave, Western to 47th St (Brighton Park): crashes 345/yr -> 292/yr (-15%) vs city +1.0% (net -16%, 95% CI -27 to -5%)",
 "value": {
 "before": 345.3,
 "after": 292.0,
@@ -797,16 +764,16 @@
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Archer Ave, Western to 47th St (Brighton Park)",
-"window": "before 2022,2023,2024 (Jan-Nov) vs after 2026 (Jan-Nov)",
+"window": "before 2022,2023,2024 (Jan-Nov each yr) vs after 2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "install 2025 (CDOT Complete Streets 2025 Highlights (Archer, 47th to Western: construction underway, completion expected 2026); Block Club Chicago 2026-04-30 (new barriers in place, partly modified Apr 2026)); flags: short_window, partial_year_2026_jan_nov, construction_overlap"
+"note": "install 2025 (CDOT Complete Streets 2025 Highlights (Archer, 47th to Western: construction underway, completion expected 2026); Block Club Chicago 2026-04-30 (new barriers in place, partly modified Apr 2026)); flags: few_ksi, short_window, jan_nov_months, construction_overlap"
 },
 {
 "id": "corr_archer_western_47th_ksi",
-"claim": "Archer Ave, Western to 47th St (Brighton Park): KSI crashes 8.3/Jan-Nov -> 1.0/Jan-Nov (counts 25 -> 1); city KSI -19%",
+"claim": "Archer Ave, Western to 47th St (Brighton Park): KSI crashes 8.3/yr -> 1.0/yr (counts 25 -> 1); city KSI -19%",
 "value": {
 "before": 8.3,
 "after": 1.0,
@@ -815,15 +782,12 @@
 1
 ],
 "city_pct": -18.7,
-"net_pct": -78,
-"net_ci95": [
--96,
-13
-]
+"net_pct": null,
+"net_ci95": null
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Archer Ave, Western to 47th St (Brighton Park)",
-"window": "before 2022,2023,2024 (Jan-Nov) vs after 2026 (Jan-Nov)",
+"window": "before 2022,2023,2024 (Jan-Nov each yr) vs after 2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -832,7 +796,7 @@
 },
 {
 "id": "corr_archer_western_47th_bikeped",
-"claim": "Archer Ave, Western to 47th St (Brighton Park): bike/ped crashes 15.7/Jan-Nov -> 15.0/Jan-Nov; city bike/ped +23%",
+"claim": "Archer Ave, Western to 47th St (Brighton Park): bike/ped crashes 15.7/yr -> 15.0/yr; city bike/ped +23%",
 "value": {
 "before": 15.7,
 "after": 15.0,
@@ -844,7 +808,7 @@
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Archer Ave, Western to 47th St (Brighton Park)",
-"window": "before 2022,2023,2024 (Jan-Nov) vs after 2026 (Jan-Nov)",
+"window": "before 2022,2023,2024 (Jan-Nov each yr) vs after 2026 (Jan-Nov each yr)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
@@ -853,77 +817,129 @@
 },
 {
 "id": "corr_pooled_crashes",
-"claim": "Across 11 Chicago protected-lane corridors (2019-2025 installs), total crashes tracked the citywide trend (net -2%; +2% without Archer)",
+"claim": "Across 10 Chicago protected-lane corridors installed 2019-2024, total crashes tracked the citywide trend: net -3% (95% CI -8 to +2%); with Archer -4%",
 "value": {
-"definition": "sum over distinct corridors (Clark upgrade row excluded) of annual after-window averages vs before averages scaled by each corridor's citywide change; KSI uses citywide KSI change",
+"definition": "distinct corridors (Clark upgrade row excluded): observed after-window crash counts vs expected = before count x window-length ratio x citywide change over the same windows (KSI uses citywide KSI change); approx Poisson 95% CI. Lead with excluding_archer (Archer's after window overlaps construction).",
 "all": {
 "corridors": 11,
-"crashes_obs_after": 1539.0,
-"crashes_expected": 1567.9,
-"crashes_net_pct": -1.8,
-"ksi_obs_after": 20.8,
-"ksi_expected": 29.6,
-"ksi_net_pct": -29.6
+"crashes": {
+"observed": 4190,
+"expected": 4374.2,
+"net_pct": -4.2,
+"ci95": [
+-9.1,
+1.0
+]
+},
+"ksi": {
+"observed": 71,
+"expected": 90.8,
+"net_pct": -21.8,
+"ci95": [
+-47.6,
+16.7
+]
+}
 },
 "excluding_archer": {
 "corridors": 10,
-"crashes_obs_after": 1247.0,
-"crashes_expected": 1219.1,
-"crashes_net_pct": 2.3,
-"ksi_obs_after": 19.8,
-"ksi_expected": 22.8,
-"ksi_net_pct": -13.2
+"crashes": {
+"observed": 3898,
+"expected": 4025.2,
+"net_pct": -3.2,
+"ci95": [
+-8.5,
+2.5
+]
+},
+"ksi": {
+"observed": 70,
+"expected": 84.0,
+"net_pct": -16.7,
+"ci95": [
+-45.3,
+27.0
+]
+}
 }
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
-"geography": "11 Chicago corridors",
+"geography": "10 Chicago corridors",
 "window": "per-corridor windows (see corridors.json)",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "pooled observed vs city-trend-expected annual averages; corridors chosen for high crashes (regression to the mean)"
+"note": "observed vs city-trend-expected counts; corridors chosen for high crashes (regression to the mean)"
 },
 {
 "id": "corr_pooled_ksi",
-"claim": "Across the same corridors, KSI crashes ran 30% below the city-trend expectation (13% without Archer): 20.8/yr observed vs 29.6/yr expected",
+"claim": "Across the same 10 corridors, KSI crashes were 70 observed vs 84 expected from the city trend (net -17%, 95% CI -45 to +27%); with Archer -22% (95% CI -48 to +17%)",
 "value": {
-"definition": "sum over distinct corridors (Clark upgrade row excluded) of annual after-window averages vs before averages scaled by each corridor's citywide change; KSI uses citywide KSI change",
+"definition": "distinct corridors (Clark upgrade row excluded): observed after-window crash counts vs expected = before count x window-length ratio x citywide change over the same windows (KSI uses citywide KSI change); approx Poisson 95% CI. Lead with excluding_archer (Archer's after window overlaps construction).",
 "all": {
 "corridors": 11,
-"crashes_obs_after": 1539.0,
-"crashes_expected": 1567.9,
-"crashes_net_pct": -1.8,
-"ksi_obs_after": 20.8,
-"ksi_expected": 29.6,
-"ksi_net_pct": -29.6
+"crashes": {
+"observed": 4190,
+"expected": 4374.2,
+"net_pct": -4.2,
+"ci95": [
+-9.1,
+1.0
+]
+},
+"ksi": {
+"observed": 71,
+"expected": 90.8,
+"net_pct": -21.8,
+"ci95": [
+-47.6,
+16.7
+]
+}
 },
 "excluding_archer": {
 "corridors": 10,
-"crashes_obs_after": 1247.0,
-"crashes_expected": 1219.1,
-"crashes_net_pct": 2.3,
-"ksi_obs_after": 19.8,
-"ksi_expected": 22.8,
-"ksi_net_pct": -13.2
+"crashes": {
+"observed": 3898,
+"expected": 4025.2,
+"net_pct": -3.2,
+"ci95": [
+-8.5,
+2.5
+]
+},
+"ksi": {
+"observed": 70,
+"expected": 84.0,
+"net_pct": -16.7,
+"ci95": [
+-45.3,
+27.0
+]
+}
 }
 },
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
-"geography": "11 Chicago corridors",
+"geography": "10 Chicago corridors",
 "window": "per-corridor windows",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "small counts; after windows of 1 yr for 2024-25 installs; Archer after window overlaps construction"
+"note": "if the CI spans 0 the change is not distinguishable from the city trend; Archer's after window overlaps construction"
 },
 {
 "id": "corr_clark_window_dependence",
-"claim": "Clark St (Edgewater-Devon) crashes did not fall: net +7% vs city for 2018-19 -> 2022-25 and +7% for 2022 -> 2024-25 (posts -> curb)",
-"value": [
-6.6,
-6.7
-],
+"claim": "Clark St (Edgewater-Devon) crashes did not fall relative to the city: net +7% for 2018,2019 -> 2022,2023,2024,2025 and +7% for 2022 -> 2024,2025 (posts -> curb); KSI crashes 1 -> 11",
+"value": {
+"posts": 6.6,
+"curb": 6.7,
+"ksi_n": [
+1,
+11
+]
+},
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Clark St, Edgewater to Devon",
 "window": "two windows",
@@ -931,28 +947,50 @@
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "honest counterexample; KSI went 1 -> 11 crashes over the posts-era comparison"
+"note": "honest counterexample; earlier '+21%' figure (research/complete-streets) used a different, hand-drawn buffer and is superseded"
 },
 {
 "id": "corr_grand_vs_cdot",
-"claim": "Our buffer check of Grand Ave (Chicago-Damen) finds KSI crashes 2.0/yr before (2021-23) and 2 in 2025, not CDOT's 'zero since installation'; 3 more KSI crashes Jan-Nov 2026",
-"value": {
-"ksi_before_avg": 2.0,
-"ksi_2025": 2,
-"ksi_2026_jan_nov": 3
+"claim": "Grand Ave (Chicago-Damen): our buffer finds 5 KSI crashes from Oct 2024 to Nov 2026, 3 of them mid-corridor (0 before and 3 after CDOT's 2025-11-11 cutoff); CDOT's 'zero severe crashes' held only to its cutoff",
+"value": [
+{
+"date": "2025-11-07",
+"type": "PEDALCYCLIST",
+"end_junction": true
 },
+{
+"date": "2025-12-07",
+"type": "REAR END",
+"end_junction": false
+},
+{
+"date": "2026-02-03",
+"type": "TURNING",
+"end_junction": true
+},
+{
+"date": "2026-09-22",
+"type": "PEDESTRIAN",
+"end_junction": false
+},
+{
+"date": "2026-10-30",
+"type": "TURNING",
+"end_junction": false
+}
+],
 "definition": "CPD crash reports within 50 m of the protected-lane centerline (incl. cross-street intersections); annual averages; citywide control over identical windows; net = (corridor ratio / city ratio) - 1",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "2021-23, 2025, 2026 Jan-Nov",
+"window": "2024-10-01 to 2026-11-30",
 "source": "Chicago Data Portal, Traffic Crashes - Crashes (85ca-t3if); our analysis",
 "url": "https://data.cityofchicago.org/d/85ca-t3if",
 "accessed": "2026-12-04",
 "label": "PARTIAL",
-"note": "CDOT's figure ends 2025-11-11 and may exclude end intersections; one 2025 KSI crash is at the west-end junction (2025-11-07)"
+"note": "KSI before-window avg 2.0 per Jan-Nov (CDOT says 4/yr; definitions differ). Mid-corridor dates after cutoff: 2025-12-07, 2026-09-22, 2026-10-30"
 },
 {
 "id": "corr_scatter_skipped",
-"claim": "No speed-limit / lane-width scatter: Chicago publishes no street speed-limit or lane-width layer, crash-report speed limit is 30 mph on every corridor, and crash lane counts stop in 2019",
+"claim": "No speed-limit / lane-width scatter: Chicago publishes no street speed-limit or lane-width layer, crash-report modal speed limit is 30 mph on all 12 evaluated corridors, and crash lane counts stop in 2019",
 "value": [
 {
 "id": "milwaukee_western_california",
@@ -1106,7 +1144,7 @@
 },
 "median_lane_cnt_2018_19": 2,
 "lane_cnt_n": 149,
-"ksi_per_km_yr_before": 1.16
+"ksi_per_km_yr_before": 0.91
 },
 {
 "id": "archer_western_47th",
@@ -1134,7 +1172,7 @@
 },
 {
 "id": "corr_excluded_bridgeport_lanes",
-"claim": "Bridgeport-area lanes on Halsted (26th-Lumber), Loomis (Eleanor-Cermak), 31st (Wells-King) and 18th (Canal-Clark) were protected before Nov 2018, so CPD data has no 'before' period for them",
+"claim": "Bridgeport-area lanes on Halsted (26th-Lumber), Loomis (Eleanor-Cermak), 31st (LaSalle-King) and 18th (Canal-Clark) were protected before Nov 2018, so CPD data has no 'before' period for them",
 "value": null,
 "definition": "segment protected in snapshot if >=50% of its length lies within 25 m of a protected row",
 "geography": "",
@@ -1151,7 +1189,7 @@
 "value": -34,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1164,7 +1202,7 @@
 "value": -60,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1177,7 +1215,7 @@
 "value": -32,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1190,7 +1228,7 @@
 "value": -32,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1203,7 +1241,7 @@
 "value": 50,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1216,7 +1254,7 @@
 "value": -35,
 "definition": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi); 3 yrs before vs after where possible; risk = cyclist injuries per estimated cyclist volume per mile",
 "geography": "100+ NYC bike-lane projects installed 2009-2018: 35 protected (31 mi), 50 conventional (46 mi), 16 shared (18 mi)",
-"window": "",
+"window": "projects installed 2009-2018; 3 yrs before/after",
 "source": "NYC DOT, Safe Streets for Cycling (Oct 2021)",
 "url": "https://www.nyc.gov/html/dot/downloads/pdf/safe-streets-for-cycling.pdf",
 "accessed": "2026-12-04",
@@ -1229,7 +1267,7 @@
 "value": -44,
 "definition": "12 large US cities with high bike mode share, 13 years of data, over 17,000 fatalities and 77,000 severe injuries",
 "geography": "12 large US cities with high bike mode share, 13 years of data, over 17,000 fatalities and 77,000 severe injuries",
-"window": "",
+"window": "13 years of data (years not stated in summaries)",
 "source": "Marshall & Ferenchak (2019), 'Why cities with high bicycling rates are safer for all road users', Journal of Transport & Health, doi:10.1016/j.jth.2019.03.004",
 "url": "https://civil.unm.edu/news/2019/10/ferenchak-researches-cities-with-high-bicycling-rates.html",
 "accessed": "2026-12-04",
@@ -1242,7 +1280,7 @@
 "value": null,
 "definition": "12 large US cities with high bike mode share, 13 years of data, over 17,000 fatalities and 77,000 severe injuries",
 "geography": "12 large US cities with high bike mode share, 13 years of data, over 17,000 fatalities and 77,000 severe injuries",
-"window": "",
+"window": "13 years of data (years not stated in summaries)",
 "source": "Marshall & Ferenchak (2019), 'Why cities with high bicycling rates are safer for all road users', Journal of Transport & Health, doi:10.1016/j.jth.2019.03.004",
 "url": "https://www.sciencedaily.com/releases/2019/05/190529113036.htm",
 "accessed": "2026-12-04",
@@ -1255,7 +1293,7 @@
 "value": -30,
 "definition": "FHWA's 2021 countermeasure booklet",
 "geography": "FHWA's 2021 countermeasure booklet",
-"window": "",
+"window": "FHWA 2021 booklet; quoted 2026-07-16",
 "source": "FHWA Proven Safety Countermeasures (2021 expansion), as quoted by NPR 2026-07-16",
 "url": "https://www.npr.org/2026/07/16/nx-s1-5893672/dot-bike-lanes-speed-cameras-safety-measures",
 "accessed": "2026-12-04",
@@ -1268,7 +1306,7 @@
 "value": -49,
 "definition": "FHWA's 2021 countermeasure booklet",
 "geography": "FHWA's 2021 countermeasure booklet",
-"window": "",
+"window": "FHWA 2021 booklet; quoted 2026-07-16",
 "source": "FHWA Proven Safety Countermeasures (2021 expansion), as quoted by NPR 2026-07-16",
 "url": "https://www.npr.org/2026/07/16/nx-s1-5893672/dot-bike-lanes-speed-cameras-safety-measures",
 "accessed": "2026-12-04",
@@ -1281,7 +1319,7 @@
 "value": 28,
 "definition": "Federal guidance status",
 "geography": "Federal guidance status",
-"window": "",
+"window": "2021 list vs page read 2026-12-04",
 "source": "NPR, 2026-07-16; FHWA PSC index page read 2026-12-04",
 "url": "https://highways.dot.gov/safety/proven-safety-countermeasures",
 "accessed": "2026-12-04",
@@ -1294,7 +1332,7 @@
 "value": 23,
 "definition": "Federal guidance status",
 "geography": "Federal guidance status",
-"window": "",
+"window": "2021 list vs page read 2026-12-04",
 "source": "NPR, 2026-07-16; FHWA PSC index page read 2026-12-04",
 "url": "https://highways.dot.gov/safety/proven-safety-countermeasures",
 "accessed": "2026-12-04",
@@ -1310,7 +1348,7 @@
 ],
 "definition": "4-lane undivided to 3-lane conversions (road diets)",
 "geography": "4-lane undivided to 3-lane conversions (road diets)",
-"window": "",
+"window": "FHWA research summary (date not read)",
 "source": "FHWA Road Diet research summary, 19-47% total-crash reduction, as cited by NACTO (2026) after the FHWA removal",
 "url": "https://nacto.org/latest/the-evidence-hasnt-changed-proven-safety-tools-continue-to-be-effective-best-practice/",
 "accessed": "2026-12-04",
@@ -1323,7 +1361,7 @@
 "value": -30,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1336,7 +1374,7 @@
 "value": -18,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1349,7 +1387,7 @@
 "value": 2,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1362,7 +1400,7 @@
 "value": 70,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1375,7 +1413,7 @@
 "value": 500,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1388,7 +1426,7 @@
 "value": -97,
 "definition": "Chicago citywide",
 "geography": "Chicago citywide",
-"window": "",
+"window": "2021 vs 2024 (crash figures); network as of end 2025",
 "source": "CDOT, Complete Streets 2025 Highlights",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/CompleteStreets2025Highlights.html",
 "accessed": "2026-12-04",
@@ -1397,29 +1435,29 @@
 },
 {
 "id": "ext_cdot_grand_severe_after",
-"claim": "Zero severe crashes since installation (through 2025-11-11)",
+"claim": "Zero severe crashes since installation (through 2025-11-11), per CDOT",
 "value": 0,
 "definition": "Grand Ave, Chicago Ave to Damen; built summer 2024; crashes through 2025-11-11",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "",
+"window": "install summer 2024; crashes through 2025-11-11 (CDOT)",
 "source": "CDOT, Grand Avenue - Chicago to Ogden project page",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html",
 "accessed": "2026-12-04",
-"label": "VERIFIED",
-"note": "Our 50 m buffer check (corridors.json) counts KSI crashes at 2.0/yr in 2021-23 and 2 in 2025 (one at the west-end junction on 2025-11-07, one on 2025-12-07 after CDOT's cutoff); 3 more KSI crashes occurred Jan-Nov 2026. CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
+"label": "PARTIAL",
+"note": "Our 50 m buffer check finds KSI crashes on Grand after installation, including mid-corridor ones after CDOT's 2025-11-11 cutoff (see claim corr_grand_vs_cdot and corridors_meta.grand_ksi_after_install). CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
 },
 {
 "id": "ext_cdot_grand_severe_before_per_yr",
-"claim": "vs 4 severe crashes per year before",
+"claim": "vs 4 severe crashes per year before, per CDOT",
 "value": 4,
 "definition": "Grand Ave, Chicago Ave to Damen; built summer 2024; crashes through 2025-11-11",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "",
+"window": "install summer 2024; crashes through 2025-11-11 (CDOT)",
 "source": "CDOT, Grand Avenue - Chicago to Ogden project page",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html",
 "accessed": "2026-12-04",
-"label": "VERIFIED",
-"note": "Our 50 m buffer check (corridors.json) counts KSI crashes at 2.0/yr in 2021-23 and 2 in 2025 (one at the west-end junction on 2025-11-07, one on 2025-12-07 after CDOT's cutoff); 3 more KSI crashes occurred Jan-Nov 2026. CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
+"label": "PARTIAL",
+"note": "Our 50 m buffer check finds KSI crashes on Grand after installation, including mid-corridor ones after CDOT's 2025-11-11 cutoff (see claim corr_grand_vs_cdot and corridors_meta.grand_ksi_after_install). CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
 },
 {
 "id": "ext_cdot_grand_injuries_pct",
@@ -1427,12 +1465,12 @@
 "value": -13,
 "definition": "Grand Ave, Chicago Ave to Damen; built summer 2024; crashes through 2025-11-11",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "",
+"window": "install summer 2024; crashes through 2025-11-11 (CDOT)",
 "source": "CDOT, Grand Avenue - Chicago to Ogden project page",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "Our 50 m buffer check (corridors.json) counts KSI crashes at 2.0/yr in 2021-23 and 2 in 2025 (one at the west-end junction on 2025-11-07, one on 2025-12-07 after CDOT's cutoff); 3 more KSI crashes occurred Jan-Nov 2026. CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
+"note": "Our 50 m buffer check finds KSI crashes on Grand after installation, including mid-corridor ones after CDOT's 2025-11-11 cutoff (see claim corr_grand_vs_cdot and corridors_meta.grand_ksi_after_install). CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
 },
 {
 "id": "ext_cdot_grand_ridership_pct",
@@ -1440,12 +1478,12 @@
 "value": 52,
 "definition": "Grand Ave, Chicago Ave to Damen; built summer 2024; crashes through 2025-11-11",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "",
+"window": "install summer 2024; crashes through 2025-11-11 (CDOT)",
 "source": "CDOT, Grand Avenue - Chicago to Ogden project page",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "Our 50 m buffer check (corridors.json) counts KSI crashes at 2.0/yr in 2021-23 and 2 in 2025 (one at the west-end junction on 2025-11-07, one on 2025-12-07 after CDOT's cutoff); 3 more KSI crashes occurred Jan-Nov 2026. CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
+"note": "Our 50 m buffer check finds KSI crashes on Grand after installation, including mid-corridor ones after CDOT's 2025-11-11 cutoff (see claim corr_grand_vs_cdot and corridors_meta.grand_ksi_after_install). CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
 },
 {
 "id": "ext_cdot_grand_vs_untreated_injuries_x",
@@ -1453,11 +1491,11 @@
 "value": 1.7,
 "definition": "Grand Ave, Chicago Ave to Damen; built summer 2024; crashes through 2025-11-11",
 "geography": "Grand Ave, Chicago Ave to Damen",
-"window": "",
+"window": "install summer 2024; crashes through 2025-11-11 (CDOT)",
 "source": "CDOT, Grand Avenue - Chicago to Ogden project page",
 "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/featured-projects-and-innovations/projects0/GrandAveChicagotoOgden.html",
 "accessed": "2026-12-04",
 "label": "VERIFIED",
-"note": "Our 50 m buffer check (corridors.json) counts KSI crashes at 2.0/yr in 2021-23 and 2 in 2025 (one at the west-end junction on 2025-11-07, one on 2025-12-07 after CDOT's cutoff); 3 more KSI crashes occurred Jan-Nov 2026. CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
+"note": "Our 50 m buffer check finds KSI crashes on Grand after installation, including mid-corridor ones after CDOT's 2025-11-11 cutoff (see claim corr_grand_vs_cdot and corridors_meta.grand_ksi_after_install). CDOT's 'zero' holds only for its own extent and cutoff. Read: page text read in browser"
 }
 ]

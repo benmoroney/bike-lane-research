@@ -1,0 +1,281 @@
+{
+ "meta": {
+  "accessed": "2026-12-04",
+  "built_by": "tools/web/asks.py",
+  "claims_files": [
+   "asks.json",
+   "basemap.json",
+   "census.json",
+   "corridors.json",
+   "crashes.json",
+   "curb.json",
+   "divvy.json",
+   "economics.json",
+   "history.json",
+   "network.json",
+   "operations.json",
+   "process.json",
+   "sections.json",
+   "sox.json",
+   "traffic.json",
+   "victims.json"
+  ],
+  "schema": {
+   "id": "slug",
+   "priority": "1 before Dec 10 / before parking side chosen; 2 final design; 3 follow-up",
+   "ask": "the request",
+   "why": "one sourced fact",
+   "who": "CDOT|Ward|Streets & San|CFD",
+   "claim_ids": "ids in report/web/claims/*.json"
+  }
+ },
+ "items": [
+  {
+   "id": "build-halsted",
+   "priority": 1,
+   "who": [
+    "CDOT",
+    "Ward"
+   ],
+   "ask": "Build curb-protected lanes on Halsted from 26th to Pershing to close the gap between existing protected lanes.",
+   "why": "The 1.51 miles through Bridgeport are paint only, between protected Halsted to the south and a southbound protected lane north of 26th (the northbound lane there was removed in 2021); Riley O'Neil was doored there at 3234 S Halsted on June 5, 2026.",
+   "claim_ids": [
+    "net-01",
+    "net-02",
+    "asks-viaduct-gap",
+    "basemap-crash-on-corridor",
+    "victims-05",
+    "sections-door-zone"
+   ]
+  },
+  {
+   "id": "parking-counts",
+   "priority": 1,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Publish block-by-block existing and proposed parking and loading counts for Halsted, 35th and Emerald, plus Halsted occupancy, and post the parking plan on the Connecting Bridgeport page (CDOT's separate 35th St page already covers 35th), before choosing which side loses parking.",
+   "why": "The Connecting Bridgeport page does not mention parking removal, and CDOT's 35th St page gives occupancy (19% weekdays, 29% weekends) but no space counts; the city data portal has no Halsted occupancy data, and our estimate is a net loss of 79-339 spaces, depending on Emerald's stall angle.",
+   "claim_ids": [
+    "curb-no-cdot-counts",
+    "asks-page-no-parking",
+    "proc-35-parking-occ",
+    "proxy-none",
+    "curb-net-full"
+   ]
+  },
+  {
+   "id": "business-side",
+   "priority": 1,
+   "who": [
+    "CDOT",
+    "Ward"
+   ],
+   "ask": "Let Halsted businesses help choose which side keeps parking, based on frontage, loading needs and bus stops.",
+   "why": "CDOT says the side is not predetermined, and 65 licensed Halsted business locations are on the east side versus 38 on the west.",
+   "claim_ids": [
+    "proc-parking-side",
+    "biz-side",
+    "curb-bus-stops"
+   ]
+  },
+  {
+   "id": "glossary",
+   "priority": 1,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Fix the project glossary before Dec 10: it defines 'protected bike lane' as shared-lane markings and 'back-in angle parking' as bike parking.",
+   "why": "Both errors are on CDOT's own Connecting Bridgeport page as read Dec 4, 2026, and opponents can cite them.",
+   "claim_ids": [
+    "asks-glossary"
+   ]
+  },
+  {
+   "id": "language",
+   "priority": 1,
+   "who": [
+    "CDOT",
+    "Ward"
+   ],
+   "ask": "Keep Cantonese/Mandarin, Spanish and ASL interpreters on Dec 10; add a translated video, a Simplified Chinese option alongside the existing Spanish and Traditional Chinese survey, and a session in Chinatown; report survey responses by language.",
+   "why": "43.8% of Chinatown households are limited-English, and the survey is offered in English, Spanish and Traditional Chinese only.",
+   "claim_ids": [
+    "census-lephh-chinatown",
+    "proc-survey",
+    "proc-meeting",
+    "hist-vz-lang",
+    "census-spanish-mckinleypark"
+   ]
+  },
+  {
+   "id": "loading-ada",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Keep loading zones, ADA spaces and 15-30 minute pickup spaces on the parking side of every block of Halsted and 35th.",
+   "why": "No public dataset lists loading zones or meters on Halsted or 35th, and 15.6% of Bridgeport residents (5,256) are 65 or older.",
+   "claim_ids": [
+    "curb-meters-unknown",
+    "census-65-bridgeport",
+    "asks-loading-fhwa"
+   ]
+  },
+  {
+   "id": "emerald-count",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Count Emerald's added back-in angled spaces in the published parking total, and say how far they are from Halsted storefronts.",
+   "why": "By our estimate Emerald's angled parking adds 175-294 spaces, depending on stall angle, but nothing offsets the 157-201 spaces lost on one side of 35th.",
+   "claim_ids": [
+    "curb-emerald-gain",
+    "curb-35th-one-side",
+    "curb-net-full"
+   ]
+  },
+  {
+   "id": "emerald-60",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Use 60-degree back-in stalls on Emerald if the street width allows, instead of 45-degree stalls.",
+   "why": "By our estimate 60-degree stalls add about 294 spaces and roughly offset one side of Halsted (net -19 to +78), against 175-188 spaces (net -138 to -28) at 45 degrees; Emerald's width has not been measured.",
+   "claim_ids": [
+    "curb-emerald-gain",
+    "curb-net-halsted-emerald"
+   ]
+  },
+  {
+   "id": "snow",
+   "priority": 2,
+   "who": [
+    "CDOT",
+    "Streets & San"
+   ],
+   "ask": "Put a written snow-clearing standard for Halsted and 35th in the project, with mini-plow routes, sidewalk-snow enforcement on the Halsted strip, and public reporting of 311 protected-lane snow requests.",
+   "why": "We found no current published clearing standard (the 24-hour goal dates from 2018), and clearing was uneven after the late-November 2025 storm.",
+   "claim_ids": [
+    "ops-snow-standard",
+    "ops-snow-uneven",
+    "ops-snow-who",
+    "ops-snow-ordinance"
+   ]
+  },
+  {
+   "id": "cfd-review",
+   "priority": 2,
+   "who": [
+    "CFD",
+    "CPD",
+    "CDOT"
+   ],
+   "ask": "Have the Fire Department and CPD's 9th District review the drawings before construction, with mountable curbs at intersections, hydrants and driveways and a documented clear width.",
+   "why": "The Fire Department reported no problems on Dearborn, but we found no Chicago response-time study, and the CPD 9th District station (3120 S Halsted) sits on the proposed lane.",
+   "claim_ids": [
+    "ops-emerg-cfd-dearborn",
+    "ops-emerg-no-study",
+    "ops-emerg-police-9",
+    "ops-emerg-austin"
+   ]
+  },
+  {
+   "id": "speed-35th",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Publish the 35th St speed data and design 35th to bring speeds down.",
+   "why": "CDOT reports 46% of vehicles on 35th exceed the speed limit, with top recorded speeds of 66-70 mph across its pages, and 35th has no speed camera.",
+   "claim_ids": [
+    "proc-35-speed",
+    "traffic-cam-none-35th"
+   ]
+  },
+  {
+   "id": "evaluation",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Commit to a before/after evaluation: bike and traffic counts, speeds, crashes, sales tax and vacancies, published at 6, 12 and 24 months.",
+   "why": "Our pooled check of 10 Chicago corridors found no clear crash effect against the city trend (-3%, CI -8% to +2%), and CDOT's 47% figure has no published method.",
+   "claim_ids": [
+    "corr_pooled_crashes",
+    "proc-47pct",
+    "crashes-15"
+   ]
+  },
+  {
+   "id": "process",
+   "priority": 2,
+   "who": [
+    "CDOT",
+    "Ward"
+   ],
+   "ask": "Publish the survey closing date, response counts by language and a list of what changed because of public input.",
+   "why": "No survey closing date is published, and the plan was posted Dec 1 and announced Dec 2, nine days before the only scheduled meeting.",
+   "claim_ids": [
+    "proc-survey",
+    "proc-release",
+    "proc-meeting"
+   ]
+  },
+  {
+   "id": "cost",
+   "priority": 2,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Publish the cost estimate and funding mix before final design.",
+   "why": "No cost is published; CDOT says funding would be capital bonds for traffic safety plus other local funds.",
+   "claim_ids": [
+    "proc-cost",
+    "proc-funding"
+   ]
+  },
+  {
+   "id": "viaduct-gap",
+   "priority": 3,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Restore a northbound Halsted bike lane under the viaduct north of 26th St.",
+   "why": "CDOT removed it in Dec 2021 for an Amazon truck turn lane and signed riders onto the sidewalk, north of this project's start.",
+   "claim_ids": [
+    "asks-viaduct-gap",
+    "net-02"
+   ]
+  },
+  {
+   "id": "chinatown-crossings",
+   "priority": 3,
+   "who": [
+    "CDOT"
+   ],
+   "ask": "Add pedestrian refuges and walk-first signals at Chinatown crossings near the 26th St segment (Wentworth-Federal).",
+   "why": "22.5% of Armour Square residents are 65 or older, and Guo Ning Li, 78, was killed in the 24th and Wentworth crosswalk in 2023.",
+   "claim_ids": [
+    "census-65-armoursquare",
+    "victims-07"
+   ]
+  },
+  {
+   "id": "game-day",
+   "priority": 3,
+   "who": [
+    "CDOT",
+    "Ward"
+   ],
+   "ask": "Write a Sox game-day plan with the team: bike valet and traffic management on Halsted and 35th.",
+   "why": "Rate Field offers no bike valet, and 2026 home games drew 20 Divvy arrivals near the park before first pitch versus 5 on ordinary days.",
+   "claim_ids": [
+    "sox-valet",
+    "sox-2026-pre"
+   ]
+  }
+ ]
+}

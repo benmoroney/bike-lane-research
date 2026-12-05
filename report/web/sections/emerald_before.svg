@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="eb-title eb-desc" font-family="Inter, system-ui, sans-serif">
+<title id="eb-title">Emerald Avenue today: two wide southbound lanes, parallel parking both sides</title>
+<desc id="eb-desc">Top-down slice of Emerald Avenue, a one-way southbound street. From west to east: sidewalk, parallel parked cars, two southbound travel lanes, parallel parked cars, sidewalk. Illustrative, not to scale.</desc>
+<defs>
+<clipPath id="eb-strip"><rect x="16" y="34" width="768" height="180" rx="6"/></clipPath>
+<pattern id="eb-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="var(--hazard,#d62839)" opacity="0.35"/><line x1="0" y1="0" x2="0" y2="9" stroke="var(--hazard,#d62839)" stroke-width="4"/></pattern>
+</defs>
+<rect x="0" y="0" width="800" height="300" rx="12" fill="var(--sec-panel,#16191d)"/>
+<g clip-path="url(#eb-strip)">
+<rect x="16.0" y="34" width="130.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="16.0" y1="64" x2="146.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="109" x2="146.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="154" x2="146.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="199" x2="146.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<rect x="146.0" y="34" width="96.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="242.0" y="34" width="158.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="400.0" y="34" width="158.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="558.0" y="34" width="96.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="654.0" y="34" width="130.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="654.0" y1="64" x2="784.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="654.0" y1="109" x2="784.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="654.0" y1="154" x2="784.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="654.0" y1="199" x2="784.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="146.0" y1="34" x2="146.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="654.0" y1="34" x2="654.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="400.0" y1="34" x2="400.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5" stroke-dasharray="18 16"/>
+<path d="M321.0 40.0 L321.0 64.0 M313.0 56.0 L321.0 68.0 L329.0 56.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M479.0 40.0 L479.0 64.0 M471.0 56.0 L479.0 68.0 L487.0 56.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<g transform="rotate(0 188.0 60.0)"><rect x="158.0" y="6.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="165.0" y="73.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="167.0" y="27.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 188.0 186.0)"><rect x="158.0" y="132.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="165.0" y="199.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="167.0" y="153.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 612.0 80.0)"><rect x="582.0" y="26.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="589.0" y="93.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="591.0" y="47.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 612.0 206.0)"><rect x="582.0" y="152.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="589.0" y="219.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="591.0" y="173.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 329.0 126.0)"><rect x="299.0" y="72.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="306.0" y="139.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="308.0" y="93.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 471.0 120.0)"><rect x="441.0" y="66.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="448.0" y="133.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="450.0" y="87.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+</g>
+<rect x="323.3" y="186.0" width="153.4" height="23" rx="11.5" fill="var(--sec-pill,#343a40)"/><text x="400.0" y="202.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="600">Two lanes, one way</text>
+<rect x="16.0" y="7" width="67.2" height="21" rx="4" fill="var(--sec-pill,#343a40)"/>
+<text x="49.6" y="22.5" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="700">BEFORE</text>
+<text x="93.2" y="22.5" font-size="14" fill="var(--sec-ink,#f1f3f5)" text-anchor="start" font-weight="600">Emerald Ave (one-way southbound), today</text>
+<text x="784.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="end">View from above</text>
+<text x="81.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="20.0" y1="220" x2="142.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="194.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parallel</text>
+<text x="194.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">parking</text>
+<line x1="150.0" y1="220" x2="238.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="321.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Southbound</text>
+<text x="321.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="246.0" y1="220" x2="396.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="479.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Southbound</text>
+<text x="479.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="404.0" y1="220" x2="554.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="606.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parallel</text>
+<text x="606.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">parking</text>
+<line x1="562.0" y1="220" x2="650.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="719.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="658.0" y1="220" x2="780.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="16.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="start">Illustrative: not to scale; CDOT has not published cross-sections.</text>
+</svg>

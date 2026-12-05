@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="tb-title tb-desc" font-family="Inter, system-ui, sans-serif">
+<title id="tb-title">35th Street today: no bike lane between Ashland and Halsted</title>
+<desc id="tb-desc">Top-down slice of a typical block of 35th Street between Ashland Avenue and Halsted Street. From north to south: sidewalk, parked cars, westbound travel lane or lanes, eastbound travel lane or lanes, parked cars, sidewalk. There is no bike lane; a person on a bike rides in the travel lane. Illustrative, not to scale.</desc>
+<defs>
+<clipPath id="tb-strip"><rect x="16" y="34" width="768" height="180" rx="6"/></clipPath>
+<pattern id="tb-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="var(--hazard,#d62839)" opacity="0.35"/><line x1="0" y1="0" x2="0" y2="9" stroke="var(--hazard,#d62839)" stroke-width="4"/></pattern>
+</defs>
+<rect x="0" y="0" width="800" height="300" rx="12" fill="var(--sec-panel,#16191d)"/>
+<g clip-path="url(#tb-strip)">
+<rect x="16.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="16.0" y1="64" x2="106.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="109" x2="106.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="154" x2="106.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="199" x2="106.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<rect x="106.0" y="34" width="88.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="194.0" y="34" width="206.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="400.0" y="34" width="206.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="606.0" y="34" width="88.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="694.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="694.0" y1="64" x2="784.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="109" x2="784.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="154" x2="784.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="199" x2="784.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="106.0" y1="34" x2="106.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="694.0" y1="34" x2="694.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="194.0" y1="34" x2="194.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="606.0" y1="34" x2="606.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="397.0" y1="34" x2="397.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<line x1="403.0" y1="34" x2="403.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<path d="M237.0 104.0 L237.0 128.0 M229.0 120.0 L237.0 132.0 L245.0 120.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M483.0 206.0 L483.0 182.0 M475.0 190.0 L483.0 178.0 L491.0 190.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<g transform="rotate(0 146.0 70.0)"><rect x="116.0" y="16.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="123.0" y="83.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="125.0" y="37.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 146.0 196.0)"><rect x="116.0" y="142.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="123.0" y="209.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="125.0" y="163.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 654.0 50.0)"><rect x="624.0" y="-4.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="631.0" y="15.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="633.0" y="69.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 654.0 176.0)"><rect x="624.0" y="122.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="631.0" y="141.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="633.0" y="195.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 327.0 140.0)"><rect x="297.0" y="86.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="304.0" y="153.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="306.0" y="107.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g><rect x="447.0" y="143.0" width="6" height="44" rx="3" fill="var(--asphalt,#2b2f36)"/><line x1="439.0" y1="152.0" x2="461.0" y2="152.0" stroke="var(--asphalt,#2b2f36)" stroke-width="3" stroke-linecap="round"/><path d="M441.0 167.0 L440.0 152.0 M459.0 167.0 L460.0 152.0" stroke="var(--paint,#e9ecef)" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="450.0" cy="168.0" rx="11" ry="6.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/><circle cx="450.0" cy="161.0" r="5.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/></g>
+<g transform="rotate(0 543.0 135.0)"><rect x="513.0" y="81.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="520.0" y="100.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="522.0" y="154.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+</g>
+<rect x="448.2" y="40.0" width="109.6" height="23" rx="11.5" fill="var(--hazard,#d62839)"/><text x="503.0" y="56.0" font-size="13" fill="var(--sec-on-hazard,#ffffff)" text-anchor="middle" font-weight="600">No bike lane</text>
+<rect x="175.4" y="40.0" width="219.1" height="23" rx="11.5" fill="var(--sec-pill,#343a40)"/><text x="285.0" y="56.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="600">CDOT: up to 66–70 mph recorded</text>
+<rect x="16.0" y="7" width="67.2" height="21" rx="4" fill="var(--sec-pill,#343a40)"/>
+<text x="49.6" y="22.5" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="700">BEFORE</text>
+<text x="93.2" y="22.5" font-size="14" fill="var(--sec-ink,#f1f3f5)" text-anchor="start" font-weight="600">35th St, Ashland to Halsted, today</text>
+<text x="784.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="end">View from above</text>
+<text x="61.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="20.0" y1="220" x2="102.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="150.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parking</text>
+<line x1="110.0" y1="220" x2="190.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="297.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Westbound</text>
+<text x="297.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane(s)</text>
+<line x1="198.0" y1="220" x2="396.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="503.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Eastbound</text>
+<text x="503.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane(s)</text>
+<line x1="404.0" y1="220" x2="602.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="650.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parking</text>
+<line x1="610.0" y1="220" x2="690.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="739.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="698.0" y1="220" x2="780.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="16.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="start">Illustrative: not to scale; CDOT has not published cross-sections.</text>
+</svg>

@@ -1,0 +1,103 @@
+[
+ {
+  "id": "halsted",
+  "title": "A curb keeps car doors out of the bike lane",
+  "caption": "Today a parked car's door can swing into Halsted's painted lane, where Riley O'Neil was doored and killed in June 2026. As drawn here, the bike lane sits at the curb behind a concrete island, so doors open onto concrete.",
+  "note": "CDOT has published no drawings: curbside placement, one travel lane each way and parking on the west side are assumptions. Parking stays on one side only; CDOT has not chosen which.",
+  "lanes_before": {
+   "general_per_direction": 1,
+   "bike": "painted (buffered 26th-31st)",
+   "parking_sides": 2
+  },
+  "lanes_after": {
+   "general_per_direction": 1,
+   "bike": "curb-protected both sides",
+   "parking_sides": 1
+  },
+  "before_svg": "sections/halsted_before.svg",
+  "after_svg": "sections/halsted_after.svg",
+  "sources": [
+   "https://data.cityofchicago.org/d/hvv9-38ut",
+   "https://www.openstreetmap.org/way/1124214778",
+   "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "https://chi.streetsblog.org/2026/12/02/six-months-after-cdot-planner-riley-oneils-halsted-bike-crash-his-colleagues-hope-to-install-protected-lanes-there",
+   "https://www.chicago.gov/bridgeport2027"
+  ],
+  "label": "PARTIAL",
+  "claims": [
+   "sections-halsted-painted",
+   "sections-halsted-lanes",
+   "sections-halsted-curb",
+   "sections-door-zone",
+   "sections-halsted-parking-cut",
+   "sections-halsted-parking-today",
+   "sections-halsted-travel-kept"
+  ],
+  "illustrative_note": "Illustrative: not to scale; CDOT has not published cross-sections."
+ },
+ {
+  "id": "35th",
+  "title": "35th St west of Halsted gets protected bike lanes",
+  "caption": "Between Ashland and Halsted, 35th has no bike lane today, and CDOT says speeds up to 70 mph have been recorded. The proposal adds protected lanes in both directions and removes parking from one side.",
+  "note": "Travel-lane count is unconfirmed, so it is drawn the same before and after. The side losing parking is not chosen, and the Bubbly Creek bridge will differ from this typical block.",
+  "lanes_before": {
+   "general_per_direction": null,
+   "bike": "none",
+   "parking_sides": 2
+  },
+  "lanes_after": {
+   "general_per_direction": null,
+   "bike": "protected both sides",
+   "parking_sides": 1
+  },
+  "before_svg": "sections/35th_before.svg",
+  "after_svg": "sections/35th_after.svg",
+  "sources": [
+   "https://data.cityofchicago.org/d/hvv9-38ut",
+   "https://www.openstreetmap.org/way/435345856",
+   "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "https://chi.streetsblog.org/2026/12/02/six-months-after-cdot-planner-riley-oneils-halsted-bike-crash-his-colleagues-hope-to-install-protected-lanes-there",
+   "https://www.chicago.gov/bridgeport2027"
+  ],
+  "label": "PARTIAL",
+  "claims": [
+   "sections-35th-none",
+   "sections-35th-lanes",
+   "sections-35th-protected",
+   "asks-35th-speed",
+   "sections-35th-bridge"
+  ],
+  "illustrative_note": "Illustrative: not to scale; CDOT has not published cross-sections."
+ },
+ {
+  "id": "emerald",
+  "title": "Emerald trades one travel lane for angle parking",
+  "caption": "Emerald goes from two southbound lanes to one, and one side switches to back-in angle parking, which CDOT says adds spaces to offset Halsted. Corner bump-outs shorten the walk across.",
+  "note": "Space counts and which side gets angle parking are not published; the drawing puts it on the west side.",
+  "lanes_before": {
+   "general_per_direction": 2,
+   "direction": "southbound one-way",
+   "parking": "parallel both sides"
+  },
+  "lanes_after": {
+   "general_per_direction": 1,
+   "direction": "southbound one-way",
+   "parking": "back-in angle one side + parallel other side"
+  },
+  "before_svg": "sections/emerald_before.svg",
+  "after_svg": "sections/emerald_after.svg",
+  "sources": [
+   "https://data.cityofchicago.org/d/pr57-gg9e",
+   "https://chicago.suntimes.com/transportation/2026/12/02/bridgeport-bike-lane-greenway-cdot",
+   "https://chi.streetsblog.org/2026/12/02/six-months-after-cdot-planner-riley-oneils-halsted-bike-crash-his-colleagues-hope-to-install-protected-lanes-there",
+   "https://www.chicago.gov/bridgeport2027"
+  ],
+  "label": "PARTIAL",
+  "claims": [
+   "sections-emerald-oneway",
+   "sections-emerald-before",
+   "sections-emerald-after"
+  ],
+  "illustrative_note": "Illustrative: not to scale; CDOT has not published cross-sections."
+ }
+]

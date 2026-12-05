@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "accessed": "2026-12-04",
+  "built_by": "tools/web/asks.py",
+  "claims_files": [
+   "asks.json",
+   "basemap.json",
+   "census.json",
+   "corridors.json",
+   "crashes.json",
+   "curb.json",
+   "divvy.json",
+   "economics.json",
+   "history.json",
+   "network.json",
+   "operations.json",
+   "process.json",
+   "sections.json",
+   "sox.json",
+   "traffic.json",
+   "victims.json"
+  ],
+  "schema": {
+   "id": "slug",
+   "title": "short label",
+   "text": "~30 s spoken (60-85 words)",
+   "words": "int",
+   "seconds": 30,
+   "claim_ids": "ids in report/web/claims/*.json"
+  }
+ },
+ "items": [
+  {
+   "id": "tp-gap",
+   "title": "Finish the gap where Riley O'Neil died",
+   "text": "Halsted already has protected bike lanes south of Pershing and, southbound, north of 26th. The 1.5 miles through Bridgeport are paint only. That is where CDOT planner Riley O'Neil was killed on June 5, 2026, when a parked driver opened a door into the painted lane and he was struck by another vehicle. On Halsted this is not a new route; it adds a curb to a bike lane that already exists.",
+   "claim_ids": [
+    "net-01",
+    "net-02",
+    "asks-viaduct-gap",
+    "victims-05",
+    "basemap-crash-on-corridor"
+   ],
+   "words": 72,
+   "seconds": 30
+  },
+  {
+   "id": "tp-numbers",
+   "title": "The local numbers are real",
+   "text": "In 2021 to 2025 the 11th Ward had 8,918 crashes, 160 people killed or seriously injured, and 14 deaths. Bridgeport alone had 3,747 crashes and 5 deaths. On Halsted between 26th and Pershing, bike crashes went from 2 to 7 a year in 2018-2022 to 10 to 14 a year since 2023, counting 2026 through Dec 3. All 6 serious or fatal bike crashes there since 2018 came in 2023 or later.",
+   "claim_ids": [
+    "crashes-03",
+    "crashes-02",
+    "crashes-04",
+    "crashes-07",
+    "crashes-01"
+   ],
+   "words": 72,
+   "seconds": 30
+  },
+  {
+   "id": "tp-year-round",
+   "title": "People ride all year",
+   "text": "The lanes are not empty four months a year. Every winter since 2022-23, Bridgeport, Armour Square and Chinatown averaged 100 to 145 Divvy trips a day. Area trips more than doubled from 2019 to 2024. They fell 17% in 2025, a dip nobody has explained, then rose 11% in January to October 2026. Riding drops in winter, but it doesn't stop.",
+   "claim_ids": [
+    "divvy-winter-per-day",
+    "divvy-growth-2019-2024",
+    "divvy-dip-2025",
+    "divvy-ytd-latest"
+   ],
+   "words": 61,
+   "seconds": 30
+  },
+  {
+   "id": "tp-parking",
+   "title": "Parking is the real tradeoff; fix it in the open",
+   "text": "Yes, Halsted and 35th lose a side of parking. CDOT hasn't published space counts. Our estimate is a net loss of roughly 79 to 339 spaces, even after Emerald's new angled parking, though CDOT found 35th's parking only 19% full on weekdays. So ask for block-by-block counts before the side is chosen, let Halsted businesses help choose, keep loading and ADA spaces on every block, and count Emerald's spaces in the total.",
+   "claim_ids": [
+    "curb-no-cdot-counts",
+    "curb-net-full",
+    "curb-emerald-gain",
+    "proc-35-parking-occ",
+    "proc-parking-side"
+   ],
+   "words": 72,
+   "seconds": 30
+  },
+  {
+   "id": "tp-evidence",
+   "title": "The honest evidence",
+   "text": "Here's the honest version. Across 10 Chicago protected-lane corridors, total crashes tracked the citywide trend, and the federal highway agency dropped bike lanes from its proven-countermeasures list in 2026 without publishing new safety evidence. So don't promise Halsted a percentage. The case is Halsted's own record: about 1 in 5 of its bike crashes is a dooring, and paint did not keep Riley O'Neil out of the door zone.",
+   "claim_ids": [
+    "corr_pooled_crashes",
+    "ext_fhwa_psc_removed_list_now",
+    "crashes-05",
+    "sections-door-zone"
+   ],
+   "words": 69,
+   "seconds": 30
+  },
+  {
+   "id": "tp-brighton",
+   "title": "Brighton Park adjusted its lanes; it didn't tear them out",
+   "text": "You may hear that Brighton Park ripped out its concrete lanes. It didn't. Block Club and Streetsblog report that in April 2026 the city restored 17 parking spaces on Archer and removed one short barrier section near 38th Street, and the protected lanes stayed. Block Club corrected its headline. The lesson for Bridgeport is to settle the parking and loading details up front, not to skip the safety.",
+   "claim_ids": [
+    "asks-archer-edits"
+   ],
+   "words": 68,
+   "seconds": 30
+  },
+  {
+   "id": "tp-heritage",
+   "title": "Biking is Bridgeport heritage",
+   "text": "Richard M. Daley grew up in Bridgeport. As mayor he created the Bicycle Advisory Council in 1991, and his Bike 2015 Plan set a goal of cutting bike injuries in half. He rode more than 150 miles on weekend and Monday dawn rides. Today one in five Bridgeport households has no car. Finishing Halsted fits the neighborhood's own history.",
+   "claim_ids": [
+    "asks-daley-bridgeport",
+    "hist-1991",
+    "hist-2006",
+    "hist-daley-ride",
+    "census-nocar-bridgeport"
+   ],
+   "words": 59,
+   "seconds": 30
+  },
+  {
+   "id": "tp-chinatown",
+   "title": "Chinatown seniors and language access",
+   "text": "In Chinatown, 43.8% of households are limited-English and 21.7% of residents are 65 or older. Guo Ning Li, 78, was killed in the crosswalk at 24th and Wentworth in 2023. Safety here has to include people on foot, and the process has to reach people in Chinese. The Dec 10 meeting, 6 to 7:30 pm at McGuane Park, offers Chinese, Spanish and ASL interpretation. Bring a neighbor.",
+   "claim_ids": [
+    "census-lephh-chinatown",
+    "census-65-chinatown",
+    "victims-07",
+    "proc-meeting"
+   ],
+   "words": 67,
+   "seconds": 30
+  }
+ ]
+}

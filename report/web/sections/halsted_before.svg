@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="hb-title hb-desc" font-family="Inter, system-ui, sans-serif">
+<title id="hb-title">Halsted Street today: painted bike lanes in the door zone</title>
+<desc id="hb-desc">Top-down slice of a typical painted-lane block of Halsted Street. From west to east: sidewalk, parked cars, painted bike lane, southbound lane, northbound lane, painted bike lane, parked cars, sidewalk. An open car door and a red hatched door zone cover much of the painted bike lane. Illustrative, not to scale.</desc>
+<defs>
+<clipPath id="hb-strip"><rect x="16" y="34" width="768" height="180" rx="6"/></clipPath>
+<pattern id="hb-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="var(--hazard,#d62839)" opacity="0.35"/><line x1="0" y1="0" x2="0" y2="9" stroke="var(--hazard,#d62839)" stroke-width="4"/></pattern>
+</defs>
+<rect x="0" y="0" width="800" height="300" rx="12" fill="var(--sec-panel,#16191d)"/>
+<g clip-path="url(#hb-strip)">
+<rect x="16.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="16.0" y1="64" x2="106.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="109" x2="106.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="154" x2="106.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="16.0" y1="199" x2="106.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<rect x="106.0" y="34" width="88.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="194.0" y="34" width="72.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="266.0" y="34" width="134.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="400.0" y="34" width="134.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="534.0" y="34" width="72.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="606.0" y="34" width="88.0" height="180" fill="var(--asphalt,#2b2f36)"/>
+<rect x="694.0" y="34" width="90.0" height="180" fill="var(--sidewalk,#495057)"/>
+<line x1="694.0" y1="64" x2="784.0" y2="64" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="109" x2="784.0" y2="109" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="154" x2="784.0" y2="154" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="694.0" y1="199" x2="784.0" y2="199" stroke="var(--sec-panel,#16191d)" stroke-width="1.5" opacity="0.45"/>
+<line x1="106.0" y1="34" x2="106.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<line x1="694.0" y1="34" x2="694.0" y2="214" stroke="var(--curb,#adb5bd)" stroke-width="4"/>
+<rect x="182.0" y="34" width="50" height="180" fill="url(#hb-hatch)" opacity="0.55"/>
+<rect x="568.0" y="34" width="50" height="180" fill="url(#hb-hatch)" opacity="0.55"/>
+<line x1="194.0" y1="34" x2="194.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="266.0" y1="34" x2="266.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="534.0" y1="34" x2="534.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="606.0" y1="34" x2="606.0" y2="214" stroke="var(--paint,#e9ecef)" stroke-width="2.5"/>
+<line x1="397.0" y1="34" x2="397.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<line x1="403.0" y1="34" x2="403.0" y2="214" stroke="var(--sec-center,#f2c94c)" stroke-width="2.5"/>
+<g fill="none" stroke="var(--paint,#e9ecef)" stroke-width="2.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="219.0" cy="194.0" r="7"/><circle cx="241.0" cy="194.0" r="7"/><path d="M219.0 194.0 L227.0 183.0 L237.0 183.0 L241.0 194.0 M227.0 183.0 L231.0 194.0 L237.0 183.0 M225.0 179.0 L230.0 179.0"/></g>
+<g fill="none" stroke="var(--paint,#e9ecef)" stroke-width="2.2" opacity="0.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="559.0" cy="108.0" r="7"/><circle cx="581.0" cy="108.0" r="7"/><path d="M559.0 108.0 L567.0 97.0 L577.0 97.0 L581.0 108.0 M567.0 97.0 L571.0 108.0 L577.0 97.0 M565.0 93.0 L570.0 93.0"/></g>
+<path d="M305.0 44.0 L305.0 68.0 M297.0 60.0 L305.0 72.0 L313.0 60.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<path d="M495.0 206.0 L495.0 182.0 M487.0 190.0 L495.0 178.0 L503.0 190.0" stroke="var(--paint,#e9ecef)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+<g transform="rotate(0 152.0 50.0)"><rect x="122.0" y="-4.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="129.0" y="63.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="131.0" y="17.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 152.0 176.0)"><rect x="122.0" y="122.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="129.0" y="189.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="131.0" y="143.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 648.0 70.0)"><rect x="618.0" y="16.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="625.0" y="35.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="627.0" y="89.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 648.0 196.0)"><rect x="618.0" y="142.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="625.0" y="161.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="627.0" y="215.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<path d="M182.0 178.0 L182.0 128.0 A50 50 0 0 1 230.9 167.6 Z" fill="url(#hb-hatch)" opacity="1"/><line x1="182.0" y1="178.0" x2="230.9" y2="167.6" stroke="var(--sec-car,#ced4da)" stroke-width="5" stroke-linecap="round"/>
+<g><rect x="233.0" y="74.0" width="6" height="44" rx="3" fill="var(--asphalt,#2b2f36)"/><line x1="225.0" y1="109.0" x2="247.0" y2="109.0" stroke="var(--asphalt,#2b2f36)" stroke-width="3" stroke-linecap="round"/><path d="M227.0 94.0 L226.0 109.0 M245.0 94.0 L246.0 109.0" stroke="var(--paint,#e9ecef)" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="236.0" cy="93.0" rx="11" ry="6.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/><circle cx="236.0" cy="100.0" r="5.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/></g>
+<g transform="rotate(0 353.0 128.0)"><rect x="323.0" y="74.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="330.0" y="141.0" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="332.0" y="95.6" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g transform="rotate(0 467.0 70.0)"><rect x="437.0" y="16.0" width="60" height="108" rx="13" fill="var(--sec-car,#ced4da)" stroke="var(--asphalt,#2b2f36)" stroke-width="2"/><rect x="444.0" y="35.4" width="46" height="21.6" rx="5" fill="var(--asphalt,#2b2f36)" opacity="0.75"/><rect x="446.0" y="89.4" width="42" height="13.0" rx="4" fill="var(--asphalt,#2b2f36)" opacity="0.6"/></g>
+<g><rect x="561.0" y="138.0" width="6" height="44" rx="3" fill="var(--asphalt,#2b2f36)"/><line x1="553.0" y1="147.0" x2="575.0" y2="147.0" stroke="var(--asphalt,#2b2f36)" stroke-width="3" stroke-linecap="round"/><path d="M555.0 162.0 L554.0 147.0 M573.0 162.0 L574.0 147.0" stroke="var(--paint,#e9ecef)" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="564.0" cy="163.0" rx="11" ry="6.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/><circle cx="564.0" cy="156.0" r="5.5" fill="var(--paint,#e9ecef)" stroke="var(--asphalt,#2b2f36)" stroke-width="1.5"/></g>
+</g>
+<rect x="142.2" y="40.0" width="87.7" height="23" rx="11.5" fill="var(--hazard,#d62839)"/><text x="186.0" y="56.0" font-size="13" fill="var(--sec-on-hazard,#ffffff)" text-anchor="middle" font-weight="600">Door zone</text>
+<rect x="570.1" y="40.0" width="87.7" height="23" rx="11.5" fill="var(--hazard,#d62839)"/><text x="614.0" y="56.0" font-size="13" fill="var(--sec-on-hazard,#ffffff)" text-anchor="middle" font-weight="600">Door zone</text>
+<rect x="16.0" y="7" width="67.2" height="21" rx="4" fill="var(--sec-pill,#343a40)"/>
+<text x="49.6" y="22.5" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle" font-weight="700">BEFORE</text>
+<text x="93.2" y="22.5" font-size="14" fill="var(--sec-ink,#f1f3f5)" text-anchor="start" font-weight="600">Halsted St, 31st St to Pershing Rd, today</text>
+<text x="784.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="end">View from above</text>
+<text x="61.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="20.0" y1="220" x2="102.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="150.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parking</text>
+<line x1="110.0" y1="220" x2="190.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="230.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Painted</text>
+<text x="230.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">bike lane</text>
+<line x1="198.0" y1="220" x2="262.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="333.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Southbound</text>
+<text x="333.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="270.0" y1="220" x2="396.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="467.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Northbound</text>
+<text x="467.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">travel lane</text>
+<line x1="404.0" y1="220" x2="530.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="570.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Painted</text>
+<text x="570.0" y="254.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">bike lane</text>
+<line x1="538.0" y1="220" x2="602.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="650.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Parking</text>
+<line x1="610.0" y1="220" x2="690.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="739.0" y="237.0" font-size="13" fill="var(--sec-ink,#f1f3f5)" text-anchor="middle">Sidewalk</text>
+<line x1="698.0" y1="220" x2="780.0" y2="220" stroke="var(--sec-muted,#adb5bd)" stroke-width="1.5" opacity="0.6"/>
+<text x="16.0" y="287.0" font-size="13" fill="var(--sec-muted,#adb5bd)" text-anchor="start">Illustrative: not to scale; CDOT has not published cross-sections.</text>
+</svg>

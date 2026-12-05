@@ -27,7 +27,23 @@ START = "2018-01-01T00:00:00"
 
 
 def q(ds, params):
-    return soda.query(ds, "&".join(f"{k}={v}" for k, v in params.items()))
+    """Portal query with retries and an on-disk cache in the scratchpad (portal returns 503s/timeouts at times)."""
+    import hashlib, time
+    qs = "&".join(f"{k}={v}" for k, v in params.items())
+    f = SCRATCH / "cache" / (ds + "-" + hashlib.sha1(qs.encode()).hexdigest()[:16] + ".json")
+    if f.exists():
+        return json.load(open(f))
+    for i in range(5):
+        try:
+            r = soda.query(ds, qs)
+            break
+        except Exception as e:  # noqa: BLE001
+            if i == 4:
+                raise
+            print("retry", ds, e, file=sys.stderr); time.sleep(10 * (i + 1))
+    f.parent.mkdir(parents=True, exist_ok=True)
+    json.dump(r, open(f, "w"))
+    return r
 
 
 def chunks(xs, n=80):
@@ -76,8 +92,8 @@ NEWS = {
                      circumstance="Struck while crossing Archer Ave (3000 block) by a dark SUV; the driver left the scene. "
                                   "No arrest reported (police, via Sun-Times)."),
     "O1407517": dict(name="Fengan Yan", age=55,
-                     url="https://blockclubchicago.org/2022/08/29/driver-running-stop-sign-hits-kills-bicyclist-in-armour-square-police-say/",
-                     more=[SB + "/2022/08/30/unlicensed-driver-ran-stop-sign-killing-fengan-yan-55-on-bike-in-armour-square/",
+                     url=SB + "/2022/08/30/unlicensed-driver-ran-stop-sign-killing-fengan-yan-55-on-bike-in-armour-square/",
+                     more=["https://blockclubchicago.org/2022/08/29/driver-running-stop-sign-hits-kills-bicyclist-in-armour-square-police-say/",
                            "https://abc7chicago.com/chicago-bicyclist-killed-bike-accident-crash-police/12173411"],
                      ghost_src="No ghost bike found in Streetsblog/Block Club coverage or searches (2026-12-04); unconfirmed either way.",
                      circumstance="Riding west on 26th St after turning from Stewart Ave when an SUV driver went through the "
@@ -90,31 +106,37 @@ NEWS = {
     "P424406": dict(more=["https://news.wttw.com/2024/10/01/1-dead-2-injured-overnight-crash-following-police-chase-mckinley-park",
                           "https://abc7chicago.com/15378589"],
                     circumstance="A car fleeing police ran the signal at 35th St & Ashland Ave and struck a turning SUV; a "
-                                 "passenger in the fleeing car was thrown out and died (VZ list; WTTW, ABC7). Not named in coverage."),
-    "O2182398": dict(more=["https://abc7chicago.com/post/2-killed-injured-crash-35th-street-rate-field-chicago-police-say/18107355/"],
+                                 "passenger in the fleeing car was thrown out and died (VZ list; WTTW, ABC7). Not named in ABC7 coverage (WTTW page blocked)."),
+    # 35th St near Rate Field, 2025-11-02. ABC7 names the 21-year-old; CPD records the 21-year-old as the DRIVER,
+    # WGN (not on the approved list, used only as a cross-check) says the 21-year-old was the passenger.
+    "O2182398": dict(name="Natalia Andrea Acevedo Mendez", age=21,
+                     url="https://abc7chicago.com/post/2-killed-injured-crash-35th-street-rate-field-chicago-police-say/18107355/",
                      circumstance="VZ list: a left-turning car drove on the opposite side of 35th St and struck an oncoming vehicle; "
-                                  "its driver and passenger died. ABC7: an eastbound sedan crossed the median near Rate Field and hit a "
-                                  "westbound SUV; two others hurt. Victims not named in coverage found."),
-    "P481409": dict(more=["https://abc7chicago.com/post/2-killed-injured-crash-35th-street-rate-field-chicago-police-say/18107355/"],
-                    circumstance="Passenger in the same 35th St crash near Rate Field (VZ list; ABC7). Not named in coverage."),
+                                  "its driver and passenger, two women, died. ABC7: the eastbound sedan crossed the median near Rate "
+                                  "Field and hit a westbound SUV; two men in the SUV were hurt. Role uncertain: CPD lists the "
+                                  "21-year-old as the driver; other coverage calls her the passenger."),
+    "P481409": dict(age=24, more=["https://abc7chicago.com/post/2-killed-injured-crash-35th-street-rate-field-chicago-police-say/18107355/"],
+                    circumstance="Second woman killed in the same 35th St crash near Rate Field (VZ list; ABC7). Not identified in "
+                                 "coverage found. Role uncertain: CPD lists the 24-year-old as the passenger; ABC7 says the 24-year-old was driving."),
     "O2320265": dict(name="Riley O'Neil", age=None,
-                     url="https://blockclubchicago.org/2026/06/07/city-worker-who-improved-bike-infrastructure-killed-while-biking-in-bridgeport/",
-                     more=["https://chicago.suntimes.com/transportation/2026/06/07/cyclist-death-bridgeport-crash-chicagos-safe-streets-program",
+                     url="https://chicago.suntimes.com/news/2026/06/08/cyclists-hold-memorial-ride-for-city-employee-killed-while-biking-in-bridgeport",
+                     more=["https://blockclubchicago.org/2026/06/07/city-worker-who-improved-bike-infrastructure-killed-while-biking-in-bridgeport/","https://chicago.suntimes.com/transportation/2026/06/07/cyclist-death-bridgeport-crash-chicagos-safe-streets-program",
                            SB + "/2026/06/06/after-car-driver-doors-man-35-on-bike-in-bridgeport-causing-his-death-advocates-demand-that-the-city-install-protected-bike-lanes-to-prevent-these-kinds-of-killings",
                            "https://abc7chicago.com/post/riley-oneil-cdot-chicago-employee-known-bike-safety-work-killed-semi-crash-cycling-halsted-street-bridgeport/19248650/"],
                      ghost_src="No ghost bike reported; memorial was flowers on a bike rack at the site ('Riley Rack'), a ride and a die-in "
                                "(CBS2, Streetsblog 2026-06-17, Sun-Times 2026-06-08).",
-                     circumstance="CDOT Complete Streets planner riding north in the painted Halsted bike lane. A parked car's door "
-                                  "opened into the lane; he swerved to avoid it and was struck by another vehicle (official VZ text), a semi "
-                                  "truck per news reports. The driver who opened the door was cited."),
+                     circumstance="Doored by a parked driver in the painted Halsted bike lane, then struck by a semi; the driver "
+                                  "who opened the door was cited (CDOT Vision Zero list; ABC7)."),
     "O2426770": dict(mode="scooter", age=39,
-                     url=None, more=["https://chicago.suntimes.com/crime/2026/11/06/electric-scooter-driver-67-killed-in-collision-with-speeding-suv-in-north-park"],
-                     circumstance="Riding a stand-up electric scooter; a marked Chicago police vehicle traveling north on Princeton "
-                                  "Ave 'came into contact' with him at 32nd St (police account, via Sun-Times). Rider not identified. "
-                                  "CPD codes him as a pedestrian."),
+                     url=None, more=["https://data.cityofchicago.org/resource/u6pd-qa9d.json?person_id=O2426770",
+                                     "https://chicago.suntimes.com/crime/2026/11/06/electric-scooter-driver-67-killed-in-collision-with-speeding-suv-in-north-park"],
+                     circumstance="CPD crash record: pedestrian, 39, killed at 3200 S Princeton Ave. A Sun-Times article headlined on a "
+                                  "different (North Park) crash reports in a later paragraph that a marked police vehicle northbound on "
+                                  "Princeton 'came into contact' with a stand-up e-scooter rider, 39, at 32nd St. Rider not identified."),
     # ---- study box, outside the 11th Ward (from Streetsblog fatality trackers) ----
-    "O1517525": dict(name="Kevin Herrera", age=28, url=SB + "/2023/10/06/fatality-tracker"),
-    "O1645344": dict(name="Irene Celestino Devillino", age=48,
+    "O1517525": dict(name="Kevin Herrera", age=28, url=SB + "/2023/10/06/fatality-tracker",
+                     circumstance="Struck by a CTA bus at 47th St & Ashland Ave, Back of the Yards (Streetsblog fatality tracker)."),
+    "O1645344": dict(name="Irene Celestino Devillada", age=48,
                      url=SB + "/2023/08/24/turning-suv-driver-failed-to-yield-to-woman-48-in-pilsen-crosswalk-killing-her-in-front-of-25th-ward-office",
                      circumstance="Struck in the crosswalk at Hoyne & Cermak by a turning SUV whose driver failed to yield (Streetsblog)."),
     "O1763940": dict(age=52, more=[SB + "/2024/02/25/driver-fatally-struck-man-52-crossing-king-drive-at-47th-in-grand-boulevard"]),
@@ -150,7 +172,7 @@ def main():
     def community(lat, lon):
         for c in cas:
             if in_geom(lon, lat, c["the_geom"]):
-                return c["community"].title()
+                return c["community"].title().replace("Mckinley", "McKinley").replace("Ohare", "O'Hare")
         return None
 
     vz = q("gzaz-isa6", {"$select": "person_id,crash_date,crash_location,victim,crash_circumstances,latitude,longitude",
@@ -258,7 +280,7 @@ def main():
         if not lat:
             lat, lon = v["vlat"], v["vlon"]
         if in_box(lat, lon):
-            rows.append({**v, "lat": lat, "lon": lon})
+            rows.append({**v, "lat": lat, "lon": lon, "coord_vz": not (c and fnum(c.get("latitude")))})
     rows += cpd_only
 
     out = []
@@ -287,18 +309,24 @@ def main():
             "official": ("vz+cpd" if (r["on_vz"] and r["person"]) else "vz") if r["on_vz"] else "cpd",
             "hit_and_run": c.get("hit_and_run_i") == "Y" or None,
             "news_urls": n.get("more") or None,
+            "coord_src": "vz_list" if r.get("coord_vz") else None,
+            "after_vz_update": True if r["date"] > vz_latest else None,
         })
     for o in out:  # drop empty optional keys to keep the file small
-        for k in ("hit_and_run", "news_urls", "ghost_bike_source"):
+        for k in ("hit_and_run", "news_urls", "ghost_bike_source", "coord_src", "after_vz_update"):
             if o[k] is None:
                 del o[k]
-    meta = {"generated": datetime.date.today().isoformat(), "window": f"2018-01-01..{vz_latest}",
+    inwin = [o for o in out if not o.get("after_vz_update")]
+    meta = {"generated": datetime.date.today().isoformat(), "window": f"2018-01-01..{max(o['date'] for o in out)}",
             "vz_latest_update": vz_latest,
             "box": [LAT0, LAT1, LON0, LON1], "n": len(out), "n_ward11": sum(o["in_ward11"] for o in out),
+            "n_thru_vz_update": len(inwin), "n_ward11_thru_vz_update": sum(o["in_ward11"] for o in inwin),
             "named": sum(1 for o in out if o["name"]),
             "notes": "official: vz = CDOT Vision Zero list gzaz-isa6 (2019+); cpd = CPD crash people u6pd-qa9d FATAL only. "
                      "2018 rows are CPD-only because the VZ list starts 2019-01-03. Names only from the VZ list (it has none) "
-                     "or mainstream news. Age null unless news and CPD agree. mode 'scooter' = VZ category SCOOTER."}
+                     "or mainstream news. Age null unless news and CPD agree. mode 'scooter' = VZ category SCOOTER "
+                     "(or a stand-up e-scooter per news). after_vz_update rows are CPD-only deaths after the VZ list's last update. "
+                     "coord_src vz_list = CPD crash record has no coordinates, so the VZ list's point is used."}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     json.dump({"meta": meta, "victims": out}, open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)
     print(json.dumps(meta, indent=1))

@@ -2,6 +2,14 @@
 
 Status as of 2026-12-04. Repo: benmoroney/bike-lane-research.
 
+## UPDATE 2026-12-04 (night): interactive web report published
+- Artifact "Close the Halsted Gap": https://claude.ai/artifact/ByrZxks21FU7N2XyFxmcGp (private until shared from claude.ai).
+- GitHub Pages: .github/workflows/pages.yml deploys report/web on each push to main -> https://benmoroney.github.io/bike-lane-research/
+- Source: report/web/index.html + app.js + data/ + sections/. To rebuild citations: `.venv/bin/python tools/web/build_claims.py`. To preview locally: `python3 -m http.server 8765 --directory report/web`.
+- All 20 agents ran. Reviews are in report/web/review/ (factcheck, lint, codeqa, redteam); their fixes are applied.
+- Corrections found: Ward 11 2021-25 = 8,918 crashes / 160 KSI / 14 deaths / 19 aged 65+ (the flyers and Lee brief were fixed). Divvy growth 2019-24 = +126%. The Chamber of Commerce opposes the plan. No survey deadline is published. 35th may lose rush-hour lanes (2017 IRIS data shows 4 peak lanes).
+- Open: the Lee brief uses address-only crash definitions (Halsted bike 12/8/8/12; 35th KSI 6) while the page uses address OR 25 m buffer (13/12/10/14; 13). Align them before Dec 7 if both are shown.
+
 ## UPDATE 2026-12-04 (late): interactive web report in progress
 Goal: a scrollytelling claude.ai artifact for the Lee meeting (Mon Dec 7). The decisions are in agents/WEB-BRIEF.md.
 - Team of 20 agents. Shared brief: agents/WEB-BRIEF.md.
